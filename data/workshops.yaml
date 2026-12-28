@@ -8,21 +8,21 @@
 - {n: 4, year: 1992, dates: "July 12-16, 1992", place: "San Jose, CA, USA", web: "https://dblp.org/db/conf/iaai/iaai92.html", program: "iaai1992.txt", checked: true, host: aaai}
 - {n: 5, year: 1993, dates: "July 11-15, 1993", place: "Washington, DC, USA", web: "https://dblp.org/db/conf/iaai/iaai93.html", program: "iaai1993.txt", checked: true, host: aaai}
 - {n: 6, year: 1994, dates: "August 1-4, 1994", place: "Seattle, WA, USA", web: "https://dblp.org/db/conf/iaai/iaai94.html", program: "iaai1994.txt", checked: true, host: aaai}
-- {n: 7, year: 1995, dates: "August 20-23, 1995", place: "Montreal, Canada", web: "https://dblp.org/db/conf/iaai/iaai95.html", program: "iaai1995.txt", checked: true}
+- {n: 7, year: 1995, dates: "August 20-23, 1995", place: "Montreal, Canada", web: "https://dblp.org/db/conf/iaai/iaai95.html", program: "iaai1995.txt", checked: true, host: ijcai}
 - {n: 8, year: 1996, dates: "August 4-8, 1996", place: "Portland, OR, USA", web: "https://dblp.org/db/conf/iaai/iaai96.html", program: "iaai1996.txt", checked: true, host: aaai}
 - {n: 9, year: 1997, dates: "July 27-31, 1997", place: "Providence, RI, USA", web: "https://dblp.org/db/conf/iaai/iaai97.html", program: "iaai1997.txt", checked: true, host: aaai}
 - {n: 10, year: 1998, dates: "July 26-30, 1998", place: "Madison, WI, USA", web: "https://dblp.org/db/conf/iaai/iaai98.html", program: "iaai1998.txt", checked: true, host: aaai}
 - {n: 11, year: 1999, dates: "July 18-22, 1999", place: "Orlando, FL, USA", web: "https://dblp.org/db/conf/iaai/iaai99.html", program: "iaai1999.txt", checked: true, host: aaai}
 - {n: 12, year: 2000, dates: "July 30 - August 3, 2000", place: "Austin, TX, USA", web: "https://dblp.org/db/conf/iaai/iaai2000.html", program: "iaai2000.txt", checked: true, host: aaai}
-- {n: 13, year: 2001, dates: "August 7-9, 2001", place: "Seattle, WA, USA", web: "https://dblp.org/db/conf/iaai/iaai2001.html", program: "iaai2001.txt", checked: true}
+- {n: 13, year: 2001, dates: "August 7-9, 2001", place: "Seattle, WA, USA", web: "https://dblp.org/db/conf/iaai/iaai2001.html", program: "iaai2001.txt", checked: true, host: ijcai}
 - {n: 14, year: 2002, dates: "July 28 - August 1, 2002", place: "Edmonton, Canada", web: "https://dblp.org/db/conf/iaai/iaai2002.html", program: "iaai2002.txt", checked: true, host: aaai}
-- {n: 15, year: 2003, dates: "August 12-14, 2003", place: "Acapulco, Mexico", web: "https://dblp.org/db/conf/iaai/iaai2003.html", program: "iaai2003.txt", checked: true}
+- {n: 15, year: 2003, dates: "August 12-14, 2003", place: "Acapulco, Mexico", web: "https://dblp.org/db/conf/iaai/iaai2003.html", program: "iaai2003.txt", checked: true, host: ijcai}
 - {n: 16, year: 2004, dates: "July 25-29, 2004", place: "San Jose, CA, USA", web: "https://dblp.org/db/conf/iaai/iaai2004.html", program: "iaai2004.txt", checked: true, host: aaai}
 - {n: 17, year: 2005, dates: "July 9-13, 2005", place: "Pittsburgh, PA, USA", web: "https://dblp.org/db/conf/iaai/iaai2005.html", program: "iaai2005.txt", checked: true, host: aaai}
 - {n: 18, year: 2006, dates: "July 16-20, 2006", place: "Boston, MA, USA", web: "https://dblp.org/db/conf/iaai/iaai2006.html", program: "iaai2006.txt", checked: true, host: aaai}
 - {n: 19, year: 2007, dates: "July 22-26, 2007", place: "Vancouver, Canada", web: "https://dblp.org/db/conf/iaai/iaai2007.html", program: "iaai2007.txt", checked: true, host: aaai}
 - {n: 20, year: 2008, dates: "July 13-17, 2008", place: "Chicago, IL, USA", web: "https://dblp.org/db/conf/iaai/iaai2008.html", program: "iaai2008.txt", checked: true, host: aaai}
-- {n: 21, year: 2009, dates: "July 14-16, 2009", place: "Pasadena, CA, USA", web: "https://dblp.org/db/conf/iaai/iaai2009.html", program: "iaai2009.txt", checked: true}
+- {n: 21, year: 2009, dates: "July 14-16, 2009", place: "Pasadena, CA, USA", web: "https://dblp.org/db/conf/iaai/iaai2009.html", program: "iaai2009.txt", checked: true, host: ijcai}
 - {n: 22, year: 2010, dates: "July 11-15, 2010", place: "Atlanta, GA, USA", web: "https://ojs.aaai.org/index.php/AAAI/issue/archive", program: "iaai2010.txt", checked: true, host: aaai}
 - {n: 23, year: 2011, dates: "August 7-11, 2011", place: "San Francisco, CA, USA", web: "https://ojs.aaai.org/index.php/AAAI/issue/archive", program: "iaai2011.txt", checked: true, host: aaai}
 - {n: 24, year: 2012, dates: "July 22-26, 2012", place: "Toronto, Canada", web: "https://ojs.aaai.org/index.php/AAAI/issue/archive", program: "iaai2012.txt", checked: true, host: aaai}
