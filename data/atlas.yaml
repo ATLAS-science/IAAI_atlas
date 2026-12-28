@@ -1,0 +1,25 @@
+# Settings of this atlas. The tools and the web page are the same in every conference atlas;
+# only this file and the data differ. See CONFERENCE-ATLAS.md for the shared format.
+id: iaai                       # short id, lower case; ids of papers start with it ("iaai2025:004")
+short: IAAI
+name: "Conference on Innovative Applications of Artificial Intelligence (IAAI)"
+edition_word: conference       # "workshop" or "symposium" or "conference"
+repo: https://github.com/ATLAS-science/IAAI_atlas
+site: https://atlas-science.github.io/IAAI_atlas/
+intro: >-
+  Every circle is a person who took part in IAAI (the Conference on Innovative Applications of Artificial Intelligence):
+  papers about artificial intelligence that already works for people. For example, a program that makes the timetable of a
+  railway, or one that finds errors in insurance papers. IAAI meets together with the AAAI conference almost every year,
+  but has a committee and proceedings of its own.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  Circles that touch nothing are people who wrote alone at IAAI.
+  The papers and their authors come from dblp, the computer science bibliography, which gives every
+  author an id of their own, so two people with the same name stay two circles.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Missing: the invited talks, panels and session chairs of most years (the proceedings list the papers only).
+talks_note: >-
+  Invited talks and other works that are not papers are shown with a label and counted apart from the papers; choose what
+  to see in the list “Show”.

@@ -1,0 +1,21 @@
+# IAAI 1999
+# source: https://dblp.org/db/conf/iaai/ (dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+# GAP: no sessions (the proceedings list the papers only).
+# GAP: no session chairs.
+Automated Instructor Assistant for Ship Damage Control | Vadim Bulitko {Vadim Bulitko Dblpbxvadimbulitko}; David C. Wilkins {David C. Wilkins Dblpidxhfe}
+HKIA SAS: A Constraint-Based Airport Stand Allocation System Developed with Software Components | Andy Hon Wai Chun {Andy Hon Wai Chun Dblpcxandyhonwaichun}; Steve Ho Chuen Chan {Steve Ho Chuen Chan Dblpdgxdhgj}; Francis Ming Fai Tsang {Francis Ming Fai Tsang Dblpggxdfbf}; Dennis Wai Ming Yeung {Dennis Wai Ming Yeung Dblpbbxbaee}
+Last Minute Travel Application | André Hübner {André Hübner Dblphixcibg}; Mario Lenz {Mario Lenz Dblpdhxbbjf}; Roman Borch {Roman Borch Dblpefxdbf}; Michael Posthoff {Michael Posthoff Dblpdbxbejh}
+A New Basis for Spreadsheet Computing: Interval Solver for Microsoft Excel | Eero Hyvönen {Eero Hyvönen Dblpicxfhja}; Stefano De Pascale {Stefano De Pascale Dblpajxgibd}
+Ramp Activity Expert System for Scheduling and Co-ordination at an Airport | GeunSik Jo {GeunSik Jo Dblpfixdig}; Kang-Hee Lee {Kang-Hee Lee Dblpbaxdaja}; Hwi-Yoon Lee {Hwi-Yoon Lee Dblpeexbaj}; Sang-Ho Hyun {Sang-Ho Hyun Dblpfhxdabj}
+Using Iterative Repair to Automate Planning and Scheduling of Shuttle Payload Operations | Gregg R. Rabideau {Gregg R. Rabideau Dblpbdbxbfbj}; Steve A. Chien {Steve A. Chien Dblpcxsteveachien}; Jason Willis {Jason Willis Dblpcixffij}; Tobias Mann {Tobias Mann Dblpigxcdh}
+DLMS: Ten Years of AI for Vehicle Assembly Process Planning | Nestor Rychtyckyj {Nestor Rychtyckyj Dblpacxfjgb}
+Using Intelligent Agents in Military Simulation or "Using Agents Intelligently" | Gil Tidhar {Gil Tidhar Dblpegxgcac}; Clinton Heinze {Clinton Heinze Dblpfdxgja}; Simon Goss {Simon Goss Dblpigxdhga}; Graeme Murray {Graeme Murray Dblpadxbbfi}; Dino Appla {Dino Appla Dblpgbxbgca}; Ian J. Lloyd {Ian J. Lloyd Dblpfexdjca}
+Nurse Scheduling using Constraint Logic Programming | Slim Abdennadher {Slim Abdennadher Dblpaxslimabdennadher}; Hans Schlenker {Hans Schlenker Dblpacxgcde}
+The Wasabi Personal Shopper: A Case-Based Recommender System | Robin D. Burke {Robin D. Burke Dblpfixcddh}
+The Use of Word Sense Disambiguation in an Information Extraction System | Joyce Yue Chai {Joyce Yue Chai Dblpcxjoyceychai}; Alan W. Biermann {Alan W. Biermann Dblpbxawbiermann}
+Using Artificial Intelligence Planning to Generate Antenna Tracking Plans | Forest Fisher {Forest Fisher Dblpfcxegbg}; Tara A. Estlin {Tara A. Estlin Dblpahxehj}; Darren Mutz {Darren Mutz Dblpeixfibc}; Steve A. Chien {Steve A. Chien Dblpcxsteveachien}
+In-Time Agent-Based Vehicle Routing with a Stochastic Improvement Heuristic | Robert C. Kohout {Robert C. Kohout Dblpjdxchjj}; Kutluhan Erol {Kutluhan Erol Dblpdgxejce}
+HICAP: An Interactive Case-Based Planning Architecture and its Application to Noncombatant Evacuation Operations | Héctor Muñoz-Avila {Héctor Muñoz-Avila Dblpmxhectormunozavila}; David W. Aha {David W. Aha Dblpcfxffh}; Len Breslow {Len Breslow Dblpcixhjbi}; Dana S. Nau {Dana S. Nau Dblpnxdanasnau}
+Automated Capture of Rationale for the Detailed Design Process | Karen L. Myers {Karen L. Myers Dblpjhxedjb}; Nina B. Zumel {Nina B. Zumel Dblpdjxcije}; Pablo Garcia {Pablo Garcia Dblpfhxch}
+A Multi-Agent System for Meting Out Influence in an Intelligent Environment | M. V. Nagendra Prasad {M. V. Nagendra Prasad Dblpifxfiii}; Joseph F. McCarthy {Joseph F. McCarthy Dblpdfxcbcd}
+CMUnited-98: A Team of Robotic Soccer Agents | Manuela M. Veloso {Manuela M. Veloso Dblpvxmanuelamveloso}; Michael H. Bowling {Michael H. Bowling Dblphbxfbgb}; Sorin Achim {Sorin Achim Dblpaxsachim}; Kwun Han {Kwun Han Dblpgdxcebj}; Peter Stone {Peter Stone Dblpsxpeterstone}

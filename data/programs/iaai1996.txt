@@ -1,0 +1,22 @@
+# IAAI 1996
+# source: https://dblp.org/db/conf/iaai/ (dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+# GAP: no sessions (the proceedings list the papers only).
+# GAP: no session chairs.
+EASy: Expert Authorizations System | Jonathan Altfeld {Jonathan Altfeld Dblpifxcdbh}; Douglas E. Landon {Douglas E. Landon Dblpiixeibg}; Charles J. Daniels {Charles J. Daniels Dblpgexbiga}
+Near Optimal Objects Packing through Dimensional Unfolding | Emilio Bertolotti {Emilio Bertolotti Dblpcixfh}; Enrico Castaldo {Enrico Castaldo Dblpfaxfihf}; Gino Giannone {Gino Giannone Dblpcgxfabe}
+Developing and Deploying Knowledge on a Global Scale | James Borron {James Borron Dblphaxija}; David Morales {David Morales Dblpfhxicd}; Philip Klahr {Philip Klahr Dblpdcxdaeb}
+An Intelligent System for Asset and Liability Assessment | Urs Bühler {Urs Bühler Dblpahxddci}; Luca Bosatta {Luca Bosatta Dblphbxbci}; Lawrence Poynter {Lawrence Poynter Dblpjaxgjgb}
+Localization of Troubles in Telephone Cable Networks | ChuXin Chen {ChuXin Chen Dblpdaxfeah}; Teresa L. Hollidge {Teresa L. Hollidge Dblpjgxfcja}; D. D. Sharma {D. D. Sharma Dblpeexbjaj}
+Using Artificial Neural Networks to Predict the Quality and Performance of Oilfield Cements | Peter V. Coveney {Peter V. Coveney Dblpdfxdaib}; Trevor L. Hughes {Trevor L. Hughes Dblpiaxbcie}; Philip Fletcher {Philip Fletcher Dblpecxfgce}
+Comet: An Application of Model-Based Reasoning to Accounting Systems | Robert Nado {Robert A. Nado Dblphjxciag}; Melanie Chams {Melanie Chams Dblpicxcahd}; Jeff Delisio {Jeff Delisio Dblpedxdagi}; Walter Hamscher {Walter Hamscher Dblpbjxgfhd}
+Diagnosing Delivery Problems in the White House Information Distribution System | Mark Nahabedian {Mark Nahabedian Dblpjbxfhhf}; Howard E. Shrobe {Howard E. Shrobe Dblpsxhowardeshrobe}
+Settlement Analysis Expert (SAX): Modeling Complex Business Logic in the Development of Enterprise Solutions | John C. Ownby {John C. Ownby Dblphhxdbac}
+EZ Reader: Embedded AI for Automatic Electronic Mall Interpretation and Routing | Amy Rice {Amy Rice Dblpaaxdbej}; Julie Hsu {Julie Hsu Dblpdbxghab}; Anthony Angotti {Anthony Angotti Dblpdaixjeeg}; Rosanna Piccolo {Rosanna Piccolo Dblpahxbifg}
+Intelligent Retail Logistics Scheduling | John Rowe {John Rowe Dblpebxcghc}; Keith Jewers {Keith Jewers Dblpgfxdbea}; Andrew Codd {Andrew Codd Dblpfexbbif}; Andrew Alcock {Andrew Alcock Dblpdixjhi}
+The NASA Personnel Security Processing Expert System | David Silberberg {David Silberberg Dblpebxgfch}; Robert Thomas {Robert Thomas Dblpcexfbca}
+KARMA: Managing Business Rules from Specification to Implementation | Jacqueline Sobieski {Jacqueline Sobieski Dblpfcxdgb}; Srinivas Krovvidy {Srinivas Krovvidy Dblpagxecga}; Colleen McClintock {Colleen McClintock Dblpegxebid}; Margaret Thorpe {Margaret Thorpe Dblpihxffje}
+The SIGNAL Expert System | Rolf Struve {Rolf Struve Dblpgcxcgfc}
+Supporting Performance and Configuration Management of GTE Cellular Networks | Ming Tan {Ming Tan Dblpcfxbbfa}; Carol Lafond {Carol Lafond Dblphhxfgef}; Gabriel Jakobson {Gabriel Jakobson Dblpadxcijj}; Gary Young {Gary Young Dblphbxgj}
+Monitoring Frog Communities: An Application of Machine Learning | Andrew Taylor {Andrew Taylor Dblptxandrewtaylor}; Graeme Watson {Graeme Watson Dblpchxbiff}; Gordon Grigg {Gordon Grigg Dblphcxegce}; Hamish McCallum {Hamish McCallum Dblpbixejci}
+AdjudiPro® 2.0 | David Williams {David Williams Dblpcixjhh}; Bradley C. Simons {Bradley C. Simons Dblpffxedg}; Joe Connolly {Joe Connolly Dblpdhxghg}
+SSCFI: Autonomous Fault Isolation in Communications Circuits | Ralph Worrest {Ralph Worrest Dblpdgxccej}; Roland Zito-Wolf {Roland Zito-Wolf Dblpdixfbf}; Hongbin Wang {Hongbin Wang Dblpjixdegh}; Shri K. Goyal {Shri K. Goyal Dblpfjxbbif}

@@ -1,0 +1,25 @@
+# IAAI 1990
+# source: https://dblp.org/db/conf/iaai/ (dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+# GAP: no sessions (the proceedings list the papers only).
+# GAP: no session chairs.
+INCA - An Innovative Approach to Constructing Large-Scale Real-Time Expert Systems | Robert Phelps {Robert Phelps Dblpagxcbfd}; F. Ristori {F. Ristori Dblpjjxgcjd}; D. Mukherjee {D. Mukherjee Dblpfcxfdjc}; L. Thomae {L. Thomae Dblpidxbece}; Jean Steinier {Jean Steinier Dblpaaxejae}
+Inspector: An Expert System for Monitoring Worldwide Trading Activities in Foreign Exchange | Elizabeth Byrnes {Elizabeth Byrnes Dblphfxgegc}; Thomas Campfield {Thomas Campfield Dblpjhxbege}; Neil Henry {Neil Henry Dblpejxdhfa}; Steven Waldman {Steven Waldman Dblpidxcfdh}
+Prism: A Case-Based Telex Classifier | Marc Goodman {Marc Goodman Dblpigxccjf}
+ReValuator - An Expert System Approach to Actuarial Valuations | C. S. Meltzer {C. S. Meltzer Dblpfaxgjaj}; Ram D. Sriram {Ram D. Sriram Dblpsxramdsriram}
+CONSTRUE/TIS: A System for Content-Based Indexing of a Database of News Stories | Philip J. Hayes {Philip J. Hayes Dblphjxffbh}; Steven P. Weinstein {Steven P. Weinstein Dblpaaxcgd}
+Development of Expert Systems Supported Construction Planning for Shield Tunneling Method | Minoru Harada {Minoru Harada Dblpedxbghc}; Zenichi Igarashi {Zenichi Igarashi Dblpddxehad}; Satoshi Okuide {Satoshi Okuide Dblpbhxbdfj}; Yasuhiro Kitagawa {Yasuhiro Kitagawa Dblphaxdee}
+PREDICTE - An Intelligent System for Indicative Construction Time Estimation | Geoff Stevens {Geoff Stevens Dblpihxgibh}; Alan Stretton {Alan Stretton Dblpiixdcdj}; Michael S. Register {Michael S. Register Dblpehxefjc}; Steven M. Medoff {Steven M. Medoff Dblpahxccbg}; Mark W. Swartwout {Mark W. Swartwout Dblpefxbeca}; Magnolia Fung {Magnolia Fung Dblpiaxehfc}
+A Real-Time Alarm Analysis Advisor | Steven Silverman {Steven Silverman Dblpcbxfcdb}; James Dixon {James Dixon Dblpdbxgaji}; Tim Fink {Tim Fink Dblpihxgcea}; Paul Kotas {Paul Kotas Dblpigxbebj}; Alvin Shoop {Alvin Shoop Dblphcxffjb}; Bhashyam Ramesh {Bhashyam Ramesh Dblpghxeahc}; Philip Klahr {Philip Klahr Dblpdcxdaeb}; Antoine Abche {Antoine Abche Dblpghxedbd}
+ECAPP - A Process Planning Tool Using Artificial Intelligence | Allan Fraser {Allan Fraser Dblpddxchbj}; Harry Sloate {Harry Sloate Dblpifxbaga}; Mitchell M. Tseng {Mitchell M. Tseng Dblpjhxecch}
+TIES: An Engineering Design Methodology and System | Lakshmi S. Vora {Lakshmi S. Vora Dblpcexgace}; Robert E. Veres {Robert E. Veres Dblpiaxcjia}; Philip C. Jackson {Philip C. Jackson Dblpacxbieb}; Philip Klahr {Philip Klahr Dblpdcxdaeb}
+The Inventory Asset Analyzer: A Tool for Reasoning about Force Modernization Planning | James F. Sullivan {James F. Sullivan Dblpacxcfhi}; John W. Bruno {John W. Bruno Dblpbdxdgch}
+Technology Transfer Utilizing Automated Knowledge Acquisition Tools | Gerald L. Atkinson {Gerald L. Atkinson Dblpbgxbcef}
+Computers Assist Humans in Human Resources | Lance Tokuda {Lance Tokuda Dblpfexfgda}
+Generation of Electronic Products Documentation | Gregory Laurence Smith {Gregory Laurence Smith Dblpagxhadh}
+Integrating AI and Graphics in a Tool for Microfossil Identification for Use in the Petroleum Industry | Peter Alan Swaby {Peter Alan Swaby Dblpfdxbffg}
+AudES - An Expert System for Security Auditing | Gene Tsudik {Gene Tsudik Dblpaixbbid}; Rita C. Summers {Rita C. Summers Dblpcbxeada}
+Putting Knowledge-Based Concepts to Work for Generic PLC Programming | Ian C. Campbell {Ian C. Campbell Dblpibxfcja}; Izrail Bukshteyn {Izrail Bukshteyn Dblpacxdijc}
+Intelligent Text Comparison in Software Validation | Inge Jechart {Inge Jechart Dblpfdxbdjb}; Ray Paquette {Ray Paquette Dblpifxdghe}; Stefan Schmitz {Stefan Schmitz Dblpejxdda}
+Cooperating Artificial Neural and Knowledge-Based Systems in a Truck Fleet Brake-Balancing Application | Michael Lawrence Smith {Michael Lawrence Smith Dblpbbxdada}
+ERASME: A Multi-Expert System for Pavement Assessment and Rehabilitation | Frédéric Allez {Frédéric Allez Dblpdcaxaiah}; J. Palfart {J. Palfart Dblphcxgcfb}; M. P. Joubert {M. P. Joubert Dblpcbxeidg}; J. P. Labat {J. P. Labat Dblpbbxbjd}; Olivier Corby {Olivier Corby Dblpcxoliviercorby}; Bertrand Neveu {Bertrand Neveu Dblpdjxgbaf}
+National Dispatcher Router: A Multi-Paradigm Based Scheduling Advisor or From Prototype to Production System | Janet Rothstein {Janet Rothstein Dblpiexfibg}

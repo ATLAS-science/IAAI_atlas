@@ -1,0 +1,16 @@
+# IAAI 2001
+# source: https://dblp.org/db/conf/iaai/ (dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+# GAP: no sessions (the proceedings list the papers only).
+# GAP: no session chairs.
+CARMA: A Case-Based Range Management Advisor | Karl Branting {Karl Branting Dblpbxkarlbranting}; John D. Hastings {John D. Hastings Dblpccxfihb}; Jeffrey A. Lockwood {Jeffrey A. Lockwood Dblpdixchhc}
+TALPS: The T-AVB Automated Load Planning System | Paul S. Cerkez {Paul S. Cerkez Dblpeaxfdcb}
+Natural Language Sales Assistant - A Web-Based Dialog System for Online Sales | Joyce Yue Chai {Joyce Yue Chai Dblpcxjoyceychai}; Malgorzata Budzikowska {Malgorzata Budzikowska Dblpjbxbefc}; Veronika Horvath {Veronika Horvath Dblpgdxbaeb}; Nicolas Nicolov {Nicolas Nicolov Dblpbcxbggh}; Nanda Kambhatla {Nanda Kambhatla Dblpbbxdaie}; Wlodek Zadrozny {Wlodek Zadrozny Dblpeaxdcbc}
+Interchanging Agents and Humans in Military Simulation | Clinton Heinze {Clinton Heinze Dblpfdxgja}; Simon Goss {Simon Goss Dblpigxdhga}; Torgny Josefsson {Torgny Josefsson Dblpfcxbjfc}; Kerry Bennett {Kerry Bennett Dblpecxeeje}; Sam Waugh {Sam Waugh Dblpihxcefg}; Ian J. Lloyd {Ian J. Lloyd Dblpfexdjca}; Graeme Murray {Graeme Murray Dblpadxbbfi}; Johnathan Oldfield {Johnathan Oldfield Dblpcbxbihj}
+The RadarSAT-MAMM Automated Mission Planner | Benjamin D. Smith {Benjamin D. Smith Dblpgexhd}; Barbara E. Engelhardt {Barbara E. Engelhardt Dblpfdxdci}; Darren H. Mutz {Darren H. Mutz Dblpfhxedg}
+Scaling Up Context-Sensitive Text Correction | Andrew J. Carlson {Andrew J. Carlson Dblpebxdeb}; Jeffrey Rosen {Jeffrey Rosen Dblpcgxgjdf}; Dan Roth {Dan Roth Dblprxdanroth}
+Electric Elves: Applying Agent Technology to Support Human Organizations | Hans Chalupsky {Hans Chalupsky Dblpffxfgdh}; Yolanda Gil {Yolanda Gil Dblpiixcgig}; Craig A. Knoblock {Craig A. Knoblock Dblpkxcaknoblock}; Kristina Lerman {Kristina Lerman Dblpjjxedd}; Jean Oh {Jean Oh Dblpgcxeiga}; David V. Pynadath {David V. Pynadath Dblpigxdfba}; Thomas A. Russ {Thomas A. Russ Dblpefxejib}; Milind Tambe {Milind Tambe Dblpghxcggh}
+Token Allocation Strategy for Free-Flight Conflict Solving | Géraud Granger {Géraud Granger Dblpbdxdjdg}; Nicolas Durand {Nicolas Durand Dblpidxbdagyc}; Jean-Marc Alliot {Jean-Marc Alliot Dblphhxcdef}
+Collaborative Kodama Agents with Automated Learning and Adapting for Personalized Web Searching | Tarek Helmy {Tarek Helmy Dblpdgxdife}; Satoshi Amamiya {Satoshi Amamiya Dblpiexecjg}; Makoto Amamiya {Makoto Amamiya Dblpaxmakotoamamiya}
+Image-Feature Extraction for Protein Crystallization: Integrating Image Analysis and Case-Based Reasoning | Igor Jurisica {Igor Jurisica Dblpchxehhh}; Phil Rogers {Phil Rogers Dblpjhxechh}; Janice I. Glasgow {Janice I. Glasgow Dblpgxjaniceiglasgow}; Suzanne Fortier {Suzanne Fortier Dblpbfxhhg}; Joseph R. Luft {Joseph R. Luft Dblpghxgjgb}; Melissa A. Bianca {Melissa A. Bianca Dblpacxfeaf}; Robert J. Collins {Robert J. Collins Dblpgdxchdh}; George T. DeTitta {George T. DeTitta Dblpfcxeghc}
+An Open Architecture for Multi-Domain Information Extraction | Thierry Poibeau {Thierry Poibeau Dblpajxehae}
+Constraint-Based Modeling of InterOperability Problems Using an Object-Oriented Approach | Mohammed H. Sqalli {Mohammed H. Sqalli Dblpicxhff}; Eugene C. Freuder {Eugene C. Freuder Dblpfxeugenecfreuder}
