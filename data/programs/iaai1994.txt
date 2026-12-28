@@ -1,0 +1,20 @@
+# IAAI 1994
+# source: https://dblp.org/db/conf/iaai/ (dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+# GAP: no sessions (the proceedings list the papers only).
+# GAP: no session chairs.
+Routine Design for Mechanical Engineering | Axel Brinkop {Axel Brinkop Dblpdhxfjhd}; Norbert Laudwein {Norbert Laudwein Dblpacxecfi}; Rüdiger Maassen {Rüdiger Maassen Dblpecxdcee}
+CCPS: Transforming Claims Processing Using STATUTE Corporate for Microsoft Windows | Belinda Burgess {Belinda Burgess Dblpbcdxcbdb}; Frank Cremen {Frank Cremen Dblpbcdxcbab}; Peter Johnson {Peter Johnson Dblpigxdjcdyc}; David Mead {David Mead Dblpaixcgag}
+Embedded AI for Sales-Service Negotiation | Mike Carr {Mike Carr Dblpbcdxcbbc}; Chris Costello {Chris Costello Dblpbcdxcbaj}; Karen McDonald {Karen McDonald Dblpbgxjjhd}; Debbie Cherubino {Debbie Cherubino Dblpbcdxcbdg}; Pamela Trusal Kemper {Pamela Trusal Kemper Dblpbcdxcajh}
+ASAP-An Advisory System for Automated Procurement | Robert A. Chalmers {Robert A. Chalmers Dblphdxbjbi}; Robin Pape {Robin Pape Dblpbcdxcbcc}; Robert Rieger {Robert Rieger Dblpfexdjbj}; William Shirado {William Shirado Dblpbcdxcbbd}
+ALEXIS: An Intelligent Layout Tool for Publishing | Hong-Gian Chew {Hong-Gian Chew Dblpfgxbaeb}; Moung Liang {Moung Liang Dblpebxehfa}; Philip Koh {Philip Koh Dblpbcdxcbda}; Daniel Ong {Daniel Ong Dblpbcdxcaid}; Jen-Hoon Tan {Jen-Hoon Tan Dblpbcdxcbci}
+The Operations Overtime Scheduling System | A. Chris Eizember {A. Chris Eizember Dblpbcdxcbch}
+Clavier: Applying Case-Based Reasoning to Composite Part Fabrication | David Hinkle {David Hinkle Dblpegxbhef}; Christopher Toomey {Christopher Toomey Dblpafxgci}
+Integrated Problem Resolution for Business Communications | Carol Hislop {Carol Hislop Dblpbcdxcbah}; Dave Pracht {Dave Pracht Dblpicxhadj}
+Expert Investigation and Recovery of Telecommunication Charges | Hieu Le {Hieu Le Dblpbcdxcbbh}; Gary Vrooman {Gary Vrooman Dblpbcdxcajj}; Philip Klahr {Philip Klahr Dblpdcxdaeb}; David Coles {David Coles Dblpbcdxcbdh}; Michael Stoler {Michael Stoler Dblpbcdxcbbe}
+Model Based Test Generation for Processor Verification | Yossi Lichtenstein {Yossi Lichtenstein Dblpiixfgbe}; Yossi Malka {Yossi Malka Dblphfxfdhj}; Aharon Aharon {Aharon Aharon Dblpagxici}
+An Assistant for Re-Engineering Legacy Systems | Zheng-Yang Liu {Zheng-Yang Liu Dblpicxggaf}; Mike Ballantyne {Mike Ballantyne Dblpbcdxcbcb}; Lee Seward {Lee Seward Dblpbcdxcbcj}
+Automating Human Service Practice Expertise. ASAP: The Automated Screening and Assessment Package | Susan Millea {Susan Millea Dblpbcdxcaic}; Mary Anne Mendall {Mary Anne Mendall Dblpbcdxcaje}
+The VLS Tech Assist Expert System (VTAEXS) | Robert A. Small {Robert A. Small Dblpbjxfjgf}; Bryan Yoshimoto {Bryan Yoshimoto Dblpbjxgbdi}
+CCTIS: An Expert Transactions Processing System | Terrance Swift {Terrance Swift Dblpccxgjgc}; Calvin C. Henderson {Calvin C. Henderson Dblpbcdxcbac}; Richard Holberger {Richard Holberger Dblpbcdxcbae}; Edward Neham {Edward Neham Dblpbcdxcbbi}; John Murphy {John Murphy Dblpihxegej}
+Countrywide Loan Underwriting Expert System | Houman Talebzadeh {Houman Talebzadeh Dblpicxeeac}; Sanda Mandutianu {Sanda Mandutianu Dblpdhxbdhj}; Christian F. Winner {Christian F. Winner Dblpcixcie}
+The Employee/Contractor Determiner | Cheryl Wagner {Cheryl Wagner Dblpbcdxcbce}; Gary Morris {Gary Morris Dblpbcdxcbdc}

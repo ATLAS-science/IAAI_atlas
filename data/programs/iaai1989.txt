@@ -1,0 +1,35 @@
+# IAAI 1989
+# source: https://dblp.org/db/conf/iaai/ (dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+# GAP: no sessions (the proceedings list the papers only).
+# GAP: no session chairs.
+# front matter, left out: Preface
+Knowledge-Based Statistical Process Control | Kenneth R. Anderson {Kenneth R. Anderson Dblpejxgeefyc}; David E. Coleman {David E. Coleman Dblpggxedhf}; C. Ray Hill {C. Ray Hill Dblpdhxdahh}; Andrew P. Jaworski {Andrew P. Jaworski Dblpifxfabh}; Patrick L. Love {Patrick L. Love Dblpjgxejf}; Douglas A. Spindler {Douglas A. Spindler Dblpfdxeeij}; Marwan A. Simaan {Marwan A. Simaan Dblpafxcgac}
+AKnowledge-Based Emergency Control Advisory System | John Aubrey {John Aubrey Dblpcdfxbgia}; Zoltan Nemes-Nemeth {Zoltan Nemes-Nemeth Dblpcdfxbgjd}
+Charley: An Expert System for Diagnostics of Manufacturing Equipment | Atul Bajpai {Atul Bajpai Dblpicxbbcfi}; Richard Marczewski {Richard Marczewski Dblpcdfxbhai}
+MannTall - A Rescue Operations Assistant | Martin Brooks {Martin Brooks Dblpaixbfif}; Steinar Carlsen {Steinar Carlsen Dblpbixffbf}; Atle Honne {Atle Honne Dblpcdfxbgah}
+Innovation and AI in the World of Financial Trading | Elizabeth Byrnes {Elizabeth Byrnes Dblphfxgegc}; Thomas Campfield {Thomas Campfield Dblpjhxbege}; Bruce Connor {Bruce Connor Dblpcdfxbhie}
+Expert Operator: Deploying YES/MVS II | R. A. Chekaluk {R. A. Chekaluk Dblpcdfxbifa}; E. M. Hufziger {E. M. Hufziger Dblpcdfxbgja}; Allan J. Finkel {Allan J. Finkel Dblphdxfcj}; Keith R. Milliken {Keith R. Milliken Dblpgexggdb}; Norman B. Waite {Norman B. Waite Dblpijxdbjg}
+Planning the Discharging and Loading of Container Ships | Tat-Leong Chew {Tat-Leong Chew Dblpcdfxbhdd}; Andrew Gill {Andrew Gill Dblpjaxfhgg}; Joo-Hong Lim {Joo-Hong Lim Dblpcdfxbief}
+An Expert System for Legal Consultation | Paul Clancy {Paul Clancy Dblpcdfxbgfh}; Gerald Hoenig {Gerald Hoenig Dblpcdfxbhbd}; Arnold Schmitt {Arnold Schmitt Dblpcdfxbgch}
+AMTS Automated Money Transfer Service (AMTS) | Ashim K. Das {Ashim K. Das Dblpcdfxbidd}
+The Authorizer's Assistant: A Knowledge-Based Credit Authorization System for American Express | James Dzierzanowski {James Dzierzanowski Dblpdjxeca}; Kenneth R. Chrisman {Kenneth R. Chrisman Dblpcdfxbhdf}; Gary MacKinnon {Gary MacKinnon Dblpgfxebga}; Philip Klahr {Philip Klahr Dblpdcxdaeb}
+Coolsys: A Cooling Systems Design Assistant | Patricia Friel {Patricia Friel Dblpbgdxeifd}; Richard J. Mayer {Richard J. Mayer Dblpjdxffff}; Jeffrey Lockledge {Jeffrey Lockledge Dblpbhixcdah}
+Enhanced System Monitor (ESM) | John E. Girard {John E. Girard Dblpcdfxbhca}
+Times: An Expert System for Media Planning | George Girod {George Girod Dblpcdfxbiai}; Patrice Orgeas {Patrice Orgeas Dblpcdfxbgcf}; Patrick Landry {Patrick Landry Dblpcdfxbgag}
+Application-Driven Architecture: A Case Study of Syntel | Peter E. Hart {Peter E. Hart Dblpbgxdiaj}
+The PepPro Peptide Synthesis Expert System | Matt Heffron {Matt Heffron Dblpcdfxbhhe}; Philip R. Martz {Philip R. Martz Dblpcdfxbhbc}; Suresh Kalbag {Suresh Kalbag Dblpcdfxbgad}; Douglas F. Dyckes {Douglas F. Dyckes Dblpcdfxbicd}; Paul Voelker {Paul Voelker Dblpbjfxifia}
+ANALYST - An Advisor for Financial Analysis of Automobile Dealerships | Michael A. Hutson {Michael A. Hutson Dblpcdfxbhff}
+PFPS-Personal Financial Planning System | Kyle W. Kindle {Kyle W. Kindle Dblpbhixhbdg}; Ross S. Cann {Ross S. Cann Dblpcdfxbich}; Michael R. Craig {Michael R. Craig Dblpcdfxbhjd}; Thomas J. Martin {Thomas J. Martin Dblpcdfxbhfc}
+MACPlan: A Mixed Initiative Approach to Airlift Planning | Kirsten Y. Kissmeyer {Kirsten Y. Kissmeyer Dblpcdfxbhjg}; Anne M. Tallant {Anne M. Tallant Dblpcdfxbidj}
+Can Build - A State of the Need Application | Robin M. Krumholz {Robin M. Krumholz Dblpbejxhchg}
+An Intelligent Training System for Space Shuttle Flight Controllers | R. Bowen Loftin {R. Bowen Loftin Dblpejxcgba}; Lui Wang {Lui Wang Dblpbgjxfabf}; Paul T. Baffes {Paul T. Baffes Dblpjixdjfe}; Grace Hua {Grace Hua Dblpcdfxbgfa}
+Harnessing Detailed Assembly Process Knowledge | William J. McClay {William J. McClay Dblpjaxfdif}; John A. Thompson {John A. Thompson Dblphexijcb}
+Applications of Artificial Intelligence to Space Shuttle Mission Control | John F. Muratore {John F. Muratore Dblphcxgeef}; Troy A. Heindel {Troy A. Heindel Dblpcfxebfc}; Terri B. Murphy {Terri B. Murphy Dblpehxbde}; Arthur N. Rasmussen {Arthur N. Rasmussen Dblpffxffaa}; Robert Z. McFarland {Robert Z. McFarland Dblpfhxefga}
+OHCS: Hydraulic Circuit Design Assistant | Yusei Nakashima {Yusei Nakashima Dblpbcjxejjj}; Tomio Baba {Tomio Baba Dblpcdfxbhcf}
+The Ford Motor Company Direct Labor Management System | John O'Brien {John O'Brien Dblpaexggci}; Henry Brice {Henry Brice Dblpcaaxidgg}; Scott Hatfield {Scott Hatfield Dblpdhxbbjj}; Wayne P. Johnson {Wayne P. Johnson Dblpgexcfjh}; Richard Woodhead {Richard Woodhead Dblpcdfxbghj}
+Wolfgang: Goal Formulation with Emotional Constraints - Musical Composition by Emotional Computation | R. Douglas Riecken {R. Douglas Riecken Dblpdcxie}
+The Intelligent Banking System | Kenan E. Sahin {Kenan E. Sahin Dblpchxffaa}; Keith Sawyer {Keith Sawyer Dblpcgxbagdg}
+Knowledge Based Systems Technology Applied to Naval Battle Management Decision Aiding | Ted E. Senator {Ted E. Senator Dblpjhxfe}; T. M. Witte {T. M. Witte Dblpcdfxbiea}; Theodore Kral {Theodore Kral Dblpcdfxbhcj}
+Design Advisor: A Knowledge-Based IC Design Critic | Robin L. Steele {Robin L. Steele Dblpbjxbddb}; Scott A. Richardson {Scott A. Richardson Dblpcdfxbgbf}; Michael A. Winchell {Michael A. Winchell Dblpcdfxbgda}
+Logistics Management System (LMS): The Technology of Logistics with Knowledge-Based Expert Systems | Gerald Sullivan {Gerald Sullivan Dblpjcxdahd}; Kenneth Fordyce {Kenneth Fordyce Dblpfhxdgjj}
+Packaging Advisor: An Expert System for Rigid Plastic Food Package Design | Alvin S. Topolski {Alvin S. Topolski Dblpcdfxbgha}; Douglas Reece {Douglas Reece Dblpcdfxbghh}

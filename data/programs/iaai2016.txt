@@ -1,0 +1,22 @@
+# IAAI 2016
+# source: https://dblp.org/db/conf/iaai/ (dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+# source: https://ojs.aaai.org/index.php/AAAI/issue/archive (the sections, read 2026-12-28)
+# GAP: no session chairs.
+@session Deployed Papers |
+Deploying PAWS: Field Optimization of the Protection Assistant for Wildlife Security | Fei Fang {Fei Fang Dblpfhxcihiyb}; Thanh Hong Nguyen {Thanh Hong Nguyen Dblpbbhxejdf}; Rob Pickles {Rob Pickles Dblpbhixihad}; Wai Y. Lam {Wai Y. Lam Dblpbhixihci}; Gopalasamy R. Clements {Gopalasamy R. Clements Dblpbhixifeh}; Bo An {Bo An Dblpecxgbhiyb}; Amandeep Singh {Amandeep Singh Dblpbcxcech}; Milind Tambe {Milind Tambe Dblpghxcggh}; Andrew Lemieux {Andrew Lemieux Dblpbfbxdfib}
+Ontology Re-Engineering: A Case Study from the Automotive Industry | Nestor Rychtyckyj {Nestor Rychtyckyj Dblpacxfjgb}; Venkatesh Raman {Venkatesh Raman Dblpbiaxdicd}; Baskaran Sankaranarayanan {Baskaran Sankaranarayanan Dblpbhixifig}; P. Sreenivasa Kumar {P. Sreenivasa Kumar Dblphcxgidf}; Deepak Khemani {Deepak Khemani Dblpfexfdii}
+Deploying nEmesis: Preventing Foodborne Illness by Data Mining Social Media | Adam Sadilek {Adam Sadilek Dblpfdxidjj}; Henry A. Kautz {Henry A. Kautz Dblpkxhenryakautz}; Lauren DiPrete {Lauren DiPrete Dblpbhixihcj}; Brian Labus {Brian Labus Dblpbhixigjf}; Eric Portman {Eric Portman Dblpbgjxgahj}; Jack Teitel {Jack Teitel Dblpbhixigfc}; Vincent Silenzio {Vincent Silenzio Dblpecxbbfbj}
+@session Emerging Application Papers |
+An Autonomous Override System to Prevent Airborne Loss of Control | Sweewarman Balachandran {Sweewarman Balachandran Dblpbhixihbh}; Ella M. Atkins {Ella M. Atkins Dblphixgffb}
+Document Type Classification in Online Digital Libraries | Cornelia Caragea {Cornelia Caragea Dblpgjxggia}; Jian Wu {Jian Wu Dblpjgxcheeyg}; Sujatha Das Gollapalli {Sujatha Das Gollapalli Dblpadxghac}; C. Lee Giles {C. Lee Giles Dblpgxcleegiles}
+Data-Augmented Software Diagnosis | Amir Elmishali {Amir Elmishali Dblpbhdxcfgf}; Roni Stern {Roni Stern Dblpjfxbdei}; Meir Kalech {Meir Kalech Dblphdxegie}
+Automated Regression Testing Using Constraint Programming | Arnaud Gotlieb {Arnaud Gotlieb Dblpefxgdfi}; Mats Carlsson {Mats Carlsson Dblpcxmcarlsson}; Marius Liaaen {Marius Liaaen Dblpbdexjeii}; Dusica Marijan {Dusica Marijan Dblpfbxbbagh}; Alexandre Petillon {Alexandre Petillon Dblpbhixigah}
+Wikipedia in the Tourism Industry: Forecasting Demand and Modeling Usage Behavior | Pejman Khadivi {Pejman Khadivi Dblpgjxgeee}; Naren Ramakrishnan {Naren Ramakrishnan Dblprxnarenramakrishnan}
+Optimizing Energy Costs in a Zinc and Lead Mine | Alan Kinsella {Alan Kinsella Dblpbhixigcc}; Alan F. Smeaton {Alan F. Smeaton Dblpsxalanfsmeaton}; Barry Hurley {Barry Hurley Dblpbaxjfaiyb}; Barry O'Sullivan {Barry O'Sullivan Dblpoxbarryosullivan}; Helmut Simonis {Helmut Simonis Dblpdaxeej}
+Automated Capture and Execution of Manufacturability Rules Using Inductive Logic Programming | Abha Moitra {Abha Moitra Dblpjexgice}; Ravi Palla {Ravi Palla Dblpbbxfhjf}; Arvind Rangarajan {Arvind Rangarajan Dblpbdixfhjg}
+MetaSeer.STEM: Towards Automating Meta-Analyses | Kishore Neppalli {Kishore Neppalli Dblpbhixiggi}; Cornelia Caragea {Cornelia Caragea Dblpgjxggia}; Robin Mayes {Robin Mayes Dblpbhixigca}; Kim Nimon {Kim Nimon Dblpbhixiffj}; Fred Oswald {Fred Oswald Dblpbhixigai}
+Data Driven Game Theoretic Cyber Threat Mitigation | John Robertson {John Robertson Dblpdexdjcf}; Vivin Paliath {Vivin Paliath Dblpbhixigad}; Jana Shakarian {Jana Shakarian Dblpbdfxgadi}; Amanda Thart {Amanda Thart Dblpbggxfbfh}; Paulo Shakarian {Paulo Shakarian Dblphdxicjc}
+Automated Volumetric Intravascular Plaque Classification Using Optical Coherence Tomography (OCT) | Ronny Shalev {Ronny Shalev Dblpbhixiffc}; Daisuke Nakamura {Daisuke Nakamura Dblpfhxgicc}; Setsu Nishino {Setsu Nishino Dblpbhixigjj}; Andrew M. Rollins {Andrew M. Rollins Dblpdhxgebd}; Hiram G. Bezerra {Hiram G. Bezerra Dblpdgxbaiae}; David L. Wilson {David L. Wilson Dblpfaxcdge}; Soumya Ray {Soumya Ray Dblpafxegce}
+A Hidden Markov Model Approach to Infer Timescales for High-Resolution Climate Archives | Mai Winstrup {Mai Winstrup Dblpbhixihbc}
+@session Challenge Papers |
+Infusing Human Factors into Algorithmic Crowdsourcing | Han Yu {Han Yu Dblpdfxbajgyb}; Chunyan Miao {Chunyan Miao Dblpmxchunyanmiao}; Zhiqi Shen {Zhiqi Shen Dblpadxbffeyb}; Jun Lin {Jun Lin Dblpffxbccgyg}; Cyril Leung {Cyril Leung Dblphgxdbdb}; Qiang Yang {Qiang Yang Dblpicxgdgcyb}

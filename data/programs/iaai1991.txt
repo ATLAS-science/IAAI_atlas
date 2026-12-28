@@ -1,0 +1,25 @@
+# IAAI 1991
+# source: https://dblp.org/db/conf/iaai/ (dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+# GAP: no sessions (the proceedings list the papers only).
+# GAP: no session chairs.
+An Expert Auditing System for Airline Passenger Tickets | Andrew J. Valles {Andrew J. Valles Dblpgjxbcdd}; Joseph A. VanLoy {Joseph A. VanLoy Dblpagxdfef}
+Meeting a Competitive Challenge in the Frequent Flyer Competition | Brian Ebersold {Brian Ebersold Dblpjgxggea}
+Moca--A Knowledge-Based System for Airline Maintenance Scheduling | Scott Smits {Scott Smits Dblpdaxdajj}; Dave Pracht {Dave Pracht Dblpicxhadj}
+The Development of SYLLABUS--An Interactive, Constraint-Based Scheduler for Schools and Colleges | Rick Evertsz {Rick Evertsz Dblphhxecba}
+The Application of Artificial Intelligence in the Field of Chemical Regulation | Giorgio Sorani {Giorgio Sorani Dblpgexdgga}; Robert A. Lauer {Robert A. Lauer Dblpejxfajc}
+Automatic Letter Composition for Customer Service | Stephen Springer {Stephen Springer Dblpcaxchfb}; Paul Buta {Paul Buta Dblpfaxdggd}; Thomas C. Wolf {Thomas C. Wolf Dblpggxejbe}
+AGATHA: An Integrated Expert System to Test and Diagnose Complex Personal Computer Boards | Daryl Allred {Daryl Allred Dblpgcxghef}; Yossi Lichtenstein {Yossi Lichtenstein Dblpiixfgbe}; Chris Preist {Chris Preist Dblpdaxgehi}; Michael A. Bennett {Michael A. Bennett Dblpdixfbcd}; Ajay Gupta {Ajay Gupta Dblpgxajayguptaf}
+The Thallium Diagnostic Workstation: Learning to Diagnose Heart Imagery from Examples | Rin Saunders {Rin Saunders Dblpicxehcb}
+A Case-Based Reasoning Solution to the Problem of Redundant Resolutions of Nonconformances in Large-Scale Manufacturing | Stuart J. Brown {Stuart J. Brown Dblpgaxfaib}; Lundy M. Lewis {Lundy M. Lewis Dblpgbxcebh}
+Intelligent Decision Support for Assembly System Design | J. A. Hernandez {J. A. Hernandez Dblpgixcgde}; T. J. Peters {T. J. Peters Dblpfbxecjb}; Daniel E. Whitney {Daniel E. Whitney Dblpigxchee}; S. C. Luby {S. C. Luby Dblpijxbdie}; Richard E. Gustavson {Richard E. Gustavson Dblphfxfjih}; H. W. Leung {H. W. Leung Dblpihxgeda}; P. M. Hutchins {P. M. Hutchins Dblpacxejac}; Thomas L. DeFazio {Thomas L. DeFazio Dblpjexfedb}; James L. Nevins {James L. Nevins Dblpjfxgbj}; A. C. Edsall {A. C. Edsall Dblpbhxfdjc}; Richard W. Metzinger {Richard W. Metzinger Dblpdixdib}; Ka-Kit Tung {Ka-Kit Tung Dblpdbxebdf}
+Putting Knowledge-Based Concepts to Work for Mechanical Design | Ian C. Campbell {Ian C. Campbell Dblpibxfcja}; Kris J. Luczynski {Kris J. Luczynski Dblphjxfhde}; Steve K. Hood {Steve K. Hood Dblpaaxfahd}
+QDES: Quality-Design Expert System for Steel Products | Yoshiteru Iwata {Yoshiteru Iwata Dblpghxhabd}; Norio Obama {Norio Obama Dblpcfxbghd}
+CANASTA: The Crash Analysis Troubleshooting Assistant | Michael S. Register {Michael S. Register Dblpehxefjc}; Anil Rewari {Anil Rewari Dblpcbxcbi}
+NYNEX MAX: A Telephone Trouble Screening Expert | Henry Rabinowitz {Henry Rabinowitz Dblpahxcece}; Jack Flamholz {Jack Flamholz Dblpdgxfghi}; Erica J. Wolin {Erica J. Wolin Dblpcaxejdb}; James Euchner {James Euchner Dblpfbxcbie}
+AES: SunAmerica's Appointment Expert System | Richard M. Levine {Richard M. Levine Dblpgaxgfcf}; Gary MacKinnon {Gary MacKinnon Dblpgfxebga}; Frank Angrisani {Frank Angrisani Dblpafxhaca}; Lew Roth {Lew Roth Dblphcxfifh}
+AL2X: An Expert System for Off-Site Evaluation of Commercial Bank Financial Stability | John R. Segerstroms {John R. Segerstroms Dblpiixdceb}
+The Credit Clearing House Expert System | Roger Jambor {Roger Jambor Dblpghxcgdf}; Sylvia Jow {Sylvia Jow Dblphfxbih}; Dan Meder {Dan Meder Dblpjbxeeec}; Philip Klahr {Philip Klahr Dblpdcxdaeb}
+CUBUS - An Assistant for Fundamental Corporate Analysis | Michael F. Wolf {Michael F. Wolf Dblpbcxdahj}; Dieter Wenger {Dieter Wenger Dblpehxddeg}; Klaus Kirchmayr {Klaus Kirchmayr Dblpcbxgje}
+Criticism-Based Knowledge Acquisition for Document Generation | Barry G. Silverman {Barry G. Silverman Dblphcxghf}
+Expert Systems in Data Processing: California Travel Expense Claim System | Allyson Bartman-Gatt {Allyson Bartman-Gatt Dblpihxgigg}
+A Knowledge-Based System to Support Nuclear Test Ban Treaty Verification | Gregory Beall {Gregory Beall Dblpgjxhjg}; Fred Dashiell {Fred Dashiell Dblpjaxfdid}; Steven R. Bratt {Steven R. Bratt Dblpcexggje}; Henry Swanger {Henry Swanger Dblpbjxfjgg}

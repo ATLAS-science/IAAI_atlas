@@ -1,0 +1,1042 @@
+edition,year,kind,title,people,session,track,programme
+1,1989,paper,Knowledge-Based Statistical Process Control,Kenneth R. Anderson; David E. Coleman; C. Ray Hill; Andrew P. Jaworski; Patrick L. Love; Douglas A. Spindler; Marwan A. Simaan,,,iaai1989.txt
+1,1989,paper,AKnowledge-Based Emergency Control Advisory System,John Aubrey; Zoltan Nemes-Nemeth,,,iaai1989.txt
+1,1989,paper,Charley: An Expert System for Diagnostics of Manufacturing Equipment,Atul Bajpai; Richard Marczewski,,,iaai1989.txt
+1,1989,paper,MannTall - A Rescue Operations Assistant,Martin Brooks; Steinar Carlsen; Atle Honne,,,iaai1989.txt
+1,1989,paper,Innovation and AI in the World of Financial Trading,Elizabeth Byrnes; Thomas Campfield; Bruce Connor,,,iaai1989.txt
+1,1989,paper,Expert Operator: Deploying YES/MVS II,R. A. Chekaluk; E. M. Hufziger; Allan J. Finkel; Keith R. Milliken; Norman B. Waite,,,iaai1989.txt
+1,1989,paper,Planning the Discharging and Loading of Container Ships,Tat-Leong Chew; Andrew Gill; Joo-Hong Lim,,,iaai1989.txt
+1,1989,paper,An Expert System for Legal Consultation,Paul Clancy; Gerald Hoenig; Arnold Schmitt,,,iaai1989.txt
+1,1989,paper,AMTS Automated Money Transfer Service (AMTS),Ashim K. Das,,,iaai1989.txt
+1,1989,paper,The Authorizer's Assistant: A Knowledge-Based Credit Authorization System for American Express,James Dzierzanowski; Kenneth R. Chrisman; Gary MacKinnon; Philip Klahr,,,iaai1989.txt
+1,1989,paper,Coolsys: A Cooling Systems Design Assistant,Patricia Friel; Richard J. Mayer; Jeffrey Lockledge,,,iaai1989.txt
+1,1989,paper,Enhanced System Monitor (ESM),John E. Girard,,,iaai1989.txt
+1,1989,paper,Times: An Expert System for Media Planning,George Girod; Patrice Orgeas; Patrick Landry,,,iaai1989.txt
+1,1989,paper,Application-Driven Architecture: A Case Study of Syntel,Peter E. Hart,,,iaai1989.txt
+1,1989,paper,The PepPro Peptide Synthesis Expert System,Matt Heffron; Philip R. Martz; Suresh Kalbag; Douglas F. Dyckes; Paul Voelker,,,iaai1989.txt
+1,1989,paper,ANALYST - An Advisor for Financial Analysis of Automobile Dealerships,Michael A. Hutson,,,iaai1989.txt
+1,1989,paper,PFPS-Personal Financial Planning System,Kyle W. Kindle; Ross S. Cann; Michael R. Craig; Thomas J. Martin,,,iaai1989.txt
+1,1989,paper,MACPlan: A Mixed Initiative Approach to Airlift Planning,Kirsten Y. Kissmeyer; Anne M. Tallant,,,iaai1989.txt
+1,1989,paper,Can Build - A State of the Need Application,Robin M. Krumholz,,,iaai1989.txt
+1,1989,paper,An Intelligent Training System for Space Shuttle Flight Controllers,R. Bowen Loftin; Lui Wang; Paul T. Baffes; Grace Hua,,,iaai1989.txt
+1,1989,paper,Harnessing Detailed Assembly Process Knowledge,William J. McClay; John A. Thompson,,,iaai1989.txt
+1,1989,paper,Applications of Artificial Intelligence to Space Shuttle Mission Control,John F. Muratore; Troy A. Heindel; Terri B. Murphy; Arthur N. Rasmussen; Robert Z. McFarland,,,iaai1989.txt
+1,1989,paper,OHCS: Hydraulic Circuit Design Assistant,Yusei Nakashima; Tomio Baba,,,iaai1989.txt
+1,1989,paper,The Ford Motor Company Direct Labor Management System,John O'Brien; Henry Brice; Scott Hatfield; Wayne P. Johnson; Richard Woodhead,,,iaai1989.txt
+1,1989,paper,Wolfgang: Goal Formulation with Emotional Constraints - Musical Composition by Emotional Computation,R. Douglas Riecken,,,iaai1989.txt
+1,1989,paper,The Intelligent Banking System,Kenan E. Sahin; Keith Sawyer,,,iaai1989.txt
+1,1989,paper,Knowledge Based Systems Technology Applied to Naval Battle Management Decision Aiding,Ted E. Senator; T. M. Witte; Theodore Kral,,,iaai1989.txt
+1,1989,paper,Design Advisor: A Knowledge-Based IC Design Critic,Robin L. Steele; Scott A. Richardson; Michael A. Winchell,,,iaai1989.txt
+1,1989,paper,Logistics Management System (LMS): The Technology of Logistics with Knowledge-Based Expert Systems,Gerald Sullivan; Kenneth Fordyce,,,iaai1989.txt
+1,1989,paper,Packaging Advisor: An Expert System for Rigid Plastic Food Package Design,Alvin S. Topolski; Douglas Reece,,,iaai1989.txt
+2,1990,paper,INCA - An Innovative Approach to Constructing Large-Scale Real-Time Expert Systems,Robert Phelps; F. Ristori; D. Mukherjee; L. Thomae; Jean Steinier,,,iaai1990.txt
+2,1990,paper,Inspector: An Expert System for Monitoring Worldwide Trading Activities in Foreign Exchange,Elizabeth Byrnes; Thomas Campfield; Neil Henry; Steven Waldman,,,iaai1990.txt
+2,1990,paper,Prism: A Case-Based Telex Classifier,Marc Goodman,,,iaai1990.txt
+2,1990,paper,ReValuator - An Expert System Approach to Actuarial Valuations,C. S. Meltzer; Ram D. Sriram,,,iaai1990.txt
+2,1990,paper,CONSTRUE/TIS: A System for Content-Based Indexing of a Database of News Stories,Philip J. Hayes; Steven P. Weinstein,,,iaai1990.txt
+2,1990,paper,Development of Expert Systems Supported Construction Planning for Shield Tunneling Method,Minoru Harada; Zenichi Igarashi; Satoshi Okuide; Yasuhiro Kitagawa,,,iaai1990.txt
+2,1990,paper,PREDICTE - An Intelligent System for Indicative Construction Time Estimation,Geoff Stevens; Alan Stretton; Michael S. Register; Steven M. Medoff; Mark W. Swartwout; Magnolia Fung,,,iaai1990.txt
+2,1990,paper,A Real-Time Alarm Analysis Advisor,Steven Silverman; James Dixon; Tim Fink; Paul Kotas; Alvin Shoop; Bhashyam Ramesh; Philip Klahr; Antoine Abche,,,iaai1990.txt
+2,1990,paper,ECAPP - A Process Planning Tool Using Artificial Intelligence,Allan Fraser; Harry Sloate; Mitchell M. Tseng,,,iaai1990.txt
+2,1990,paper,TIES: An Engineering Design Methodology and System,Lakshmi S. Vora; Robert E. Veres; Philip C. Jackson; Philip Klahr,,,iaai1990.txt
+2,1990,paper,The Inventory Asset Analyzer: A Tool for Reasoning about Force Modernization Planning,James F. Sullivan; John W. Bruno,,,iaai1990.txt
+2,1990,paper,Technology Transfer Utilizing Automated Knowledge Acquisition Tools,Gerald L. Atkinson,,,iaai1990.txt
+2,1990,paper,Computers Assist Humans in Human Resources,Lance Tokuda,,,iaai1990.txt
+2,1990,paper,Generation of Electronic Products Documentation,Gregory Laurence Smith,,,iaai1990.txt
+2,1990,paper,Integrating AI and Graphics in a Tool for Microfossil Identification for Use in the Petroleum Industry,Peter Alan Swaby,,,iaai1990.txt
+2,1990,paper,AudES - An Expert System for Security Auditing,Gene Tsudik; Rita C. Summers,,,iaai1990.txt
+2,1990,paper,Putting Knowledge-Based Concepts to Work for Generic PLC Programming,Ian C. Campbell; Izrail Bukshteyn,,,iaai1990.txt
+2,1990,paper,Intelligent Text Comparison in Software Validation,Inge Jechart; Ray Paquette; Stefan Schmitz,,,iaai1990.txt
+2,1990,paper,Cooperating Artificial Neural and Knowledge-Based Systems in a Truck Fleet Brake-Balancing Application,Michael Lawrence Smith,,,iaai1990.txt
+2,1990,paper,ERASME: A Multi-Expert System for Pavement Assessment and Rehabilitation,Frédéric Allez; J. Palfart; M. P. Joubert; J. P. Labat; Olivier Corby; Bertrand Neveu,,,iaai1990.txt
+2,1990,paper,National Dispatcher Router: A Multi-Paradigm Based Scheduling Advisor or From Prototype to Production System,Janet Rothstein,,,iaai1990.txt
+3,1991,paper,An Expert Auditing System for Airline Passenger Tickets,Andrew J. Valles; Joseph A. VanLoy,,,iaai1991.txt
+3,1991,paper,Meeting a Competitive Challenge in the Frequent Flyer Competition,Brian Ebersold,,,iaai1991.txt
+3,1991,paper,Moca--A Knowledge-Based System for Airline Maintenance Scheduling,Scott Smits; Dave Pracht,,,iaai1991.txt
+3,1991,paper,"The Development of SYLLABUS--An Interactive, Constraint-Based Scheduler for Schools and Colleges",Rick Evertsz,,,iaai1991.txt
+3,1991,paper,The Application of Artificial Intelligence in the Field of Chemical Regulation,Giorgio Sorani; Robert A. Lauer,,,iaai1991.txt
+3,1991,paper,Automatic Letter Composition for Customer Service,Stephen Springer; Paul Buta; Thomas C. Wolf,,,iaai1991.txt
+3,1991,paper,AGATHA: An Integrated Expert System to Test and Diagnose Complex Personal Computer Boards,Daryl Allred; Yossi Lichtenstein; Chris Preist; Michael A. Bennett; Ajay Gupta,,,iaai1991.txt
+3,1991,paper,The Thallium Diagnostic Workstation: Learning to Diagnose Heart Imagery from Examples,Rin Saunders,,,iaai1991.txt
+3,1991,paper,A Case-Based Reasoning Solution to the Problem of Redundant Resolutions of Nonconformances in Large-Scale Manufacturing,Stuart J. Brown; Lundy M. Lewis,,,iaai1991.txt
+3,1991,paper,Intelligent Decision Support for Assembly System Design,J. A. Hernandez; T. J. Peters; Daniel E. Whitney; S. C. Luby; Richard E. Gustavson; H. W. Leung; P. M. Hutchins; Thomas L. DeFazio; James L. Nevins; A. C. Edsall; Richard W. Metzinger; Ka-Kit Tung,,,iaai1991.txt
+3,1991,paper,Putting Knowledge-Based Concepts to Work for Mechanical Design,Ian C. Campbell; Kris J. Luczynski; Steve K. Hood,,,iaai1991.txt
+3,1991,paper,QDES: Quality-Design Expert System for Steel Products,Yoshiteru Iwata; Norio Obama,,,iaai1991.txt
+3,1991,paper,CANASTA: The Crash Analysis Troubleshooting Assistant,Michael S. Register; Anil Rewari,,,iaai1991.txt
+3,1991,paper,NYNEX MAX: A Telephone Trouble Screening Expert,Henry Rabinowitz; Jack Flamholz; Erica J. Wolin; James Euchner,,,iaai1991.txt
+3,1991,paper,AES: SunAmerica's Appointment Expert System,Richard M. Levine; Gary MacKinnon; Frank Angrisani; Lew Roth,,,iaai1991.txt
+3,1991,paper,AL2X: An Expert System for Off-Site Evaluation of Commercial Bank Financial Stability,John R. Segerstroms,,,iaai1991.txt
+3,1991,paper,The Credit Clearing House Expert System,Roger Jambor; Sylvia Jow; Dan Meder; Philip Klahr,,,iaai1991.txt
+3,1991,paper,CUBUS - An Assistant for Fundamental Corporate Analysis,Michael F. Wolf; Dieter Wenger; Klaus Kirchmayr,,,iaai1991.txt
+3,1991,paper,Criticism-Based Knowledge Acquisition for Document Generation,Barry G. Silverman,,,iaai1991.txt
+3,1991,paper,Expert Systems in Data Processing: California Travel Expense Claim System,Allyson Bartman-Gatt,,,iaai1991.txt
+3,1991,paper,A Knowledge-Based System to Support Nuclear Test Ban Treaty Verification,Gregory Beall; Fred Dashiell; Steven R. Bratt; Henry Swanger,,,iaai1991.txt
+4,1992,paper,Smart: Support: Management Automated Reasoning Technology for Compaq Customer Service,Timothy L. Acorn; Sherry H. Walden,,,iaai1992.txt
+4,1992,paper,A Knowledge-Based System within a Cooperative Processing Environment,Dale B. Danilewitz; Frederick E. Freiheit IV,,,iaai1992.txt
+4,1992,paper,Help Desk: Using AI to Improve Customer Service,Debra Logan; Jeffrey Kenyon,,,iaai1992.txt
+4,1992,paper,Making Sense of Gigabytes: A System for Knowledge-Based Market Analysis,Tej Anand; Gary S. Kahn,,,iaai1992.txt
+4,1992,paper,TPF Dump Analyzer,R. Greg Arbon; Laurie Atkinson; James Chen; Chris A. Guida,,,iaai1992.txt
+4,1992,paper,Marvel: A Distributed Real-Time Monitoring and Analysis Application,Ursula M. Schwuttke; Alan G. Quan; Robert Angelino; Cynthia L. Childs; John R. Veregge; Raymond Y. Yeung; Monica B. Rivera,,,iaai1992.txt
+4,1992,paper,Pharos - The Single European Market Adviser,Ebby Adhami; Michael Thornley; Malcolm McKenzie,,,iaai1992.txt
+4,1992,paper,The Credit Assistant: The Second Leg in the Knowledge Highway for American Express,James Dzierzanowski; Susan Lawson,,,iaai1992.txt
+4,1992,paper,MOCCA: A Set of Instruments to Support Mortgage Credit Granting,Steve Hottiger; Dieter Wenger,,,iaai1992.txt
+4,1992,paper,Cresus: An Integrated Expert System for Cash Management,Peter Shell; Gonzalo Quiroga Barro; Juan Antonio Hernandez Rubio; Eduardo Encinas; José García; Javier Berbiela,,,iaai1992.txt
+4,1992,paper,Dmcm: A Knowledge-Based Cost-Estimation Tool,Norman Crowfoot; Scott Hatfield; Mike Swank,,,iaai1992.txt
+4,1992,paper,SlurryMinder: A Rational Oil Well Completion Design Module,E. Brent Kelly; Philippe Caillot; Robert Roemer; Thierry Simien,,,iaai1992.txt
+4,1992,paper,An Application of Model-Based Reasoning in Experiment Design,Andrew B. Parker; W. Scott Spangler,,,iaai1992.txt
+4,1992,paper,A Truly Magic Solution,Rita C. Kidd; Robert J. Carlson,,,iaai1992.txt
+4,1992,paper,Adjudipro,J. P. Little; Mark Gingrich,,,iaai1992.txt
+4,1992,paper,"HUB SLaashing: A Knowledge-Based System for Severe, Temporary Airline Schedule Reduction",Trish Dutton,,,iaai1992.txt
+4,1992,paper,Arachne: Weaving the Telephone Network at NYNEX,Elissa Gilbert; Rangnath Salgame; Afshin Goodarzi; Yuling Lin; Sanjeev Sardana; Jim Euchner,,,iaai1992.txt
+4,1992,paper,Knowledge-Based Code Inspection with ICICLE,Laurence Brothers; V. Sembugamoorthy; Adam E. Irgon,,,iaai1992.txt
+4,1992,paper,Automatic Programming for Sequence Control,Hiroyuki Mizutani; Yasuko Nakayama; Satoshi Ito; Yasuo Namioka; Takayuki Matsudaira,,,iaai1992.txt
+5,1993,paper,Quality and Knowledge in Software Engineering,Stu Burton; Kent Swanson; Lisa Leonard,,,iaai1993.txt
+5,1993,paper,Computer-Aided Parts Estimation,Adam Cunningham; Robert Smart,,,iaai1993.txt
+5,1993,paper,ESDS: Materials Technology Knowledge Bases Supporting Design of Boeing Jetliners,Mark A. Dahl,,,iaai1993.txt
+5,1993,paper,I-in-a-Box: A Knowledge-Based System for Space Science Experimentation,Richard Frainier; Nicolas Groleau; Lyman Hazelton; Peter Szolovits; Laurence Young; Silvano Colombano; Irving C. Statler; Michael Compton II,,,iaai1993.txt
+5,1993,paper,Digitized Expert PICTures (DEPICT): An Intelligent Information Repository,George Gallant; Janet Thygesen,,,iaai1993.txt
+5,1993,paper,CESS: A Symptom Driven Diagnostic Shell and Related Applications,Peter Holtzman; Ray Fischer,,,iaai1993.txt
+5,1993,paper,Pitch Expert: A Problem--Solving System for Kraft Mills,Allan Kowalski; Diana Bouchard; Lawrence H. Allen; Yves Larin; Oliver Vadas,,,iaai1993.txt
+5,1993,paper,OPERA: A Highly Interactive Expert System for Outside Plant Engineering,Gary Lazarus; Lien Tran; Marty Baade,,,iaai1993.txt
+5,1993,paper,"Dodger, a Diagnostic Expert System for the Evaluation of Nondestructive Test Data",Arthur J. Levy; Jane E. Oppenlander; David M. Brudnoy; James M. Englund; Kent C. Loomis; Arnold M. Barsky,,,iaai1993.txt
+5,1993,paper,Expanding the Utility of Legacy Systems,Joseph McManus; Teresa Garland,,,iaai1993.txt
+5,1993,paper,Managing Product Quality By Integrating Operations Research and Artificial Intelligence Technologies,Charles S. Moon; Thomas M. Moore; Suheil M. Nasser,,,iaai1993.txt
+5,1993,paper,COMPAQ QuickSource: Providing the Consumer with the Power of Artificial Intelligence,Trung Nguyen; Mary Czerwinski; Dan Lee,,,iaai1993.txt
+5,1993,paper,Diagnostic Yield Characterization Expert (DYCE) - A Diagnostic Knowledge Based System Shell for Automated Data Analysis,Donald D. Pierson; George J. Gallant,,,iaai1993.txt
+5,1993,paper,Tennessee Offender Management Information System,David Reynolds; Tim Beck,,,iaai1993.txt
+5,1993,paper,The DRAIR Advisor: A Knowledge-Based System for Materiel Deficiency Analysis,Brian L. Robey; Pamela K. Fink; Sanjeev Venkatesan; Carol L. Redfield; Jerry W. Ferguson,,,iaai1993.txt
+5,1993,paper,"A Knowledge-Based Configurator that Supports Sales, Engineering, and Manufacturing at AT&T Network Systems",Jon R. Wright; Elia Weixelbaum; Karen E. Brown; Gregg T. Vesonder; Stephen R. Palmer; Jay I. Berman; Harry H. Moore,,,iaai1993.txt
+6,1994,paper,Routine Design for Mechanical Engineering,Axel Brinkop; Norbert Laudwein; Rüdiger Maassen,,,iaai1994.txt
+6,1994,paper,CCPS: Transforming Claims Processing Using STATUTE Corporate for Microsoft Windows,Belinda Burgess; Frank Cremen; Peter Johnson; David Mead,,,iaai1994.txt
+6,1994,paper,Embedded AI for Sales-Service Negotiation,Mike Carr; Chris Costello; Karen McDonald; Debbie Cherubino; Pamela Trusal Kemper,,,iaai1994.txt
+6,1994,paper,ASAP-An Advisory System for Automated Procurement,Robert A. Chalmers; Robin Pape; Robert Rieger; William Shirado,,,iaai1994.txt
+6,1994,paper,ALEXIS: An Intelligent Layout Tool for Publishing,Hong-Gian Chew; Moung Liang; Philip Koh; Daniel Ong; Jen-Hoon Tan,,,iaai1994.txt
+6,1994,paper,The Operations Overtime Scheduling System,A. Chris Eizember,,,iaai1994.txt
+6,1994,paper,Clavier: Applying Case-Based Reasoning to Composite Part Fabrication,David Hinkle; Christopher Toomey,,,iaai1994.txt
+6,1994,paper,Integrated Problem Resolution for Business Communications,Carol Hislop; Dave Pracht,,,iaai1994.txt
+6,1994,paper,Expert Investigation and Recovery of Telecommunication Charges,Hieu Le; Gary Vrooman; Philip Klahr; David Coles; Michael Stoler,,,iaai1994.txt
+6,1994,paper,Model Based Test Generation for Processor Verification,Yossi Lichtenstein; Yossi Malka; Aharon Aharon,,,iaai1994.txt
+6,1994,paper,An Assistant for Re-Engineering Legacy Systems,Zheng-Yang Liu; Mike Ballantyne; Lee Seward,,,iaai1994.txt
+6,1994,paper,Automating Human Service Practice Expertise. ASAP: The Automated Screening and Assessment Package,Susan Millea; Mary Anne Mendall,,,iaai1994.txt
+6,1994,paper,The VLS Tech Assist Expert System (VTAEXS),Robert A. Small; Bryan Yoshimoto,,,iaai1994.txt
+6,1994,paper,CCTIS: An Expert Transactions Processing System,Terrance Swift; Calvin C. Henderson; Richard Holberger; Edward Neham; John Murphy,,,iaai1994.txt
+6,1994,paper,Countrywide Loan Underwriting Expert System,Houman Talebzadeh; Sanda Mandutianu; Christian F. Winner,,,iaai1994.txt
+6,1994,paper,The Employee/Contractor Determiner,Cheryl Wagner; Gary Morris,,,iaai1994.txt
+7,1995,paper,Equation and Knowledge Based Generative Gear Design System,Karon Barber; Matthew Orel,,,iaai1995.txt
+7,1995,paper,SABRE,William C. Branley Jr.; Earnest D. Harris,,,iaai1995.txt
+7,1995,paper,The GE Compliance Checker: A Generic Tool for Assessing Mortgage Loan Resale Requirements,Robert Noble Sue Bynum; Cheri Todd,,,iaai1995.txt
+7,1995,paper,The Multimission VICAR Planner: Automated Image Processing for Scientific Data Analysis,Steve A. Chien; Helen Mortensen,,,iaai1995.txt
+7,1995,paper,GENIUS(TM) Automated Underwriting System: Combining Knowledge Engineering and Machine Learning to Achieve Balanced Risk Assessment,David C. Golibersuch; Rebecca Towne; Cheryl A. Wiebe,,,iaai1995.txt
+7,1995,paper,Scheduling of Marine Resources in the Port of Singapore Authority: A Total Approach,Goh Kwong Heng; Goh Kah Seng; Lye Chee Whye; Tan Puay Hwa; Tay Eng Kiang,,,iaai1995.txt
+7,1995,paper,IMPACT: Development and Deployment Experience of Network Event Correlation Applications,Gabriel Jakobson; Mark Weissman; Shri Goyal,,,iaai1995.txt
+7,1995,paper,SAMS: Strategic Account Management System,Howard Kleinert; Raj Rao,,,iaai1995.txt
+7,1995,paper,DAS: Intelligent Scheduling Systems for Shipbuilding,Kyoung Jun Lee; June Seok Hong; Jae Kyu Lee; Wooju Kim; Soo Yeoul Choi; Ho Dong Kim; Ok Ryul Yang; Eun-Young Kim; Hyung Rim Choi,,,iaai1995.txt
+7,1995,paper,EPO: A Knowledge Based System for Wood Procurement Management,Seppo Linnainmaa; Juha Savola; Olli Jokinen,,,iaai1995.txt
+7,1995,paper,AutoCell - An Intelligent Cellular Mobile Network Management System,Chee-Meng Low; You-Tong Tan; Soo-Yong Choo; Sie-Hung Lau,,,iaai1995.txt
+7,1995,paper,PCE: Generating Business Plans for New Products,Don Palese; Elizabeth Ralston,,,iaai1995.txt
+7,1995,paper,Automated Consultation for the Diagnosis of Interplanetary Telecommunications,Alan G. Quan; Ursula M. Schwuttke; J. S. Herstein; J. S. Spagnuolo; Scott C. Burleigh,,,iaai1995.txt
+7,1995,paper,Experience with the Development and Deployment of Expert Systems in Agriculture,Ahmed A. Rafea; Sayed El-Azhari; Iman Ibrahim; Soliman Edres; Mostafa Mahmoud,,,iaai1995.txt
+7,1995,paper,The FinCEN Artificial Intelligence System: Identifying Potential Money Laundering from Reports of Large Cash Transactions,Ted E. Senator; Henry G. Goldberg; Jerry Wooton; Matthew A. Cottini; A. F. Umar Khan; Christina D. Klinger; Winston M. Llamas; Michael P. Marrone; Raphael W. H. Wong,,,iaai1995.txt
+7,1995,paper,Development of Self-Maintenance Photocopiers,Yoshiki Shimomura; Sadao Tanigawa; Yasushi Umeda; Tetsuo Tomiyama,,,iaai1995.txt
+7,1995,paper,AGETS MBR: An Application of Model-Based Reasoning to Gas Turbine Diagnostics,Howard A. Winston; Robert T. Clark; Gene Buchina,,,iaai1995.txt
+8,1996,paper,EASy: Expert Authorizations System,Jonathan Altfeld; Douglas E. Landon; Charles J. Daniels,,,iaai1996.txt
+8,1996,paper,Near Optimal Objects Packing through Dimensional Unfolding,Emilio Bertolotti; Enrico Castaldo; Gino Giannone,,,iaai1996.txt
+8,1996,paper,Developing and Deploying Knowledge on a Global Scale,James Borron; David Morales; Philip Klahr,,,iaai1996.txt
+8,1996,paper,An Intelligent System for Asset and Liability Assessment,Urs Bühler; Luca Bosatta; Lawrence Poynter,,,iaai1996.txt
+8,1996,paper,Localization of Troubles in Telephone Cable Networks,ChuXin Chen; Teresa L. Hollidge; D. D. Sharma,,,iaai1996.txt
+8,1996,paper,Using Artificial Neural Networks to Predict the Quality and Performance of Oilfield Cements,Peter V. Coveney; Trevor L. Hughes; Philip Fletcher,,,iaai1996.txt
+8,1996,paper,Comet: An Application of Model-Based Reasoning to Accounting Systems,Robert A. Nado; Melanie Chams; Jeff Delisio; Walter Hamscher,,,iaai1996.txt
+8,1996,paper,Diagnosing Delivery Problems in the White House Information Distribution System,Mark Nahabedian; Howard E. Shrobe,,,iaai1996.txt
+8,1996,paper,Settlement Analysis Expert (SAX): Modeling Complex Business Logic in the Development of Enterprise Solutions,John C. Ownby,,,iaai1996.txt
+8,1996,paper,EZ Reader: Embedded AI for Automatic Electronic Mall Interpretation and Routing,Amy Rice; Julie Hsu; Anthony Angotti; Rosanna Piccolo,,,iaai1996.txt
+8,1996,paper,Intelligent Retail Logistics Scheduling,John Rowe; Keith Jewers; Andrew Codd; Andrew Alcock,,,iaai1996.txt
+8,1996,paper,The NASA Personnel Security Processing Expert System,David Silberberg; Robert Thomas,,,iaai1996.txt
+8,1996,paper,KARMA: Managing Business Rules from Specification to Implementation,Jacqueline Sobieski; Srinivas Krovvidy; Colleen McClintock; Margaret Thorpe,,,iaai1996.txt
+8,1996,paper,The SIGNAL Expert System,Rolf Struve,,,iaai1996.txt
+8,1996,paper,Supporting Performance and Configuration Management of GTE Cellular Networks,Ming Tan; Carol Lafond; Gabriel Jakobson; Gary Young,,,iaai1996.txt
+8,1996,paper,Monitoring Frog Communities: An Application of Machine Learning,Andrew Taylor; Graeme Watson; Gordon Grigg; Hamish McCallum,,,iaai1996.txt
+8,1996,paper,AdjudiPro® 2.0,David Williams; Bradley C. Simons; Joe Connolly,,,iaai1996.txt
+8,1996,paper,SSCFI: Autonomous Fault Isolation in Communications Circuits,Ralph Worrest; Roland Zito-Wolf; Hongbin Wang; Shri K. Goyal,,,iaai1996.txt
+9,1997,paper,"Pimtool, an Expert System to Troubleshoot Computer Hardware Failures",Narendra Dev; Bart Anderson,,,iaai1997.txt
+9,1997,paper,Case and Constraint-Based Apartment Construction Project Planning System: FASTrak-APT,Kyoung Jun Lee; Hyun Woo Kim; Jae Kyu Lee; Tae Hwan Kim; Chang Gon Kim; Myoung Kyun Yoon; Eui Jun Hwang; Hyun Jeong Park,,,iaai1997.txt
+9,1997,paper,PST: The Provider Selection Tool,Howard Marmorstein; Jayesh Ghia; Sandeep Sathaye; Akshay Gupta; Eva Baron-Vartian,,,iaai1997.txt
+9,1997,paper,Desktop Underwriter: Fannie Mae's Automated Mortgage Underwriting Expert System,David W. McDonald; Charles O. Pepe; Henry M. Bowers; Edward J. Dombroski,,,iaai1997.txt
+9,1997,paper,Design of High Performance Help Desk Application and Its Implementation Results,Charles S. Moon; Thomas A. Shore; Gary Brophy; Dennis Koski,,,iaai1997.txt
+9,1997,paper,CREWS_NS: Scheduling Train Crew in The Netherlands,Ernesto M. Morgado; João P. Martins,,,iaai1997.txt
+9,1997,paper,The Scheduling of Rail at Union Pacific Railroad,Kathleen Murphy; Elizabeth Ralston; David Friedlander; Rodney Swab; Paul Steege,,,iaai1997.txt
+9,1997,paper,SunRay V - An Intelligent Container Trucking Operations Management and Control System,Ina Ng; Andrew Gill; Ian Chia; Mei-Leng Koh; Chris Yeung; Lih-Wee Chew,,,iaai1997.txt
+9,1997,paper,DISXPERT: A Social Security Disability Screening Expert System,James R. Nolan,,,iaai1997.txt
+9,1997,paper,STHANA: Profitability Forecast and Situation Analysis for Automated Teller Machines,Cyril Way,,,iaai1997.txt
+9,1997,paper,ChemReg: Using Case-Based Reasoning to Support Health and Safety Compliance in the Chemical Industry,Kirk D. Wilson,,,iaai1997.txt
+9,1997,paper,The Role of WordNet in The Creation of a Trainable Message Understanding System,Amit Bagga; Joyce Yue Chai; Alan W. Biermann,,,iaai1997.txt
+9,1997,paper,Using a Robot Control Architecture to Automate Space Shuttle Operations,R. Peter Bonasso; David Kortenkamp; Troy Whitney,,,iaai1997.txt
+9,1997,paper,Animation with CATHI,Andreas Butz,,,iaai1997.txt
+9,1997,paper,Automated Generation of Tracking Plans for a Network of Communications Antennas,Steve A. Chien; Anita Govindjee; Tara A. Estlin; Xuemei Wang; Randall W. Hill Jr.,,,iaai1997.txt
+9,1997,paper,Building Brains for Rooms: Designing Distributed Software Agents,Michael H. Coen,,,iaai1997.txt
+9,1997,paper,Mulitmodal Interaction for Distributed Interactive Simulation,Philip R. Cohen; Michael Johnston; David McGee; Sharon L. Oviatt; Jay Pittman; Ira A. Smith; Liang Chen; Josh Clow,,,iaai1997.txt
+9,1997,paper,"ADDVAC: Applying Active Design Documents for the Capture, Retrieval and Use of Rationale During Offshore Platform VAC Design",Ana Cristina Bicharra Garcia; Joper Cezar de Andrade; Rogério Ferreira Rodrigues; Ricardo Moura,,,iaai1997.txt
+9,1997,paper,MITA: An Information Extraction Approach to Analysis of Free-Form Text in Life Insurance Applications,Barry Glasgow; Alan Mandell; Dan Binney; Lila Ghemri; David Fisher,,,iaai1997.txt
+9,1997,paper,Blackboard Agents for Mixed-Initiative Management of Integrated Process-Planning/Production-Scheduling Solutions Across the Supply Chain,David W. Hildum; Norman M. Sadeh; Thomas J. Laliberty; John McA'Nulty; Stephen F. Smith; Dag Kjenstad,,,iaai1997.txt
+9,1997,paper,Intelligent Agents for the Synthetic Battlefield: A Company of Rotary Wing Aircraft,Randall W. Hill Jr.; Johnny Chen; Jonathan Gratch; Paul S. Rosenbloom; Milind Tambe,,,iaai1997.txt
+9,1997,paper,Information Extraction based Multiple-Category Document Classification for the Global Legal Information Network,Richard D. Holowczak; Nabil R. Adam,,,iaai1997.txt
+9,1997,paper,An Intelligent Control Architecture for Accelerator Beamline Tuning,William B. Klein; Carl R. Stern; George F. Luger; Eric T. Olsson,,,iaai1997.txt
+9,1997,paper,Attitude and Position Control Using Real-Time Color Tracking,David P. Miller; Anne Wright; Randy Sargent; Rob Cohen; Teresa Hunt,,,iaai1997.txt
+9,1997,paper,A Hybrid Architecture for Real-Time Mixed-Initiative Planning and Control,Steven W. Mitchell,,,iaai1997.txt
+9,1997,paper,Intelligent Command Control for VLSI CAD Systems,Motohide Otsubo; Satoru Fujita; Toru Yamanouchi,,,iaai1997.txt
+9,1997,paper,A Generic Knowledge-Base Browser and Editor,Suzanne M. Paley; John D. Lowrance; Peter D. Karp,,,iaai1997.txt
+9,1997,paper,Multiple Fault Diagnosis from FMEA,Chris J. Price; Neil S. Taylor,,,iaai1997.txt
+9,1997,paper,Smokey: Automatic Recognition of Hostile Messages,Ellen Spertus,,,iaai1997.txt
+9,1997,paper,MultiADD: A Multiagent Active Design Document Model to Support Group Design,Adriana Santarosa Vivacqua; Ana Cristina Bicharra Garcia,,,iaai1997.txt
+9,1997,paper,Rationale-Supported Mixed-Initiative Case-Based Planning,Manuela M. Veloso; Alice M. Mulvehill; Michael T. Cox,,,iaai1997.txt
+9,1997,paper,IDS: Improving Aircraft Fleet Maintenance,Rob Wylie; Robert Orchard; Michael Halasz; François Dubé,,,iaai1997.txt
+10,1998,paper,Multi Machine Scheduling: An Agent-Based Approach,Rama Akkiraju; Pinar Keskinocak; Sesh Murthy; Frederick Y. Wu,,,iaai1998.txt
+10,1998,paper,Producing BT's Yellow Pages with Formation,Gail Anderson; Andrew Casson-du Mont; Ann Macintosh; Robert Rae; Barry Gleeson,,,iaai1998.txt
+10,1998,paper,Using Artificial Intelligence Planning to Automate SAR Image Processing for Scientific Data Analysis,Forest Fisher; Steve A. Chien; Edisanter Lo; Ronald Greeley,,,iaai1998.txt
+10,1998,paper,Turbine Engine Diagnostics (TED): An Expert Diagnostic System for the M1 Abrams Turbine Engine,Richard Helfman; Edmund H. Baur; John Dumer; Tim Hanratty; Holly Ingham,,,iaai1998.txt
+10,1998,paper,Countrywide Automated Property Evaluation System - CAPES,Ingemar A. E. Hulthage; Iain Stobie,,,iaai1998.txt
+10,1998,paper,Automated Intelligent Pilots for Combat Flight Simulation,Randolph M. Jones; John E. Laird; Paul E. Nielsen,,,iaai1998.txt
+10,1998,paper,The NASD Regulation Advanced Detection System (ADS),J. Dale Kirkland; Ted E. Senator; James J. Hayden; Tomasz Dybala; Henry G. Goldberg; Ping Shyr,,,iaai1998.txt
+10,1998,paper,A New Technique Enables Dynamic Replanning and Rescheduling of Aeromedical Evacuation,Alexander Kott; Victor Saks; Albert Mercer,,,iaai1998.txt
+10,1998,paper,Knowledge-Based Avoidance of Drug-Resistant HIV Mutants,Richard H. Lathrop; Nicholas R. Steffen; Miriam P. Raphael; Sophia Deeds-Rubin; Michael J. Pazzani; Paul J. Cimoch; Darryl M. See; Jeremiah G. Tilles,,,iaai1998.txt
+10,1998,paper,Success in Spades: Using AI Planning Techniques to Win the World Championship of Computer Bridge,Stephen J. J. Smith; Dana S. Nau; Thomas A. Throop,,,iaai1998.txt
+10,1998,paper,ANSWER: Network Monitoring Using Object-Oriented Rules,Gary M. Weiss; Johannes P. Ros; Anoop Singhal,,,iaai1998.txt
+10,1998,paper,Warfighter's Information Packager,Yigal Arens; Weixiong Zhang; Yongwon Lee; Jon Dukes-Schlossberg; Marc Zev,,,iaai1998.txt
+10,1998,paper,Realtime Constraint-Based Cinematography for Complex Interactive 3D Worlds,William H. Bares; Joël P. Grégoire; James C. Lester,,,iaai1998.txt
+10,1998,paper,Expert System Technology for Nondestructive Waste Assay,John C. Determan; Greg K. Becker,,,iaai1998.txt
+10,1998,paper,Bayesian Network Models for Generation of Crisis Management Training Scenarios,Eugene Grois; William H. Hsu; Mikhail Voloshin; David C. Wilkins,,,iaai1998.txt
+10,1998,paper,Hybrid Knowledge Based System for Automatic Classificaton of B-scan Images from Ultrasonic Rail Inspection,Jacek Jarmulak; Eugene J. H. Kerckhoffs; Peter Paul van't Veen,,,iaai1998.txt
+10,1998,paper,Control Strategies in HTN Planning: Theory Versus Practice,Dana S. Nau; Stephen J. J. Smith; Kutluhan Erol,,,iaai1998.txt
+10,1998,paper,A Prototype Application of Fuzzy Logic and Expert Systems in Education Assessment,James R. Nolan,,,iaai1998.txt
+10,1998,paper,Intelligent Control of Life Support Systems for Space Habitats,Debra Schreckenghost; Daniel Ryan; Carroll Thronesbery; R. Peter Bonasso; Daniel Poirot,,,iaai1998.txt
+10,1998,paper,Split Up: The Use of an Argument Based Knowledge Representation to Meet Expectations of Different Users for Discretionary Decision Making,Andrew Stranieri; John Zeleznikow,,,iaai1998.txt
+10,1998,paper,An Expert System for Alarm System Planning,Akira Tsurushima; Kenji Urushima; Daigo Sakata; Hiroyuki Date; Masatomo Nakata; Yoshinobu Adachi; Kazuhisa Takahashi,,,iaai1998.txt
+10,1998,paper,Conversation Machines for Transaction Processing,Wlodek Zadrozny; Catherine G. Wolf; Nanda Kambhatla; Yiming Ye,,,iaai1998.txt
+11,1999,paper,Automated Instructor Assistant for Ship Damage Control,Vadim Bulitko; David C. Wilkins,,,iaai1999.txt
+11,1999,paper,HKIA SAS: A Constraint-Based Airport Stand Allocation System Developed with Software Components,Andy Hon Wai Chun; Steve Ho Chuen Chan; Francis Ming Fai Tsang; Dennis Wai Ming Yeung,,,iaai1999.txt
+11,1999,paper,Last Minute Travel Application,André Hübner; Mario Lenz; Roman Borch; Michael Posthoff,,,iaai1999.txt
+11,1999,paper,A New Basis for Spreadsheet Computing: Interval Solver for Microsoft Excel,Eero Hyvönen; Stefano De Pascale,,,iaai1999.txt
+11,1999,paper,Ramp Activity Expert System for Scheduling and Co-ordination at an Airport,GeunSik Jo; Kang-Hee Lee; Hwi-Yoon Lee; Sang-Ho Hyun,,,iaai1999.txt
+11,1999,paper,Using Iterative Repair to Automate Planning and Scheduling of Shuttle Payload Operations,Gregg R. Rabideau; Steve A. Chien; Jason Willis; Tobias Mann,,,iaai1999.txt
+11,1999,paper,DLMS: Ten Years of AI for Vehicle Assembly Process Planning,Nestor Rychtyckyj,,,iaai1999.txt
+11,1999,paper,"Using Intelligent Agents in Military Simulation or ""Using Agents Intelligently""",Gil Tidhar; Clinton Heinze; Simon Goss; Graeme Murray; Dino Appla; Ian J. Lloyd,,,iaai1999.txt
+11,1999,paper,Nurse Scheduling using Constraint Logic Programming,Slim Abdennadher; Hans Schlenker,,,iaai1999.txt
+11,1999,paper,The Wasabi Personal Shopper: A Case-Based Recommender System,Robin D. Burke,,,iaai1999.txt
+11,1999,paper,The Use of Word Sense Disambiguation in an Information Extraction System,Joyce Yue Chai; Alan W. Biermann,,,iaai1999.txt
+11,1999,paper,Using Artificial Intelligence Planning to Generate Antenna Tracking Plans,Forest Fisher; Tara A. Estlin; Darren Mutz; Steve A. Chien,,,iaai1999.txt
+11,1999,paper,In-Time Agent-Based Vehicle Routing with a Stochastic Improvement Heuristic,Robert C. Kohout; Kutluhan Erol,,,iaai1999.txt
+11,1999,paper,HICAP: An Interactive Case-Based Planning Architecture and its Application to Noncombatant Evacuation Operations,Héctor Muñoz-Avila; David W. Aha; Len Breslow; Dana S. Nau,,,iaai1999.txt
+11,1999,paper,Automated Capture of Rationale for the Detailed Design Process,Karen L. Myers; Nina B. Zumel; Pablo Garcia,,,iaai1999.txt
+11,1999,paper,A Multi-Agent System for Meting Out Influence in an Intelligent Environment,M. V. Nagendra Prasad; Joseph F. McCarthy,,,iaai1999.txt
+11,1999,paper,CMUnited-98: A Team of Robotic Soccer Agents,Manuela M. Veloso; Michael H. Bowling; Sorin Achim; Kwun Han; Peter Stone,,,iaai1999.txt
+12,2000,paper,SciFinance: A Program Synthesis Tool for Financial Modeling,Robert L. Akers; Ion Bica; Elaine Kant; Curt Randall; Robert L. Young,,,iaai2000.txt
+12,2000,paper,Assentor®: An NLP-Based Solution to E-mail Monitoring,Chinatsu Aone; Mila Ramos-Santacruz; William J. Niehaus,,,iaai2000.txt
+12,2000,paper,Nurse Rostering at the Hospital Authority of Hong Kong,Andy Hon Wai Chun; Steve Ho Chuen Chan; Garbbie Pui Shan Lam; Francis Ming Fai Tsang; Jean Wong; Dennis Wai Ming Yeung,,,iaai2000.txt
+12,2000,paper,PTV: Intelligent Personalised TV Guides,Paul Cotter; Barry Smyth,,,iaai2000.txt
+12,2000,paper,LifeCode™ - A Natural Language Processing System for Medical Coding and Data Mining,Daniel T. Heinze; Mark L. Morsch; Ronald E. Sheffer Jr.; Michelle A. Jimmink; Mark A. Jennings; William C. Morris; Amy E. W. Morsch,,,iaai2000.txt
+12,2000,paper,The Emergence Engine: A Behavior Based Agent Development Environment for Artists,Eitan Mendelowitz,,,iaai2000.txt
+12,2000,paper,Exploiting a Thesaurus-Based Semantic Net for Knowledge-Based Search,Peter Clark; John A. Thompson; Heather Holmback; Lisbeth Duncan,,,iaai2000.txt
+12,2000,paper,ICARUS: Intelligent Content-Based Retrieval of 3D Scene,Raffaella Colaci; Marco Schaerf,,,iaai2000.txt
+12,2000,paper,Integrating a Spoken Language System with Agents for Operational Information Access,Jody J. Daniels,,,iaai2000.txt
+12,2000,paper,DMML: An XML Language for Interacting with Multi-Modal Dialog Systems,Nanda Kambhatla; Malgorzata Budzikowska; Sylvie Levesque; Nicolas Nicolov; Wlodek Zadrozny; Charles Wiecha; Julie MacNaught,,,iaai2000.txt
+12,2000,paper,Applying Learnable Evolution Model to Heat Exchanger Design,Kenneth A. Kaufman; Ryszard S. Michalski,,,iaai2000.txt
+12,2000,paper,A Campus-Wide University Examination Timetabling Application,Andrew Lim; Ang Juay Chin; Wee-Kit Ho; Wee-Chong Oon,,,iaai2000.txt
+12,2000,paper,An Expert System for Recognition of Facial Actions and their Intensity,Maja Pantic; Léon J. M. Rothkrantz,,,iaai2000.txt
+12,2000,paper,AI for the Web - Ontology-Based Community Web Portals,Steffen Staab; Jürgen Angele; Stefan Decker; Michael Erdmann; Andreas Hotho; Alexander Maedche; Hans-Peter Schnurr; Rudi Studer; York Sure,,,iaai2000.txt
+12,2000,paper,Defining and Using Ideal Teammate and Opponent Agent Models,Peter Stone; Patrick Riley; Manuela M. Veloso,,,iaai2000.txt
+12,2000,paper,Rapid Development of a High Performance Knowledge Base for Course of Action Critiquing,Gheorghe Tecuci; Mihai Boicu; Dorin Marcu; Michael Bowman; Florin Ciucu; Cristian Levcovici,,,iaai2000.txt
+12,2000,paper,A Case-Based Reasoning Application for Engineering Sales Support Using Introspective Reasoning,Ian Watson,,,iaai2000.txt
+13,2001,paper,CARMA: A Case-Based Range Management Advisor,Karl Branting; John D. Hastings; Jeffrey A. Lockwood,,,iaai2001.txt
+13,2001,paper,TALPS: The T-AVB Automated Load Planning System,Paul S. Cerkez,,,iaai2001.txt
+13,2001,paper,Natural Language Sales Assistant - A Web-Based Dialog System for Online Sales,Joyce Yue Chai; Malgorzata Budzikowska; Veronika Horvath; Nicolas Nicolov; Nanda Kambhatla; Wlodek Zadrozny,,,iaai2001.txt
+13,2001,paper,Interchanging Agents and Humans in Military Simulation,Clinton Heinze; Simon Goss; Torgny Josefsson; Kerry Bennett; Sam Waugh; Ian J. Lloyd; Graeme Murray; Johnathan Oldfield,,,iaai2001.txt
+13,2001,paper,The RadarSAT-MAMM Automated Mission Planner,Benjamin D. Smith; Barbara E. Engelhardt; Darren H. Mutz,,,iaai2001.txt
+13,2001,paper,Scaling Up Context-Sensitive Text Correction,Andrew J. Carlson; Jeffrey Rosen; Dan Roth,,,iaai2001.txt
+13,2001,paper,Electric Elves: Applying Agent Technology to Support Human Organizations,Hans Chalupsky; Yolanda Gil; Craig A. Knoblock; Kristina Lerman; Jean Oh; David V. Pynadath; Thomas A. Russ; Milind Tambe,,,iaai2001.txt
+13,2001,paper,Token Allocation Strategy for Free-Flight Conflict Solving,Géraud Granger; Nicolas Durand; Jean-Marc Alliot,,,iaai2001.txt
+13,2001,paper,Collaborative Kodama Agents with Automated Learning and Adapting for Personalized Web Searching,Tarek Helmy; Satoshi Amamiya; Makoto Amamiya,,,iaai2001.txt
+13,2001,paper,Image-Feature Extraction for Protein Crystallization: Integrating Image Analysis and Case-Based Reasoning,Igor Jurisica; Phil Rogers; Janice I. Glasgow; Suzanne Fortier; Joseph R. Luft; Melissa A. Bianca; Robert J. Collins; George T. DeTitta,,,iaai2001.txt
+13,2001,paper,An Open Architecture for Multi-Domain Information Extraction,Thierry Poibeau,,,iaai2001.txt
+13,2001,paper,Constraint-Based Modeling of InterOperability Problems Using an Object-Oriented Approach,Mohammed H. Sqalli; Eugene C. Freuder,,,iaai2001.txt
+14,2002,paper,"MiTAP, Text and Audio Processing for Bio-Security: A Case Study",Laurie E. Damianos; Jay M. Ponte; Steve Wohlever; Florence Reeder; David S. Day; D. George Wilson; Lynette Hirschman,,,iaai2002.txt
+14,2002,paper,RightNow eService Center: Internet Customer Service Using a Self-Learning Knowledge Base,Stephen D. Durbin; Doug Warner; J. Neal Richter; Zuzana Gedeon,,,iaai2002.txt
+14,2002,paper,Staff Scheduling for Inbound Call Centers and Customer Contact Centers,Alex S. Fukunaga; Ed Hamilton; Jason Fama; David Andre; Ofer Matan; Illah R. Nourbakhsh,,,iaai2002.txt
+14,2002,paper,A Decision-Support System for Quote Generation,Richard Goodwin; Rama Akkiraju; Frederick Y. Wu,,,iaai2002.txt
+14,2002,paper,UTTSExam: A Campus-Wide University Exam-Timetabling System,Andrew Lim; Ang Juay Chin; Wee-Kit Ho; Wee-Chong Oon,,,iaai2002.txt
+14,2002,paper,A Structure Based Configuration Tool: Drive Solution Designer - DSD,K. Christoph Ranze; Thorsten Scholz; Thomas Wagner; Andreas Günter; Otthein Herzog; Oliver Hollmann; Christoph Schlieder; Volker Arlt,,,iaai2002.txt
+14,2002,paper,Development and Deployment of a Disciple Agent for Center of Gravity Analysis,Gheorghe Tecuci; Mihai Boicu; Dorin Marcu; Bogdan Stanescu; Cristina Boicu; Jerry Comello; Antonio Lopez; James J. Donlon; William Cleckner,,,iaai2002.txt
+14,2002,paper,Getting from Here to There: Interactive Planning and Agent Execution for Optimizing Travel,José Luis Ambite; Greg Barish; Craig A. Knoblock; Maria Muslea; Jean Oh; Steven Minton,,,iaai2002.txt
+14,2002,paper,WhyNot: Debugging Failed Queries in Large Knowledge Bases,Hans Chalupsky; Thomas A. Russ,,,iaai2002.txt
+14,2002,paper,An Analogy Ontology for Integrating Analogical Processing and First-Principles Reasoning,Kenneth D. Forbus; Thomas Mostek; Ronald W. Ferguson,,,iaai2002.txt
+14,2002,paper,Applying Perceptually Driven Cognitive Mapping to Virtual Urban Environments,Randall W. Hill Jr.; Changhee Han; Michael van Lent,,,iaai2002.txt
+14,2002,paper,Toward Practical Knowledge-Based Tools for Battle Planning and Scheduling,Alexander Kott; Larry Ground; Ray Budd; V. Lakshmi Rebbapragada; John Langston,,,iaai2002.txt
+14,2002,paper,Knowledge Formation and Dialogue Using the KRAKEN Toolset,Kathy Panton; Pierluigi Miraglia; Nancy Salay; Robert C. Kahlert; David Baxter; Roland Reagan,,,iaai2002.txt
+14,2002,paper,AI on the Battlefield: An Experimental Exploration,Robert Rasch; Alexander Kott; Kenneth D. Forbus,,,iaai2002.txt
+14,2002,paper,Intelligent Control of Auxiliary Ship Systems,David H. Scheidt; Christopher McCubbin; Michael J. Pekala; Shon Vick; David Alger,,,iaai2002.txt
+14,2002,paper,Computational Vulnerability Analysis for Information Survivability,Howard E. Shrobe,,,iaai2002.txt
+14,2002,paper,A Web-Based Ontology Browsing and Editing System,Jérôme Thoméré; Ken Barker; Vinay K. Chaudhri; Peter Clark; Michael Eriksen; Sunil Mishra; Bruce W. Porter; Andres C. Rodriguez,,,iaai2002.txt
+15,2003,paper,CriterionSM Online Essay Evaluation: An Application for Automated Evaluation of Student Essays,Jill Burstein; Martin Chodorow; Claudia Leacock,,,iaai2003.txt
+15,2003,paper,"The NASD Securities Observation, New Analysis and Regulation System (SONAR)",Henry G. Goldberg; J. Dale Kirkland; Dennis Lee; Ping Shyr; Dipak Thakker,,,iaai2003.txt
+15,2003,paper,A Cellular Telephone-Based Application for Skin-Grading to Support Cosmetic Sales,Hironori Hiraishi; Fumio Mizoguchi,,,iaai2003.txt
+15,2003,paper,TPO: A System for Scheduling and Managing Train Crew in Norway,João P. Martins; Ernesto M. Morgado; Rolf Haugen,,,iaai2003.txt
+15,2003,paper,Building Agents for the Customer Service Front,Mihai Barbuceanu; Mark S. Fox; Lei Hong; Yannick Lallement; Zhongdong Zhang,,,iaai2003.txt
+15,2003,paper,A Knowledge Acquisition Tool for Course of Action Analysis,Kim Barker; Jim Blythe; Gary C. Borchardt; Vinay K. Chaudhri; Peter Clark; Paul R. Cohen; Julie Fitzgerald; Kenneth D. Forbus; Yolanda Gil; Boris Katz; Jihie Kim; Gary W. King; Sunil Mishra; Clayton T. Morrison; Kenneth S. Murray; Charley Otstott; Bruce W. Porter; Robert Schrag; Tomás E. Uribe; Jeffrey M. Usher; Peter Z. Yeh,,,iaai2003.txt
+15,2003,paper,Searching for Hidden Messages: Automatic Detection of Steganography,George Berg; Ian Davidson; Ming-Yuan Duan; Goutam Paul,,,iaai2003.txt
+15,2003,paper,Transparent Grid Computing: A Knowledge-Based Approach,Jim Blythe; Ewa Deelman; Yolanda Gil; Carl Kesselman,,,iaai2003.txt
+15,2003,paper,Say Cheese!: Experiences with a Robot Photographer,Zachary Byers; Michael Dixon; William D. Smart; Cindy Grimm,,,iaai2003.txt
+15,2003,paper,Infrastructure Components for Large-Scale Information Extraction Systems,William W. Cohen,,,iaai2003.txt
+15,2003,paper,Applying Reinforcement Learning to Packet Scheduling in Routers,Herman L. Ferrá; Ken Lau; Christopher Leckie; Anderson Tang,,,iaai2003.txt
+15,2003,paper,Qualitative Spatial Reasoning about Sketch Maps,Kenneth D. Forbus; Jeffrey M. Usher; Vernell Chapman,,,iaai2003.txt
+15,2003,paper,TEXTALTM: Artificial Intelligence Techniques for Automated Protein Structure Determination,Kreshna Gopal; Reetal Pai; Thomas R. Ioerger; Tod D. Romo; James C. Sacchettini,,,iaai2003.txt
+15,2003,paper,Guided Conversations about Leadership: Mentoring with Movies and Interactive Characters,Randall W. Hill Jr.; Jay Douglas; Andrew Gordon; Frédéric H. Pighin; Martin Van Velsen,,,iaai2003.txt
+15,2003,paper,Teachable Agents: Learning by Teaching Environments for Science Domains,Krittaya Leelawong; Karun Viswanath; Joan M. Davis; Gautam Biswas; Nancy Vye; Kadira Belynne; John D. Bransford,,,iaai2003.txt
+15,2003,paper,Broadcast News Understanding and Navigation,Mark T. Maybury,,,iaai2003.txt
+15,2003,paper,A Probabilistic Vehicle Diagnostic System Using Multiple Models,Matthew L. Schwall; J. Christian Gerdes; Bernard Bäker; Thomas M. Forchert,,,iaai2003.txt
+15,2003,paper,Secure Mobile Agents on Ad Hoc Wireless Networks,Evan Sultanik; Donovan Artz; Gustave Anderson; Moshe Kam; William C. Regli; Maxim Peysakhov; Jonathan Sevy; Nadya Belov; Nicholas Morizio; Andrew Mroczkowski,,,iaai2003.txt
+15,2003,paper,The Analogical Thesaurus,Tony Veale,,,iaai2003.txt
+15,2003,paper,LAW: A Workbench for Approximate Pattern Matching in Relational Data,Michael Wolverton; Pauline M. Berry; Ian W. Harrison; John D. Lowrance; David N. Morley; Andres C. Rodriguez; Enrique H. Ruspini; Jérôme Thoméré,,,iaai2003.txt
+16,2004,paper,Tenth Anniversary of the Plastics Color Formulation Tool,William Cheetham,,,iaai2004.txt
+16,2004,paper,The General Motors Variation-Reduction Adviser: Deployment Issues for an AI Application,Alexander P. Morgan; John A. Cafeo; Kurt Godden; Ronald M. Lesperance; Andrea M. Simon; Deborah L. McGuinness; James L. Benedict,,,iaai2004.txt
+16,2004,paper,Making Better Recommendations with Online Profiling Agents,Danny Oh; Chew Lim Tan,,,iaai2004.txt
+16,2004,paper,Ergonomics Analysis for Vehicle Assembly Using Artificial Intelligence,Nestor Rychtyckyj,,,iaai2004.txt
+16,2004,paper,The KOJAK Group Finder: Connecting the Dots via Integrated Knowledge-Based and Statistical Reasoning,Jafar Adibi; Hans Chalupsky; Eric Melz; André Valente,,,iaai2004.txt
+16,2004,paper,Detecting and Eliminating the Cascade Vulnerability Problem from Multilevel Security Networks Using Soft Constraints,Stefano Bistarelli; Simon N. Foley; Barry O'Sullivan,,,iaai2004.txt
+16,2004,paper,The U.S. National Football League Scheduling Problem,Bistra N. Dilkina; William S. Havens,,,iaai2004.txt
+16,2004,paper,VModel: A Visual Qualitative Modeling Environment for Middle-School Students,Kenneth D. Forbus; Karen Carney; Bruce L. Sherin; Leo C. Ureel II,,,iaai2004.txt
+16,2004,paper,SOFIA's Choice: An AI Approach to Scheduling Airborne Astronomy Observations,Jeremy Frank; Michael A. K. Gross; Elif Kürklü,,,iaai2004.txt
+16,2004,paper,A Comparison of Techniques for Scheduling Earth Observing Satellites,Al Globus; James Crawford; Jason D. Lohn; Anna Pryor,,,iaai2004.txt
+16,2004,paper,Branching Storylines in Virtual Reality Environments for Leadership Development,Andrew Gordon; Michael van Lent; Martin Van Velsen; Paul Carpenter; Arnav Jhala,,,iaai2004.txt
+16,2004,paper,The Independent LifeStyle AssistantTM (I.L.S.A.): AI Lessons Learned,Karen Zita Haigh; Liana M. Kiff; Janet Myers; Valerie Guralnik; Christopher W. Geib; John Phelps; Thomas Wagner,,,iaai2004.txt
+16,2004,paper,Identifying Terrorist Activity with AI Plan Recognition Technology,Peter Jarvis; Teresa F. Lunt; Karen L. Myers,,,iaai2004.txt
+16,2004,paper,A Robotic Wayfinding System for the Visually Impaired,Vladimir A. Kulyukin; Chaitanya Gharpure; Pradnya Sute; Nathan DeGraw; John Nicholson,,,iaai2004.txt
+16,2004,paper,Machine Learning for Adaptive Image Interpretation,Ilya Levner; Vadim Bulitko,,,iaai2004.txt
+16,2004,paper,AI Characters and Directors for Interactive Computer Games,Brian Magerko; John E. Laird; Mazin Assanie; Alex Kerfoot; Devvan Stokes,,,iaai2004.txt
+16,2004,paper,Agent-based Simulation of Geo-Political Conflict,Glenn Taylor; Richard Frederiksen; Russell R. Vane III; Edward Waltz,,,iaai2004.txt
+16,2004,paper,Artemis: Integrating Scientific Data on the Grid,Rattapoom Tuchinda; Snehal Thakkar; Yolanda Gil; Ewa Deelman,,,iaai2004.txt
+16,2004,paper,An Explainable Artificial Intelligence System for Small-unit Tactical Behavior,Michael van Lent; William Fisher; Michael Mancuso,,,iaai2004.txt
+16,2004,paper,An Application View of COORDINATORS: Coordination Managers for First Responders,Thomas Wagner; John Phelps; Valerie Guralnik; Ryan VanRiper,,,iaai2004.txt
+16,2004,paper,Towards Autonomic Computing: Adaptive Job Routing and Scheduling,Shimon Whiteson; Peter Stone,,,iaai2004.txt
+16,2004,paper,Synthetic Adversaries for Urban Combat Training,Robert E. Wray; John E. Laird; Andrew Nuxoll; Devvan Stokes; Alex Kerfoot,,,iaai2004.txt
+16,2004,paper,CaBMA: Case-Based Project Management Assistant,Ke Xu; Héctor Muñoz-Avila,,,iaai2004.txt
+16,2004,paper,Automatic Generation of Artistic Chinese Calligraphy,Songhua Xu; Francis C. M. Lau; Kwok-Wai Cheung; Yunhe Pan,,,iaai2004.txt
+17,2005,paper,Automating the Underwriting of Insurance Applications,Kareem S. Aggour; William Cheetham,,,iaai2005.txt
+17,2005,paper,"Loads-n-Limits and Release-n-Sequence: The ""Brains"" behind WEPS",Paul S. Cerkez,,,iaai2005.txt
+17,2005,paper,Scheduling Engineering Works for the MTR Corporation in Hong Kong,Andy Hon Wai Chun; Dennis Wai Ming Yeung; Garbbie Pui Shan Lam; Daniel Lai; Richard Keefe; Jerome Lam; Helena Chan,,,iaai2005.txt
+17,2005,paper,Knowledge-based Interactive Selling of Financial Services with FSAdvisor,Alexander Felfernig; Alfred Kiener,,,iaai2005.txt
+17,2005,paper,TEXTAL™: Automated Crystallographic Protein Structure Determination,Kreshna Gopal; Tod D. Romo; Erik McKee; Kevin Childs; Lalji Kanbi; Reetal Pai; Jacob N. Smith; James C. Sacchettini; Thomas R. Ioerger,,,iaai2005.txt
+17,2005,paper,NESTA: NASA Engineering Shuttle Telemetry Agent,Glenn S. Semmel; Steven R. Davis; Kurt W. Leucht; Daniel A. Rowe; Kevin E. Smith; Ladislau Bölöni,,,iaai2005.txt
+17,2005,paper,CORMS AI: Decision Support System for Monitoring US Maritime Environment,Haleh Vafaie; Carl Cecere,,,iaai2005.txt
+17,2005,paper,Boosting Sex Identification Performance,Shumeet Baluja; Henry A. Rowley,,,iaai2005.txt
+17,2005,paper,The Deep Space Network Scheduling Problem,Bradley J. Clement; Mark D. Johnston,,,iaai2005.txt
+17,2005,paper,A Multi-Agent Simulator for Teaching Police Allocation,Vasco Furtado; Eurico Vasconcelos Filho,,,iaai2005.txt
+17,2005,paper,Markov Decision Processes for Control of a Sensor Network-based Health Monitoring System,Anand V. Panangadan; Syed Muhammad Ali; Ashit Talukder,,,iaai2005.txt
+17,2005,paper,Automatically Acquiring Domain Knowledge For Adaptive Game AI Using Evolutionary Learning,Marc J. V. Ponsen; Héctor Muñoz-Avila; Pieter Spronck; David W. Aha,,,iaai2005.txt
+17,2005,paper,Activity Recognition from Accelerometer Data,Nishkam Ravi; Nikhil Dandekar; Preetham Mysore; Michael L. Littman,,,iaai2005.txt
+17,2005,paper,Development of a Hybrid Knowledge-Based System for Multiobjective Optimization of Power Distribution System Operations,Robert J. Sárfi; Ashu M. G. Solo,,,iaai2005.txt
+17,2005,paper,The DEFACTO System: Training Tool for Incident Commanders,Nathan Schurr; Janusz Marecki; John P. Lewis; Milind Tambe; Paul Scerri,,,iaai2005.txt
+17,2005,paper,A Knowledge-Based Approach to Network Security: Applying Cyc in the Domain of Network Risk Assessment,Blake Shepard; Cynthia Matuszek; C. Bruce Fraser; William Wechtenhiser; David Crabbe; Zelal Güngördü; John Jantos; Todd Hughes; Larry Lefkowitz; Michael Witbrock; Douglas B. Lenat; Erik Larson,,,iaai2005.txt
+17,2005,paper,Managing the Life Cycle of Plans,Biplav Srivastava; Jussi Vanhatalo; Jana Koehler,,,iaai2005.txt
+17,2005,paper,A Learning Architecture for Automating the Intelligent Environment,G. Michael Youngblood; Diane J. Cook; Lawrence B. Holder,,,iaai2005.txt
+18,2006,paper,Case-Based Reasoning for General Electric Appliance Customer Support,William Cheetham,,,iaai2006.txt
+18,2006,paper,Predicting Electricity Distribution Feeder Failures Using Machine Learning Susceptibility Analysis,Philip Gross; Albert Boulanger; Marta Arias; David L. Waltz; Philip M. Long; Charles Lawson; Roger Anderson; Matthew Koenig; Mark Mastrocinque; William Fairechio; John A. Johnson; Serena Lee; Frank Doherty; Arthur Kressner,,,iaai2006.txt
+18,2006,paper,TPBOSCourier: A Transportation Procurement System (for the Procurement of Courier Services),Andrew Lim; Zhou Xu; Brenda Cheang; Wee-Kit Ho; Steve Au-yeung,,,iaai2006.txt
+18,2006,paper,Constraint-Based Random Stimuli Generation for Hardware Verification,Yehuda Naveh; Michal Rimon; Itai Jaeger; Yoav Katz; Michael Vinov; Eitan Marcus; Gil Shurek,,,iaai2006.txt
+18,2006,paper,Machine Translation for Manufacturing: A Case Study at Ford Motor Company,Nestor Rychtyckyj,,,iaai2006.txt
+18,2006,paper,Expressive Commerce and Its Application to Sourcing,Tuomas Sandholm,,,iaai2006.txt
+18,2006,paper,CPM: Context-Aware Power Management in WLANs,Fahd Albinali; Chris Gniady,,,iaai2006.txt
+18,2006,paper,Design and Implementation of the CALO Query Manager,José Luis Ambite; Vinay K. Chaudhri; Richard Fikes; Jessica Jenkins; Sunil Mishra; Maria Muslea; Tomás E. Uribe; Guizhen Yang,,,iaai2006.txt
+18,2006,paper,MedEthEx: A Prototype Medical Ethics Advisor,Michael Anderson; Susan Leigh Anderson; Chris Armen,,,iaai2006.txt
+18,2006,paper,Building Explainable Artificial Intelligence Systems,Mark G. Core; H. Chad Lane; Michael van Lent; Dave Gomboc; Steve Solomon; Milton Rosenberg,,,iaai2006.txt
+18,2006,paper,Heuristic Search and Information Visualization Methods for School Redistricting,Marie desJardins; Blazej Bulka; Ryan Carr; Andrew Hunt; Priyang Rathod; Penny Rheingans,,,iaai2006.txt
+18,2006,paper,Monitoring Food Safety by Detecting Patterns in Consumer Complaints,Artur Dubrawski; Kimberly Elenberg; Andrew W. Moore; Maheshkumar Sabhnani,,,iaai2006.txt
+18,2006,paper,Hand Grip Pattern Recognition for Mobile User Interfaces,Kee-Eung Kim; Wook Chang; Sung-Jung Cho; Junghyun Shim; Hyunjeong Lee; Joonah Park; Youngbeom Lee; Sangryoung Kim,,,iaai2006.txt
+18,2006,paper,Trip Router with Individualized Preferences (TRIP): Incorporating Personalization into Route Planning,Julia Letchner; John Krumm; Eric Horvitz,,,iaai2006.txt
+18,2006,paper,Local Negotiation in Cellular Networks: From Theory to Practice,Raz Lin; Daphna Dor-Shifer; Sarit Kraus; David Sarne,,,iaai2006.txt
+18,2006,paper,Ontology Based Semantic Modeling for Chinese Ancient Architectures,Yong Liu; Congfu Xu; Qiong Zhang; Yunhe Pan,,,iaai2006.txt
+18,2006,paper,CM-Extractor: An Application for Automating Medical Quality Measures Abstraction in a Hospital Setting,Mark L. Morsch; Joel L. Vengco; Ronald E. Sheffer Jr.; Daniel T. Heinze,,,iaai2006.txt
+18,2006,paper,Visual Explanation of Evidence with Additive Classifiers,Brett Poulin; Roman Eisner; Duane Szafron; Paul Lu; Russell Greiner; David S. Wishart; Alona Fyshe; Brandon Pearcy; Cam Macdonell; John Anvik,,,iaai2006.txt
+18,2006,paper,A Sequential Covering Evolutionary Algorithm for Expressive Music Performance,Rafael Ramírez; Amaury Hazan; Jordi Marine; Esteban Maestre,,,iaai2006.txt
+18,2006,paper,AWDRAT: A Cognitive Middleware System for Information Survivability,Howard E. Shrobe; Robert Laddaga; Robert Balzer; Neil M. Goldman; David S. Wile; Marcelo Tallis; Tim Hollebeek; Alexander Egyed,,,iaai2006.txt
+18,2006,paper,Multiagent Coalition Formation for Computer-Supported Cooperative Learning,Leen-Kiat Soh; Nobel Khandaker; Hong Jiang,,,iaai2006.txt
+19,2007,paper,Using AI for e-Government Automatic Assessment of Immigration Application Forms,Andy Hon Wai Chun,,,iaai2007.txt
+19,2007,paper,The VITA Financial Services Sales Support Environment,Alexander Felfernig; Klaus Isak; Kalman Szabo; Peter Zachar,,,iaai2007.txt
+19,2007,paper,Biomind ArrayGenius and GeneGenius: Web Services Offering Microarray and SNP Data Analysis via Novel Machine Learning Methods,Ben Goertzel; Cassio Pennachin; Lúcio de Souza Coelho; Leonardo Shikida; Murilo Saraiva de Queiroz,,,iaai2007.txt
+19,2007,paper,MasDISPO: A Multiagent Decision Support System for Steel Production and Control,Sven Jacobi; Esteban León-Soto; Cristián Madrigal-Mora; Klaus Fischer,,,iaai2007.txt
+19,2007,paper,Custom DU® - A Web Based Business User Driven Automated Underwriting System,Srinivas Krovvidy; Robin Landsman; Steve Opdahl; Nancy Templeton; Sydnor Smalera,,,iaai2007.txt
+19,2007,paper,Journal-Ranking.com: An Online Interactive Journal Ranking System,Andrew Lim; Hong Ma; Qi Wen; Zhou Xu; Brenda Cheang; Bernard C. Y. Tan; Wenbin Zhu,,,iaai2007.txt
+19,2007,paper,The Virtual Solar-Terrestrial Observatory: A Deployed Semantic Web Application Case Study for Scientific Research,Deborah L. McGuinness; Peter Fox; Luca Cinquini; Patrick West; José García; James L. Benedict; Don Middleton,,,iaai2007.txt
+19,2007,paper,Fish Inspection System using a Parallel Neural Network Chip and Image Knowledge Builder Application,Anne Menendez; Guy Paillet,,,iaai2007.txt
+19,2007,paper,Enabling Intelligent Content Discovery on the Mobile Internet,Barry Smyth; Paul Cotter; Stephen Oman,,,iaai2007.txt
+19,2007,paper,"Coordinating Hundreds of Cooperative, Autonomous Vehicles in Warehouses",Peter R. Wurman; Raffaello D'Andrea; Mick Mountz,,,iaai2007.txt
+19,2007,paper,Real-Time Identification of Operating Room State from Video,Beenish Bhatia; Tim Oates; Yan Xiao; Peter Fu-Ming Hu,,,iaai2007.txt
+19,2007,paper,Wings for Pegasus: Creating Large-Scale Scientific Applications Using Semantic Representations of Computational Workflows,Yolanda Gil; Varun Ratnakar; Ewa Deelman; Gaurang Mehta; Jihie Kim,,,iaai2007.txt
+19,2007,paper,A Multi-Agent Approach to Distributed Rendering Optimization,Carlos González-Morcillo; Gerhard Weiss; Luis Jiménez; David Vallejo-Fernandez,,,iaai2007.txt
+19,2007,paper,Optimizing Anthrax Outbreak Detection Using Reinforcement Learning,Masoumeh T. Izadi; David L. Buckeridge,,,iaai2007.txt
+19,2007,paper,Supporting Feedback and Assessment of Digital Ink Answers to In-Class Exercises,Kimberle Koile; Kevin Chevalier; Michel Rbeiz; Adam Rogal; David Singer; Jordan Sorensen; Amanda Smith; Kah Seng Tay; Kenneth Wu,,,iaai2007.txt
+19,2007,paper,Adaptive Timeout Policies for Fast Fine-Grained Power Management,Branislav Kveton; Prashant Gandhi; Georgios Theocharous; Shie Mannor; Barbara Rosario; Nilesh Shah,,,iaai2007.txt
+19,2007,paper,RETALIATE: Learning Winning Policies in First-Person Shooter Games,Megan Smith; Stephen Lee-Urban; Héctor Muñoz-Avila,,,iaai2007.txt
+19,2007,paper,Machine Learning for Automatic Mapping of Planetary Surfaces,Tomasz F. Stepinski; Soumya Ghosh; Ricardo Vilalta,,,iaai2007.txt
+19,2007,paper,Optimal Multi-Agent Scheduling with Constraint Programming,Willem Jan van Hoeve; Carla P. Gomes; Bart Selman; Michele Lombardi,,,iaai2007.txt
+19,2007,paper,Stochastic Optimization for Collision Selection in High Energy Physics,Shimon Whiteson; Daniel Whiteson,,,iaai2007.txt
+19,2007,paper,An Integrated Development Environment and Architecture for Soar-Based Agents,Ari Yakir; Gal A. Kaminka,,,iaai2007.txt
+19,2007,paper,Adaptive Traitor Tracing with Bayesian Networks,Philip Zigoris; Hongxia Jin,,,iaai2007.txt
+20,2008,paper,Using AI for Olympic Equestrian Event Preparation,Andy Hon Wai Chun,,,iaai2008.txt
+20,2008,paper,A Case Study of AI Application on Language Instruction: CSIEC,Jiyou Jia,,,iaai2008.txt
+20,2008,paper,Tactical Language and Culture Training Systems: Using Artificial Intelligence to Teach Foreign Languages and Cultures,W. Lewis Johnson; André Valente,,,iaai2008.txt
+20,2008,paper,The Law of Choice and the Decision Not to Decide,David C. Wilson; Suzanne Leland; Kenneth Godwin; Andrew Baxter; Ashley Levy; Jamie Smart; Nadia Najjar; Jayakrishnan Andaparambil,,,iaai2008.txt
+20,2008,paper,Application of Artificial Intelligence to Operational Real-Time Clear-Air Turbulence Prediction,Jennifer Abernethy; Robert Sharman; Elizabeth Bradley,,,iaai2008.txt
+20,2008,paper,Reinforcement Learning for Vulnerability Assessment in Peer-to-Peer Networks,Scott Dejmal; Alan Fern; Thinh P. Nguyen,,,iaai2008.txt
+20,2008,paper,Learning Sparse Kernels from 3D Surfaces for Heart Wall Motion Abnormality Detection,Glenn Moo Fung; Sriram Krishnan; R. Bharat Rao; Hui Chen,,,iaai2008.txt
+20,2008,paper,Adaptive Treatment of Epilepsy via Batch-mode Reinforcement Learning,Arthur Guez; Robert D. Vincent; Massimo Avoli; Joelle Pineau,,,iaai2008.txt
+20,2008,paper,Enabling the Interoperability of Large-Scale Legacy Systems,Kalyan Moy Gupta; Michael Zang; Adam Gray; David W. Aha; Joe Kriege,,,iaai2008.txt
+20,2008,paper,Finding Ontological Correspondences for a Domain-Independent Natural Language Dialog Agent,Hamid Haidarian Shahri; Donald Perlis,,,iaai2008.txt
+20,2008,paper,Personalisation of Telecommunications Services as Combinatorial Optimisation,David Lesaint; Deepak Mehta; Barry O'Sullivan; Luis Quesada; Nic Wilson,,,iaai2008.txt
+20,2008,paper,Diagnosing Faults in Electrical Power Systems of Spacecraft and Aircraft,Ole J. Mengshoel; Adnan Darwiche; Keith Cascio; Mark Chavira; Scott Poll; N. Serdar Uckun,,,iaai2008.txt
+20,2008,paper,Local Search for Optimal Global Map Generation Using Mid-Decadal Landsat Images,Robert A. Morris; John Gasch; Lina Khatib; Steven Covington,,,iaai2008.txt
+20,2008,paper,Learning to Improve Earth Observation Flight Planning,Robert A. Morris; Nikunj C. Oza; Leslie Keely; Elif Kürklü; Anthony Strawa,,,iaai2008.txt
+20,2008,paper,On-line Recognition of Surgical Activity for Monitoring in the Operating Room,Nicolas Padoy; Tobias Blum; Hubertus Feußner; Marie-Odile Berger; Nassir Navab,,,iaai2008.txt
+20,2008,paper,COACH - Cumulative Online Algorithm for Classification of Handwriting Deficiencies,Ariella Richardson; Sarit Kraus; Patrice L. Weiss; Sara Rosenblum,,,iaai2008.txt
+20,2008,paper,Real-time Alert Correlation Using Stream Data Mining Techniques,Reza Sadoddin; Ali A. Ghorbani,,,iaai2008.txt
+20,2008,paper,A Hybrid Approach to Convoy Movement Planning in an Urban City,Ramesh Thangarajoo; Lucas Agussurja; Hoong Chuin Lau,,,iaai2008.txt
+20,2008,paper,In-the-Dark Network Traffic Classification Using Support Vector Machines,William H. Turkett Jr.; Andrew V. Karode; Errin W. Fulp,,,iaai2008.txt
+20,2008,paper,Crops Selection for Optimal Soil Planning using Multiobjective Evolutionary Algorithms,Christian von Lücken; Ricardo Brunelli,,,iaai2008.txt
+20,2008,paper,Semantic Web Development for Traditional Chinese Medicine,Zhaohui Wu; Tong Yu; Huajun Chen; Xiaohong Jiang; Chunying Zhou; Yu Zhang; Yuxin Mao; Yi Feng; Meng Cui; Aining Yin,,,iaai2008.txt
+20,2008,paper,A Vehicle Routing System to Solve a Periodic Vehicle Routing Problem for a Food Chain in Hong Kong,Jianfeng Zhu; Wenbin Zhu; Chan Hou Che; Andrew Lim,,,iaai2008.txt
+21,2009,paper,Estimating the Impact of Public and Private Strategies for Controlling an Epidemic: A Multi-Agent Approach,Christopher L. Barrett; Keith R. Bisset; Jonathan Leidig; Achla Marathe; Madhav V. Marathe,,,iaai2009.txt
+21,2009,paper,Evaluating User-Adaptive Systems: Lessons from Experiences with a Personalized Meeting Scheduling Assistant,Pauline M. Berry; Thierry Donneau-Golencer; Khang Duong; Melinda T. Gervasio; Bart Peintner; Neil Yorke-Smith,,,iaai2009.txt
+21,2009,paper,Enabling Data Quality with Lightweight Ontologies,Clint R. Bidlack,,,iaai2009.txt
+21,2009,paper,Simulation-based Optimization of Resource Placement and Emergency Response,Ronald Bjarnason; Prasad Tadepalli; Alan Fern; Carl Niedner,,,iaai2009.txt
+21,2009,paper,A Tool for Gas Turbine Maintenance Scheduling,Markus Bohlin; Kivanc Doganay; Per Kreuger; Rebecca Steinert; Mathias Wärja,,,iaai2009.txt
+21,2009,paper,Q-Strategy: Automated Bidding and Convergence in Computational Markets,Nikolay Borissov,,,iaai2009.txt
+21,2009,paper,Practical Attacks Against Authorship Recognition Techniques,Michael Robert Brennan; Rachel Greenstadt,,,iaai2009.txt
+21,2009,paper,Developing an End-to-End Planning Application from a Timeline Representation Framework,Amedeo Cesta; Gabriella Cortellessa; Simone Fratini; Angelo Oddi,,,iaai2009.txt
+21,2009,paper,Trading Robustness for Privacy in Decentralized Recommender Systems,Zunping Cheng; Neil Hurley,,,iaai2009.txt
+21,2009,paper,An Agent-based Commodity Trading Simulation,Shih-Fen Cheng; Yee Pin Lim,,,iaai2009.txt
+21,2009,paper,Learning by Demonstration to Support Military Planning and Decision Making,Thomas D. Garvey; Melinda T. Gervasio; Thomas J. Lee; Karen L. Myers; Carl Angiolillo; Matthew E. Gaston; Janette Knittel; Jake Kolojejchick,,,iaai2009.txt
+21,2009,paper,A Data-Mining Approach to 3D Realistic Render Setup Assistance,Carlos González-Morcillo; Lorenzo Manuel López-López; José Jesús Castro Sanchez; Bernhard Moser,,,iaai2009.txt
+21,2009,paper,BioPlanner: A Plan Adaptation Approach for the Discovery of Biological Pathways across Species,Li Jin; Keith S. Decker; Carl J. Schmidt,,,iaai2009.txt
+21,2009,paper,Pedagogical Discourse: Connecting Students to Past Discussions and Peer Mentors within an Online Discussion Board,Jihie Kim; Erin Shaw,,,iaai2009.txt
+21,2009,paper,Metropolitan Fixed Assets Change Judgment using Aerial Photographs,Hirokazu Koizumi; Hiroyuki Yagyu; Kazuaki Hashizume; Toshiyuki Kamiya; Kazuo Kunieda; Hideo Shimazu,,,iaai2009.txt
+21,2009,paper,An Emergency Landing Planner for Damaged Aircraft,Nicolas Meuleau; Christian Plaunt; David E. Smith; Tristan B. Smith,,,iaai2009.txt
+21,2009,paper,Automating Art Print Authentication Using Metric Learning,Charles Lincoln Parker; Paul Messier,,,iaai2009.txt
+21,2009,paper,Task Assistant: Personalized Task Management for Military Environments,Bart Peintner; Jason Dinger; Andres C. Rodriguez; Karen L. Myers,,,iaai2009.txt
+21,2009,paper,Real-time Automatic Price Prediction for eBay Online Trading,Ilya Raykhel; Dan Ventura,,,iaai2009.txt
+21,2009,paper,Archiving the Semantics of Digital Engineering Artifacts in CIBER-U,William C. Regli; Michael Grauer; Joseph Kopena; David Wilkie; Martin Piecyk; Jordan Osecki,,,iaai2009.txt
+21,2009,paper,TinyTermite: A Secure Routing Algorithm on Intel Mote 2 Sensor Network Platform,Mina Sartipi; Josh Patterson,,,iaai2009.txt
+21,2009,paper,Not So Naive Online Bayesian Spam Filter,Baojun Su; Congfu Xu,,,iaai2009.txt
+21,2009,paper,Hashigo: A Next-Generation Sketch Interactive System for Japanese Kanji,Paul Taele; Tracy Hammond,,,iaai2009.txt
+21,2009,paper,Application of the Actor-Critic Architecture to Functional Electrical Stimulation Control of a Human Arm,Philip S. Thomas; Antonie J. van den Bogert; Kathleen M. Jagodnik; Michael S. Branicky,,,iaai2009.txt
+21,2009,paper,Online Learning of Spacecraft Simulation Models,Justin R. Thomas; Christoph F. Eick,,,iaai2009.txt
+21,2009,paper,A Fully Automatic System for Restoration of Historical Document Images,Jie Wang; Michael S. Brown; Chew Lim Tan,,,iaai2009.txt
+21,2009,paper,Automated Critique of Sketched Mechanisms,Jon William Wetzel; Kenneth D. Forbus,,,iaai2009.txt
+21,2009,paper,Automatic Generation of Personal Chinese Handwriting by Capturing the Characteristics of Personal Handwriting,Songhua Xu; Tao Jin; Hao Jiang; Francis C. M. Lau,,,iaai2009.txt
+21,2009,paper,A Tool for Measuring the Reality of Technology Trends of Interest,Peter Z. Yeh; Colin A. Puri,,,iaai2009.txt
+21,2009,paper,An Ensemble Learning and Problem Solving Architecture for Airspace Management,Xiaoqin Zhang; Sung Wook Yoon; Phillip DiBona; Darren Scott Appling; Li Ding; Jana Doppa; Derek T. Green; Jinhong K. Guo; Ugur Kuter; Geoffrey Levine; Reid MacTavish; Daniel McFarlane; James Michaelis; Hala Mostafa; Santiago Ontañón; Charles Parker; Jainarayan Radhakrishnan; Antons Rebguns; Bhavesh Shrestha; Zhexuan Song; Ethan Trewhitt; Huzaifa Zafar; Chongjie Zhang; Daniel D. Corkill; Gerald DeJong; Thomas G. Dietterich; Subbarao Kambhampati; Victor R. Lesser; Deborah L. McGuinness; Ashwin Ram; Diana F. Spears; Prasad Tadepalli; Elizabeth T. Whitaker; Weng-Keen Wong; James A. Hendler; Martin O. Hofmann; Kenneth R. Whitebread,,,iaai2009.txt
+21,2009,paper,Using AI to Solve Inspection Scheduling Problem for a Buying Office,Xianhao Zhou; Songshan Guo; Chan Hou Che; Brenda Cheang; Andrew Lim; Hubert Kreuter; Janet Chow,,,iaai2009.txt
+22,2010,session,Deployed Papers,,,,iaai2010.txt
+22,2010,paper,Optimizing Limousine Service with AI,Andy Hon Wai Chun,Deployed Papers,,iaai2010.txt
+22,2010,paper,Surveillance of Parimutuel Wagering Integrity Using Expert Systems and Machine Learning,Roy S. Freedman; Isidore Sobkowski,Deployed Papers,,iaai2010.txt
+22,2010,paper,Practical Language Processing for Virtual Humans,Anton Leuski; David R. Traum,Deployed Papers,,iaai2010.txt
+22,2010,paper,AI-Based Software Defect Predictors: Applications and Benefits in a Case Study,Ayse Tosun; Ayse Basar Bener; Resat Kale,Deployed Papers,,iaai2010.txt
+22,2010,session,Emerging Papers,,,,iaai2010.txt
+22,2010,paper,Agent-Based Decision Support: A Case-Study on DSL Access Networks,Karsten Bsufka; Rainer Bye; Joël Chinnow; Stephan Schmidt; Leonid Batyuk,Emerging Papers,,iaai2010.txt
+22,2010,paper,Estimation of Human Internal Temperature from Wearable Physiological Sensors,Mark Jonathan Buller; William J. Tharion; Reed W. Hoyt; Odest Chadwicke Jenkins,Emerging Papers,,iaai2010.txt
+22,2010,paper,Design Privacy with Analogia Graph,Yang Cai; Joseph Laws; Nathaniel Bauernfeind,Emerging Papers,,iaai2010.txt
+22,2010,paper,Gaudii: An Automated Graphic Design Expert System,Carlos González-Morcillo; Victor Jose Martin; David Vallejo-Fernandez; José Jesús Castro Sanchez; Javier Albusac,Emerging Papers,,iaai2010.txt
+22,2010,paper,A Sketch Recognition System for Recognizing Free-Hand Course of Action Diagrams,Tracy Hammond; Drew Logsdon; Brandon Paulson; Joshua Johnston; Joshua M. Peschel; Aaron Wolin; Paul Taele,Emerging Papers,,iaai2010.txt
+22,2010,paper,A Centralized Multi-Agent Negotiation Approach to Collaborative Air Traffic Resource Management Planning,Peter A. Jarvis; Shawn R. Wolfe; Francis Y. Enomoto; Robert A. Nado; Maarten Sierhuis,Emerging Papers,,iaai2010.txt
+22,2010,paper,Predicting Falls of a Humanoid Robot through Machine Learning,Shivaram Kalyanakrishnan; Ambarish Goswami,Emerging Papers,,iaai2010.txt
+22,2010,paper,"A Wiki with Multiagent Tracking, Modeling, and Coalition Formation",Nobel Khandaker; Leen-Kiat Soh,Emerging Papers,,iaai2010.txt
+22,2010,paper,Reinforcement Learning for Closed-Loop Propofol Anesthesia: A Human Volunteer Study,Brett L. Moore; Periklis Panousis; Vivekanand Kulkarni; Larry D. Pyeatt; Anthony G. Doufas,Emerging Papers,,iaai2010.txt
+22,2010,paper,Towards Applying Interactive POMDPs to Real-World Adversary Modeling,Brenda Ng; Carol Meyers; Kofi Boakye; John J. Nitao,Emerging Papers,,iaai2010.txt
+22,2010,paper,Natural Language Aided Visual Query Building for Complex Data Access,Shimei Pan; Michelle X. Zhou; Keith Houck; Peter Kissa,Emerging Papers,,iaai2010.txt
+22,2010,paper,"Fast, Accurate, and Practical Identity Inference Using TV Remote Controls",Mariano Phielipp; Magdiel Galan; Richard Lee; Branislav Kveton; Jeffrey Hightower,Emerging Papers,,iaai2010.txt
+22,2010,paper,Providing Decision Support for Cosmogenic Isotope Dating,Laura Rassbach; Elizabeth Bradley; Kenneth M. Anderson,Emerging Papers,,iaai2010.txt
+22,2010,paper,A Testbed for Investigating Task Allocation Strategies between Air Traffic Controllers and Automated Agents,Nathan Schurr; Richard Good; Amy Alexander; Paul Picciano; Gabriel Ganberg; Michael Therrien; Bettina L. Beard; Jon Holbrook,Emerging Papers,,iaai2010.txt
+22,2010,paper,Ambulatory Energy Expenditure Estimation: A Machine Learning Approach,Junaith Shahabdeen; Amit S. Baxi; Lama Nachman,Emerging Papers,,iaai2010.txt
+22,2010,paper,"Sentiment Extraction: Integrating Statistical Parsing, Semantic Analysis, and Common Sense Reasoning",Lokendra Shastri; Anju G. Parvathy; Abhishek Kumar; John Wesley; Rajesh Balakrishnan,Emerging Papers,,iaai2010.txt
+22,2010,paper,Learning from Sensors and Past Experience in an Autonomous Oceanographic Probe,Albert Vilamala; Enric Plaza; Josep Lluís Arcos,Emerging Papers,,iaai2010.txt
+22,2010,paper,A Machine Learning Approach to the Detection of Fetal Hypoxia during Labor and Delivery,Philip A. Warrick; Emily F. Hamilton; Robert E. Kearney; Doina Precup,Emerging Papers,,iaai2010.txt
+22,2010,paper,Sketch Worksheets: A Sketch-Based Educational Software System,Panrong Yin; Kenneth D. Forbus; Jeffrey M. Usher; Bradley Sageman; Benjamin D. Jee,Emerging Papers,,iaai2010.txt
+23,2011,session,Deployed Papers,,,,iaai2011.txt
+23,2011,paper,NewsFinder: Automating an Artificial Intelligence News Service,Liang Dong; Reid G. Smith; Bruce G. Buchanan,Deployed Papers,,iaai2011.txt
+23,2011,paper,"The Glass Infrastructure: Using Common Sense to Create a Dynamic, Place-Based Social Information System",Catherine Havasi; Richard Borovoy; Boris Kizelshteyn; Polychronis Ypodimatopoulos; Jon Ferguson; Henry Holtzman; Andrew Lippman; Dan Schultz; Matthew Blackshaw; Greg T. Elliott; Chaki Ng,Deployed Papers,,iaai2011.txt
+23,2011,paper,Learning by Demonstration Technology for Military Planning and Decision Making: A Deployment Story,Karen L. Myers; Jake Kolojejchick; Carl Angiolillo; Tim Cummings; Tom Garvey; Melinda T. Gervasio; Will Haines; Chris Jones; Janette Knittel; David N. Morley; William Ommert; Scott Potter,Deployed Papers,,iaai2011.txt
+23,2011,paper,The News that Matters to You: Design and Deployment of a Personalized News Service,Mark Stefik; Lance Good,Deployed Papers,,iaai2011.txt
+23,2011,paper,Machine Learning and Sensor Fusion for Estimating Continuous Energy Expenditure,Nisarg Vyas; Jonathan Farringdon; David Andre; John Ivo Stivoric,Deployed Papers,,iaai2011.txt
+23,2011,session,Emerging Papers,,,,iaai2011.txt
+23,2011,paper,Testing Cyber Security with Simulated Humans,Jim Blythe; Aaron Botello; Joseph Sutton; David Mazzocco; Jerry Lin; Marc Spraragen; Michael Zyda,Emerging Papers,,iaai2011.txt
+23,2011,paper,A Machine Learning Based System for Semi-Automatically Redacting Documents,Chad M. Cumby; Rayid Ghani,Emerging Papers,,iaai2011.txt
+23,2011,paper,Online Planning to Control a Packaging Infeed System,Minh Binh Do; Lawrence Lee; Rong Zhou; Lara S. Crawford; Serdar Uckun,Emerging Papers,,iaai2011.txt
+23,2011,paper,The Stock Sonar - Sentiment Analysis of Stocks Based on a Hybrid Approach,Ronen Feldman; Benjamin Rosenfeld; Roy Bar-Haim; Moshe Fresko,Emerging Papers,,iaai2011.txt
+23,2011,paper,Learning a Skill-Teaching Curriculum with Dynamic Bayes Nets,Derek T. Green; Thomas J. Walsh; Paul R. Cohen; Yu-Han Chang,Emerging Papers,,iaai2011.txt
+23,2011,paper,Hybrid Qualitative Simulation of Military Operations,Thomas R. Hinrichs; Kenneth D. Forbus; Johan de Kleer; Sung Wook Yoon; Eric K. Jones; Robert Hyland; Jason Wilson,Emerging Papers,,iaai2011.txt
+23,2011,paper,Detecting Falls with Location Sensors and Accelerometers,Mitja Lustrek; Hristijan Gjoreski; Simon Kozina; Bozidara Cvetkovic; Violeta Mirchevska; Matjaz Gams,Emerging Papers,,iaai2011.txt
+23,2011,paper,Emerging Applications for Intelligent Diabetes Management,Cindy Marling; Matthew Wiley; Razvan C. Bunescu; Jay Shubrook; Frank Schwartz,Emerging Papers,,iaai2011.txt
+23,2011,paper,Designing Resilient Long-Reach Passive Optical Networks,Deepak Mehta; Barry O'Sullivan; Luis Quesada; Marco Ruffini; David B. Payne; Linda Doyle,Emerging Papers,,iaai2011.txt
+23,2011,paper,Monitoring Entities in an Uncertain World: Entity Resolution and Referential Integrity,Steven Minton; Sofus A. Macskassy; Peter M. LaMonica; Kane See; Craig A. Knoblock; Greg Barish; Matthew Michelson; Raymond A. Liuzzi,Emerging Papers,,iaai2011.txt
+23,2011,paper,Abductive Inference for Combat: Using SCARE-S2 to Find High-Value Targets in Afghanistan,Paulo Shakarian; Mago Nagel; Brittany Schuetzle; V. S. Subrahmanian,Emerging Papers,,iaai2011.txt
+23,2011,paper,Automatically Mapping Natural Language Requirements to Domain-Specific Process Models,Uthayasankar Thayasivam; Kunal Verma; Alex Kass; Reymonrod G. Vasquez,Emerging Papers,,iaai2011.txt
+23,2011,paper,Modeling Player Retention in Madden NFL 11,Ben George Weber; Michael John; Michael Mateas; Arnav Jhala,Emerging Papers,,iaai2011.txt
+23,2011,paper,Accelerating the Discovery of Data Quality Rules: A Case Study,Peter Z. Yeh; Colin A. Puri; Mark Wagman; Ajay K. Easo,Emerging Papers,,iaai2011.txt
+24,2012,session,Deployed Papers,,,,iaai2012.txt
+24,2012,paper,Advisor Agent Support for Issue Tracking in Medical Device Development,Touby Drew; Maria L. Gini,Deployed Papers,,iaai2012.txt
+24,2012,paper,A Real-Time Decision Support System for High Cost Oil-Well Drilling Operations,Odd Erik Gundersen; Frode Sørmo; Agnar Aamodt; Pål Skalle,Deployed Papers,,iaai2012.txt
+24,2012,paper,Statistical Anomaly Detection for Train Fleets,Anders Holst; Markus Bohlin; Jan Ekman; Ola Sellin; Björn Lindström; Stefan Larsen,Deployed Papers,,iaai2012.txt
+24,2012,paper,Transcription System Using Automatic Speech Recognition for the Japanese Parliament (Diet),Tatsuya Kawahara,Deployed Papers,,iaai2012.txt
+24,2012,paper,eBird: A Human/Computer Learning Network for Biodiversity Conservation and Research,Steve Kelling; Jeff Gerbracht; Daniel Fink; Carl Lagoze; Weng-Keen Wong; Jun Yu; Theodoros Damoulas; Carla P. Gomes,Deployed Papers,,iaai2012.txt
+24,2012,paper,Using AI Local Search to Improve an OR Optimizer,Filipa Morgado; Ricardo L. Saldanha; Jorge Roussado; Luis Albino; Ernesto M. Morgado; João P. Martins,Deployed Papers,,iaai2012.txt
+24,2012,paper,Applying Automated Language Translation at a Global Enterprise Level,Nestor Rychtyckyj; Craig Plesco,Deployed Papers,,iaai2012.txt
+24,2012,paper,Mechanix: A Sketch-Based Tutoring System for Statics Courses,Stephanie Valentine; Francisco Vides; George Lucchese; David Turner; Hong-hoe Kim; Wenzhe Li; Julie Linsey; Tracy Hammond,Deployed Papers,,iaai2012.txt
+24,2012,session,Emerging Papers,,,,iaai2012.txt
+24,2012,paper,Applying Constraint Programming to Incorporate Engineering Methodologies into the Design Process of Complex Systems,Odellia Boni; Fabiana Fournier; Nir Mashkif; Yehuda Naveh; Aviad Sela; Uri Shani; Zvi Lando; Alon Modai,Emerging Papers,,iaai2012.txt
+24,2012,paper,Using Quantitative Information to Improve Analogical Matching Between Sketches,Maria de los Angeles Chang; Kenneth D. Forbus,Emerging Papers,,iaai2012.txt
+24,2012,paper,A Methodology for Deploying the Max-Sum Algorithm and a Case Study on Unmanned Aerial Vehicles,Francesco Maria Delle Fave; Alessandro Farinelli; Alex Rogers; Nick R. Jennings,Emerging Papers,,iaai2012.txt
+24,2012,paper,Toward Habitable Assistance from Spoken Dialogue Systems,Susan L. Epstein; Rebecca J. Passonneau; Tiziana Ligorio; Joshua B. Gordon,Emerging Papers,,iaai2012.txt
+24,2012,paper,Integrating Learner Help Requests Using a POMDP in an Adaptive Training System,Jeremiah T. Folsom-Kovarik; Gita Sukthankar; Sae Lynne Schatz,Emerging Papers,,iaai2012.txt
+24,2012,paper,Using POMDPs to Control an Accuracy-Processing Time Trade-Off in Video Surveillance,Komal Kapoor; Christopher Amato; Nisheeth Srivastava; Paul R. Schrater,Emerging Papers,,iaai2012.txt
+24,2012,paper,Intelligent Computation of Reachability Sets for Space Missions,Erik Edmund Komendera; Daniel J. Scheeres; Elizabeth Bradley,Emerging Papers,,iaai2012.txt
+24,2012,paper,Using a Critic to Promote Less Popular Candidates in a People-to-People Recommender System,Alfred Krzywicki; Wayne Wobcke; Xiongcai Cai; Michael Bain; Ashesh Mahidadia; Paul Compton; Yang Sok Kim,Emerging Papers,,iaai2012.txt
+24,2012,paper,Local Search for Designing Noise-Minimal Rotorcraft Approach Trajectories,Robert A. Morris; K. Brent Venable; Marco Pegoraro; James Lindsay,Emerging Papers,,iaai2012.txt
+24,2012,paper,Learning Driver's Behavior to Improve the Acceptance of Adaptive Cruise Control,Avi Rosenfeld; Zevi Bareket; Claudia V. Goldman; Sarit Kraus; David J. LeBlanc; Omer Tsimhoni,Emerging Papers,,iaai2012.txt
+24,2012,paper,Multi-Agent Simulation of En-Route Human Air-Traffic Controller,David Sislák; Premysl Volf; Michal Pechoucek; Christopher T. Cannon; Duc N. Nguyen; William C. Regli,Emerging Papers,,iaai2012.txt
+24,2012,paper,QuickPup: A Heuristic Backtracking Algorithm for the Partner Units Configuration Problem,Erich Christian Teppan; Gerhard Friedrich; Andreas A. Falkner,Emerging Papers,,iaai2012.txt
+24,2012,paper,Cost-Sensitive Risk Stratification in the Diagnosis of Heart Disease,Selen Uguroglu; Mark Doyle; Robert Biederman; Jaime G. Carbonell,Emerging Papers,,iaai2012.txt
+24,2012,paper,Statistical Relational Learning to Predict Primary Myocardial Infarction from Electronic Health Records,Jeremy C. Weiss; Sriraam Natarajan; Peggy L. Peissig; Catherine A. McCarty; David Page,Emerging Papers,,iaai2012.txt
+24,2012,paper,TRUSTS: Scheduling Randomized Patrols for Fare Inspection in Transit Systems,Zhengyu Yin; Albert Xin Jiang; Matthew Paul Johnson; Christopher Kiekintveld; Kevin Leyton-Brown; Tuomas Sandholm; Milind Tambe; John P. Sullivan,Emerging Papers,,iaai2012.txt
+25,2013,session,Deployed Papers,,,,iaai2013.txt
+25,2013,paper,An Antimicrobial Prescription Surveillance System that Learns from Experience,Mathieu Beaudoin; Froduald Kabanza; Vincent Nault; Louis Valiquette,Deployed Papers,,iaai2013.txt
+25,2013,paper,The Deployment of a Constraint-Based Dental School Timetabling System,Hadrien Cambazard; Barry O'Sullivan; Helmut Simonis,Deployed Papers,,iaai2013.txt
+25,2013,paper,Integrating Digital Pens in Breast Imaging for Instant Knowledge Acquisition,Daniel Sonntag; Markus Weber; Matthias Hammon; Alexander Cavallaro,Deployed Papers,,iaai2013.txt
+25,2013,paper,USI Answers: Natural Language Question Answering Over (Semi-) Structured Industry Data,Ulli Waltinger; Dan Tecuci; Mihaela Olteanu; Vlad Mocanu; Sean Sullivan,Deployed Papers,,iaai2013.txt
+25,2013,paper,GRADE: Machine Learning Support for Graduate Admissions,Austin Waters; Risto Miikkulainen,Deployed Papers,,iaai2013.txt
+25,2013,session,Emerging Papers,,,,iaai2013.txt
+25,2013,paper,Leveraging Crowdsourcing to Detect Improper Tasks in Crowdsourcing Marketplaces,Yukino Baba; Hisashi Kashima; Kei Kinoshita; Goushi Yamaguchi; Yosuke Akiyoshi,Emerging Papers,,iaai2013.txt
+25,2013,paper,Interactive Information Extraction and Navigation to Enable Effective Link Analysis and Visualization of Unstructured Text,Emily Budlong; Carrie Pine; Mark Zappavigna; James Homer; Charles Proefrock; John Gucwa; Michael Crystal; Ralph M. Weischedel,Emerging Papers,,iaai2013.txt
+25,2013,paper,Policies to Optimize Work Performance and Thermal Safety in Exercising Humans,Mark Jonathan Buller; Eric Sodomka; William J. Tharion; Cynthia Clements; Reed W. Hoyt; Odest Chadwicke Jenkins,Emerging Papers,,iaai2013.txt
+25,2013,paper,Clustering Hand-Drawn Sketches via Analogical Generalization,Maria de los Angeles Chang; Kenneth D. Forbus,Emerging Papers,,iaai2013.txt
+25,2013,paper,Train Outstable Scheduling as Constraint Satisfaction,Andy Hon Wai Chun,Emerging Papers,,iaai2013.txt
+25,2013,paper,Timed Probabilistic Automaton: A Bridge between Raven and Song Scope for Automatic Species Recognition,Shufei Duan; Jinglan Zhang; Paul Roe; Jason Wimmer; Xueyan Dong; Anthony Truskinger; Michael W. Towsey,Emerging Papers,,iaai2013.txt
+25,2013,paper,Balancing the Traveling Tournament Problem for Weekday and Weekend Games,Richard Hoshino; Ken-ichi Kawarabayashi,Emerging Papers,,iaai2013.txt
+25,2013,paper,Assessing the Predictability of Hospital Readmission Using Machine Learning,Arian Hosseinzadeh; Masoumeh T. Izadi; Aman Verma; Doina Precup; David L. Buckeridge,Emerging Papers,,iaai2013.txt
+25,2013,paper,Detection and Prediction of Adverse and Anomalous Events in Medical Robots,Kai Liang; Feng Cao; Zhuofu Bai; Mark Renfrew; Murat Cenk Cavusoglu; Andy Podgurski; Soumya Ray,Emerging Papers,,iaai2013.txt
+25,2013,paper,Detecting the Moment of Snap in Real-World Football Videos,Behrooz Mahasseni; Sheng Chen; Alan Fern; Sinisa Todorovic,Emerging Papers,,iaai2013.txt
+25,2013,paper,Multiagent Router Throttling: Decentralized Coordinated Response Against DDoS Attacks,Kleanthis Malialis; Daniel Kudenko,Emerging Papers,,iaai2013.txt
+25,2013,paper,Early Prediction of Coronary Artery Calcification Levels Using Machine Learning,Sriraam Natarajan; Kristian Kersting; Edward Hak-Sing Ip; David R. Jacobs Jr.; Jeffrey Carr,Emerging Papers,,iaai2013.txt
+25,2013,paper,Scalable Randomized Patrolling for Securing Rapid Transit Networks,Pradeep Varakantham; Hoong Chuin Lau; Zhi Yuan,Emerging Papers,,iaai2013.txt
+25,2013,paper,Case-Based Meta-Prediction for Bioinformatics,Xi Yun; Susan L. Epstein; Weiwei Han; Lei Xie,Emerging Papers,,iaai2013.txt
+25,2013,paper,Physical Activity Recognition from Accelerometer Data Using a Multi-Scale Ensemble Method,Yonglei Zheng; Weng-Keen Wong; Xinze Guan; Stewart Trost,Emerging Papers,,iaai2013.txt
+25,2013,session,Challenge Papers,,,,iaai2013.txt
+25,2013,paper,Scalable Models for Patterns of Life,Jeremiah T. Folsom-Kovarik; Sae Lynne Schatz; Randolph M. Jones; Kathleen Bartlett; Robert E. Wray,Challenge Papers,,iaai2013.txt
+26,2014,session,Deployed Papers,,,,iaai2014.txt
+26,2014,paper,Predictive Models for Determining If and When to Display Online Lead Forms,Tim Chan; Joseph I; Carlos Macasaet; Daniel Kang; Robert M. Hardy; Carlos Ruiz; Rigel Porras; Brian Baron; Karim Qazi; Padraic Hannon; Tomonori Honda,Deployed Papers,,iaai2014.txt
+26,2014,paper,Engineering Works Scheduling for Hong Kong's Rail Network,Andy Hon Wai Chun; Ted Yiu Tat Suen,Deployed Papers,,iaai2014.txt
+26,2014,paper,THink: Inferring Cognitive Status from Subtle Behaviors,Randall Davis; David J. Libon; Rhoda Au; David Pitman; Dana L. Penney,Deployed Papers,,iaai2014.txt
+26,2014,paper,The Quest Draft: An Automated Course Allocation Algorithm,Richard Hoshino; Caleb Raible-Clark,Deployed Papers,,iaai2014.txt
+26,2014,paper,Evaluation and Deployment of a People-to-People Recommender in Online Dating,Alfred Krzywicki; Wayne Wobcke; Yang Sok Kim; Xiongcai Cai; Michael Bain; Paul Compton; Ashesh Mahidadia,Deployed Papers,,iaai2014.txt
+26,2014,paper,Deploying CommunityCommands: A Software Command Recommender System Case Study,Wei Li; Justin Matejka; Tovi Grossman; George W. Fitzmaurice,Deployed Papers,,iaai2014.txt
+26,2014,paper,CiteSeerX: AI in a Digital Library Search Engine,Jian Wu; Kyle Mark Williams; Hung-Hsuan Chen; Madian Khabsa; Cornelia Caragea; Alexander Ororbia; Douglas Jordan; C. Lee Giles,Deployed Papers,,iaai2014.txt
+26,2014,session,Emerging Application Papers,,,,iaai2014.txt
+26,2014,paper,Pattern Discovery in Protein Networks Reveals High-Confidence Predictions of Novel Interactions,Hazem Radwan Ahmed; Janice I. Glasgow,Emerging Application Papers,,iaai2014.txt
+26,2014,paper,Crowdsourcing for Multiple-Choice Question Answering,Bahadir Ismail Aydin; Yavuz Selim Yilmaz; Yaliang Li; Qi Li; Jing Gao; Murat Demirbas,Emerging Application Papers,,iaai2014.txt
+26,2014,paper,Advice Provision for Energy Saving in Automobile Climate Control Systems,Amos Azaria; Sarit Kraus; Claudia V. Goldman; Omer Tsimhoni,Emerging Application Papers,,iaai2014.txt
+26,2014,paper,A Smart Range Helping Cognitively-Impaired Persons Cooking,Bruno Bouchard; Kevin Bouchard; Abdenour Bouzouane,Emerging Application Papers,,iaai2014.txt
+26,2014,paper,STREETS: Game-Theoretic Traffic Patrolling with Exploration and Exploitation,Matthew Brown; Sandhya Saisubramanian; Pradeep Varakantham; Milind Tambe,Emerging Application Papers,,iaai2014.txt
+26,2014,paper,Swissnoise: Online Polls with Game-Theoretic Incentives,Florent Garcin; Boi Faltings,Emerging Application Papers,,iaai2014.txt
+26,2014,paper,Robust Protection of Fisheries with COmPASS,William B. Haskell; Debarun Kar; Fei Fang; Milind Tambe; Sam Cheung; Elizabeth Denicola,Emerging Application Papers,,iaai2014.txt
+26,2014,paper,Optimizing a Start-Stop Controller Using Policy Search,Noel Hollingsworth; Jason Meyer; Ryan McGee; Jeffrey Doering; George Dimitri Konidaris; Leslie Pack Kaelbling,Emerging Application Papers,,iaai2014.txt
+26,2014,paper,A Unified Framework for Augmented Reality and Knowledge-Based Systems in Maintaining Aircraft,GeunSik Jo; Kyeong-Jin Oh; Inay Ha; Kee-Sung Lee; Myung-Duk Hong; Ulrich Neumann; Suya You,Emerging Application Papers,,iaai2014.txt
+26,2014,paper,A Schedule Optimization Tool for Destructive and Non-Destructive Vehicle Tests,Jeremy Ludwig; Annaka Kalton; Robert Richards; Brian Bautsch; Craig Markusic; J. Schumacher,Emerging Application Papers,,iaai2014.txt
+26,2014,paper,AI-MIX: Using Automated Planning to Steer Human Workers Towards Better Crowdsourced Plans,Lydia Manikonda; Tathagata Chakraborti; Sushovan De; Kartik Talamadupula; Subbarao Kambhampati,Emerging Application Papers,,iaai2014.txt
+26,2014,paper,A Speech-Driven Second Screen Application for TV Program Discovery,Peter Z. Yeh; Benjamin Douglas; William Jarrold; Adwait Ratnaparkhi; Deepak Ramachandran; Peter F. Patel-Schneider; Stephen Laverty; Nirvana Tikku; Sean Brown; Jeremy Mendel,Emerging Application Papers,,iaai2014.txt
+26,2014,paper,Clustering Species Accumulation Curves to Identify Skill Levels of Citizen Scientists Participating in the eBird Project,Jun Yu; Weng-Keen Wong; Steve Kelling,Emerging Application Papers,,iaai2014.txt
+26,2014,paper,StrokeBank: Automating Personalized Chinese Handwriting Generation,Alfred Zong; Yuke Zhu,Emerging Application Papers,,iaai2014.txt
+27,2015,session,Deployed Papers,,,,iaai2015.txt
+27,2015,paper,Activity Planning for a Lunar Orbital Mission,John L. Bresina,Deployed Papers,,iaai2015.txt
+27,2015,paper,Robust System for Identifying Procurement Fraud,Amit Dhurandhar; Rajesh Kumar Ravi; Bruce Graves; Gopikrishnan Maniachari; Markus Ettl,Deployed Papers,,iaai2015.txt
+27,2015,paper,Position Assignment on an Enterprise Level Using Combinatorial Optimization,Leonard Kinnaird-Heether; Chris Dorman,Deployed Papers,,iaai2015.txt
+27,2015,paper,"Graph Analysis for Detecting Fraud, Waste, and Abuse in Healthcare Data",Juan Liu; Eric Bier; Aaron Wilson; Tomonori Honda; Kumar Sricharan; Leilani Gilpin; John Alexis Guerra Gómez; Daniel Davies,Deployed Papers,,iaai2015.txt
+27,2015,paper,Planned Protest Modeling in News and Social Media,Sathappan Muthiah; Bert Huang; Jaime Arredondo; David Mares; Lise Getoor; Graham Katz; Naren Ramakrishnan,Deployed Papers,,iaai2015.txt
+27,2015,paper,Process Diagnosis System (PDS) - A 30 Year History,Edward D. Thompson; Ethan Frolich; James C. Bellows; Benjamin E. Bassford; Edward J. Skiko; Mark S. Fox,Deployed Papers,,iaai2015.txt
+27,2015,session,Emerging Application Papers,,,,iaai2015.txt
+27,2015,paper,Maestoso: An Intelligent Educational Sketching Tool for Learning Music Theory,Paul Taele; Laura Barreto; Tracy Hammond,Emerging Application Papers,,iaai2015.txt
+27,2015,paper,Named Entity Recognition in Travel-Related Search Queries,Brooke Cowan; Sven Zethelius; Brittany Luk; Teodora Baras; Prachi Ukarde; Daodao Zhang,Emerging Application Papers,,iaai2015.txt
+27,2015,paper,Automated Problem List Generation from Electronic Medical Records in IBM Watson,Murthy V. Devarakonda; Ching-Huei Tsou,Emerging Application Papers,,iaai2015.txt
+27,2015,paper,Using Qualitative Spatial Logic for Validating Crowd-Sourced Geospatial Data,Heshan Du; Hai H. Nguyen; Natasha Alechina; Brian Logan; Michael Jackson; John Goodwin,Emerging Application Papers,,iaai2015.txt
+27,2015,paper,Day-Ahead Hail Prediction Integrating Machine Learning with Storm-Scale Numerical Weather Models,David John Gagne II; Amy McGovern; Jerald Brotzge; Michael Coniglio; James Correia Jr.; Ming Xue,Emerging Application Papers,,iaai2015.txt
+27,2015,paper,Capturing Human Route Preferences From Track Information: New Results,Johnathan Gohde; Mark S. Boddy; Hazel Shackleton; Steve Johnston,Emerging Application Papers,,iaai2015.txt
+27,2015,paper,Design and Experiment of a Collaborative Planning Service for NetCentric International Brigade Command,Christophe Guettier; Willy Lamal; Israel Mayk; Jacques Yelloz,Emerging Application Papers,,iaai2015.txt
+27,2015,paper,Aggregating User Input in Ecology Citizen Science Projects,Greg Hines; Alexandra Swanson; Margaret Kosmala; Chris J. Lintott,Emerging Application Papers,,iaai2015.txt
+27,2015,paper,Leveraging Ontologies to Improve Model Generalization Automatically with Online Data Sources,Sasin Janpuangtong; Dylan A. Shell,Emerging Application Papers,,iaai2015.txt
+27,2015,paper,HACKAR: Helpful Advice for Code Knowledge and Attack Resilience,Ugur Kuter; Mark H. Burstein; J. Benton; Daniel Bryce; Jordan Tyler Thayer; Steve McCoy,Emerging Application Papers,,iaai2015.txt
+27,2015,paper,A Robust and Extensible Tool for Data Integration Using Data Type Models,Andres Quiroz; Eric Huang; Luca Ceriani,Emerging Application Papers,,iaai2015.txt
+27,2015,paper,Preventing HIV Spread in Homeless Populations Using PSINET,Amulya Yadav; Leandro Soriano Marcolino; Eric Rice; Robin Petering; Hailey Winetrobe; Harmony Rhoades; Milind Tambe; Heather Carmichael,Emerging Application Papers,,iaai2015.txt
+27,2015,paper,SKILL: A System for Skill Identification and Normalization,Meng Zhao; Faizan Javed; Ferosh Jacob; Matt McNair,Emerging Application Papers,,iaai2015.txt
+27,2015,session,Challenge Papers,,,,iaai2015.txt
+27,2015,paper,Elementary School Science and Math Tests as a Driver for AI: Take the Aristo Challenge!,Peter Clark,Challenge Papers,,iaai2015.txt
+27,2015,paper,Time-Varying Clusters in Large-Scale Flow Cytometry,Jeremy Hyrkas; Daniel Halperin; Bill Howe,Challenge Papers,,iaai2015.txt
+27,2015,paper,The Winograd Schema Challenge: Evaluating Progress in Commonsense Reasoning,Leora Morgenstern; Charles L. Ortiz Jr.,Challenge Papers,,iaai2015.txt
+28,2016,session,Deployed Papers,,,,iaai2016.txt
+28,2016,paper,Deploying PAWS: Field Optimization of the Protection Assistant for Wildlife Security,Fei Fang; Thanh Hong Nguyen; Rob Pickles; Wai Y. Lam; Gopalasamy R. Clements; Bo An; Amandeep Singh; Milind Tambe; Andrew Lemieux,Deployed Papers,,iaai2016.txt
+28,2016,paper,Ontology Re-Engineering: A Case Study from the Automotive Industry,Nestor Rychtyckyj; Venkatesh Raman; Baskaran Sankaranarayanan; P. Sreenivasa Kumar; Deepak Khemani,Deployed Papers,,iaai2016.txt
+28,2016,paper,Deploying nEmesis: Preventing Foodborne Illness by Data Mining Social Media,Adam Sadilek; Henry A. Kautz; Lauren DiPrete; Brian Labus; Eric Portman; Jack Teitel; Vincent Silenzio,Deployed Papers,,iaai2016.txt
+28,2016,session,Emerging Application Papers,,,,iaai2016.txt
+28,2016,paper,An Autonomous Override System to Prevent Airborne Loss of Control,Sweewarman Balachandran; Ella M. Atkins,Emerging Application Papers,,iaai2016.txt
+28,2016,paper,Document Type Classification in Online Digital Libraries,Cornelia Caragea; Jian Wu; Sujatha Das Gollapalli; C. Lee Giles,Emerging Application Papers,,iaai2016.txt
+28,2016,paper,Data-Augmented Software Diagnosis,Amir Elmishali; Roni Stern; Meir Kalech,Emerging Application Papers,,iaai2016.txt
+28,2016,paper,Automated Regression Testing Using Constraint Programming,Arnaud Gotlieb; Mats Carlsson; Marius Liaaen; Dusica Marijan; Alexandre Petillon,Emerging Application Papers,,iaai2016.txt
+28,2016,paper,Wikipedia in the Tourism Industry: Forecasting Demand and Modeling Usage Behavior,Pejman Khadivi; Naren Ramakrishnan,Emerging Application Papers,,iaai2016.txt
+28,2016,paper,Optimizing Energy Costs in a Zinc and Lead Mine,Alan Kinsella; Alan F. Smeaton; Barry Hurley; Barry O'Sullivan; Helmut Simonis,Emerging Application Papers,,iaai2016.txt
+28,2016,paper,Automated Capture and Execution of Manufacturability Rules Using Inductive Logic Programming,Abha Moitra; Ravi Palla; Arvind Rangarajan,Emerging Application Papers,,iaai2016.txt
+28,2016,paper,MetaSeer.STEM: Towards Automating Meta-Analyses,Kishore Neppalli; Cornelia Caragea; Robin Mayes; Kim Nimon; Fred Oswald,Emerging Application Papers,,iaai2016.txt
+28,2016,paper,Data Driven Game Theoretic Cyber Threat Mitigation,John Robertson; Vivin Paliath; Jana Shakarian; Amanda Thart; Paulo Shakarian,Emerging Application Papers,,iaai2016.txt
+28,2016,paper,Automated Volumetric Intravascular Plaque Classification Using Optical Coherence Tomography (OCT),Ronny Shalev; Daisuke Nakamura; Setsu Nishino; Andrew M. Rollins; Hiram G. Bezerra; David L. Wilson; Soumya Ray,Emerging Application Papers,,iaai2016.txt
+28,2016,paper,A Hidden Markov Model Approach to Infer Timescales for High-Resolution Climate Archives,Mai Winstrup,Emerging Application Papers,,iaai2016.txt
+28,2016,session,Challenge Papers,,,,iaai2016.txt
+28,2016,paper,Infusing Human Factors into Algorithmic Crowdsourcing,Han Yu; Chunyan Miao; Zhiqi Shen; Jun Lin; Cyril Leung; Qiang Yang,Challenge Papers,,iaai2016.txt
+29,2017,session,Deployed Papers,,,,iaai2017.txt
+29,2017,paper,Large-Scale Occupational Skills Normalization for Online Recruitment,Faizan Javed; Phuong Hoang; Thomas Mahoney; Matt McNair,Deployed Papers,,iaai2017.txt
+29,2017,paper,Phase-Mapper: An AI Platform to Accelerate High Throughput Materials Discovery,Yexiang Xue; Junwen Bai; Ronan Le Bras; Brendan H. Rappazzo; Richard Bernstein; Johan Bjorck; Liane Longpre; Santosh K. Suram; Robert Bruce van Dover; John M. Gregoire; Carla P. Gomes,Deployed Papers,,iaai2017.txt
+29,2017,session,Emerging Application Papers,,,,iaai2017.txt
+29,2017,paper,A Machine Learning Approach for Semantic Structuring of Scientific Charts in Scholarly Documents,Rabah A. Al-Zaidy; C. Lee Giles,Emerging Application Papers,,iaai2017.txt
+29,2017,paper,ParkUs: A Novel Vehicle Parking Detection System,Pietro Edoardo Carnelli; Joy Yeh; Mahesh Sooriyabandara; Aftab Khan,Emerging Application Papers,,iaai2017.txt
+29,2017,paper,UbuntuWorld 1.0 LTS - A Platform for Automated Problem Solving & Troubleshooting in the Ubuntu OS,Tathagata Chakraborti; Kartik Talamadupula; Kshitij P. Fadnis; Murray Campbell; Subbarao Kambhampati,Emerging Application Papers,,iaai2017.txt
+29,2017,paper,Calories Prediction from Food Images,Manal Chokr; Shady Elbassuoni,Emerging Application Papers,,iaai2017.txt
+29,2017,paper,Real-Time Indoor Localization in Smart Homes Using Semi-Supervised Learning,Negar Ghourchian; Michel Allegue-Martínez; Doina Precup,Emerging Application Papers,,iaai2017.txt
+29,2017,paper,Constraint-Based Verification of a Mobile App Game Designed for Nudging People to Attend Cancer Screening,Arnaud Gotlieb; Marine Louarn; Mari Nygård; Tomás Ruiz-López; Sagar Sen; Roberta Gori,Emerging Application Papers,,iaai2017.txt
+29,2017,paper,Predicting Fuel Consumption and Flight Delays for Low-Cost Airlines,Yuji Horiguchi; Yukino Baba; Hisashi Kashima; Masahito Suzuki; Hiroki Kayahara; Jun Maeno,Emerging Application Papers,,iaai2017.txt
+29,2017,paper,Cracks Under Pressure? Burst Prediction in Water Networks Using Dynamic Metrics,Gollakota Kaushik; Abinaya Manimaran; Arunchandar Vasan; Venkatesh Sarangan; Anand Sivasubramaniam,Emerging Application Papers,,iaai2017.txt
+29,2017,paper,Determining Relative Airport Threats from News and Social Media,Rupinder Paul Khandpur; Taoran Ji; Yue Ning; Liang Zhao; Chang-Tien Lu; Erik R. Smith; Christopher Adams; Naren Ramakrishnan,Emerging Application Papers,,iaai2017.txt
+29,2017,paper,Risk-Aware Planning: Methods and Case Study for Safer Driving Routes,John Krumm; Eric Horvitz,Emerging Application Papers,,iaai2017.txt
+29,2017,paper,Designing Better Playlists with Monte Carlo Tree Search,Elad Liebman; Piyush Khandelwal; Maytal Saar-Tsechansky; Peter Stone,Emerging Application Papers,,iaai2017.txt
+29,2017,paper,On Designing a Social Coach to Promote Regular Aerobic Exercise,Shiwali Mohan; Anusha Venkatakrishnan; Michael Silva; Peter Pirolli,Emerging Application Papers,,iaai2017.txt
+29,2017,paper,Crowdsensing Air Quality with Camera-Enabled Mobile Devices,Zhengxiang Pan; Han Yu; Chunyan Miao; Cyril Leung,Emerging Application Papers,,iaai2017.txt
+29,2017,paper,Optimal Sequential Drilling for Hydrocarbon Field Development Planning,Ruben Rodriguez Torrado; Jesus Rios; Gerald Tesauro,Emerging Application Papers,,iaai2017.txt
+29,2017,paper,"Predictive Off-Policy Policy Evaluation for Nonstationary Decision Problems, with Applications to Digital Marketing",Philip S. Thomas; Georgios Theocharous; Mohammad Ghavamzadeh; Ishan Durugkar; Emma Brunskill,Emerging Application Papers,,iaai2017.txt
+29,2017,paper,Using Deep and Convolutional Neural Networks for Accurate Emotion Classification on DEAP Dataset,Samarth Tripathi; Shrinivas Acharya; Ranti Dev Sharma; Sudhanshu Mittal; Samit Bhattacharya,Emerging Application Papers,,iaai2017.txt
+29,2017,paper,A Logic Based Approach to Answering Questions about Alternatives in DIY Domains,Yi Wang; Joohyung Lee; Doo Soon Kim,Emerging Application Papers,,iaai2017.txt
+29,2017,session,Challenge Papers,,,,iaai2017.txt
+29,2017,paper,Automated Data Cleansing through Meta-Learning,Ian Gemp; Georgios Theocharous; Mohammad Ghavamzadeh,Challenge Papers,,iaai2017.txt
+29,2017,paper,Explainable Agency for Intelligent Autonomous Systems,Pat Langley; Ben Meadows; Mohan Sridharan; Dongkyu Choi,Challenge Papers,,iaai2017.txt
+30,2018,session,Challenge Papers,,,,iaai2018.txt
+30,2018,paper,Batting Order Setup in One Day International Cricket,Masoumeh Izadi; Simranjeet Narula,Challenge Papers,,iaai2018.txt
+30,2018,paper,AI Challenges in Synthetic Biology Engineering,Fusun Yaman; Aaron Adler; Jacob Beal,Challenge Papers,,iaai2018.txt
+30,2018,session,Deployed,,,,iaai2018.txt
+30,2018,paper,SmartHS: An AI Platform for Improving Government Service Provision,Yongqing Zheng; Han Yu; Lizhen Cui; Chunyan Miao; Cyril Leung; Qiang Yang,Deployed,,iaai2018.txt
+30,2018,paper,An Automated Employee Timetabling System for Small Businesses,Richard Hoshino; Aaron Slobodin; William Bernoudy,Deployed,,iaai2018.txt
+30,2018,paper,Sketch Worksheets in STEM Classrooms: Two Deployments,Kenneth D. Forbus; Bridget Garnier; Basil Tikoff; Wayne Marko; Madeline Usher; Matthew D. McLure,Deployed,,iaai2018.txt
+30,2018,paper,Secure and Automated Enterprise Revenue Forecasting,Jocelyn Barker; Amita Gajewar; Konstantin Golyaev; Gagan Bansal; Matt Conners,Deployed,,iaai2018.txt
+30,2018,paper,"Hi, How Can I Help You?: Automating Enterprise IT Support Help Desks",Senthil Mani; Neelamadhav Gantayat; Rahul Aralikatte; Monika Gupta; Sampath Dechu; Anush Sankaran; Shreya Khare; Barry Mitchell; Hemamalini Subramanian; Hema Venkatarangan,Deployed,,iaai2018.txt
+30,2018,paper,Sentient Ascend: AI-Based Massively Multivariate Conversion Rate Optimization,Risto Miikkulainen; Neil Iscoe; Aaron Shagrin; Ryan Rapp; Sam Nazari; Patrick McGrath; Cory Schoolland; Elyas Achkar; Myles Brundage; Jeremy Miller; Jonathan Epstein; Gurmeet Lamba,Deployed,,iaai2018.txt
+30,2018,paper,Horizontal Scaling With a Framework for Providing AI Solutions Within a Game Company,John F. Kolen; Mohsen Sardari; Marwan Mattar; Nick Peterson; Meng Wu,Deployed,,iaai2018.txt
+30,2018,session,Emerging,,,,iaai2018.txt
+30,2018,paper,Deep Mars: CNN Classification of Mars Imagery for the PDS Imaging Atlas,Kiri L. Wagstaff; You Lu; Alice Stanboli; Kevin Grimes; Thamme Gowda; Jordan Padams,Emerging,,iaai2018.txt
+30,2018,paper,Discovering Program Topoi Through Clustering,Carlo Ieva; Arnaud Gotlieb; Souhila Kaci; Nadjib Lazaar,Emerging,,iaai2018.txt
+30,2018,paper,Investigating the Role of Ensemble Learning in High-Value Wine Identification,Luigi Portinale; Monica Locatelli,Emerging,,iaai2018.txt
+30,2018,paper,InspireMe: Learning Sequence Models for Stories,Vincent Fortuin; Romann M. Weber; Sasha Schriber; Diana Wotruba; Markus H. Gross,Emerging,,iaai2018.txt
+30,2018,paper,VoC-DL: Revisiting Voice Of Customer Using Deep Learning,Susheel Suresh; Guru Rajan T. S; Vipin Gopinath,Emerging,,iaai2018.txt
+30,2018,paper,Classification of Malware by Using Structural Entropy on Convolutional Neural Networks,Daniel Gibert; Carles Mateu; Jordi Planes; Ramon Vicens,Emerging,,iaai2018.txt
+30,2018,paper,Novel Exploration Techniques (NETs) for Malaria Policy Interventions,Oliver Bent; Sekou L. Remy; Stephen J. Roberts; Aisha Walcott-Bryant,Emerging,,iaai2018.txt
+30,2018,paper,Adapting to Concept Drift in Credit Card Transaction Data Streams Using Contextual Bandits and Decision Trees,Dennis J. N. J. Soemers; Tim Brys; Kurt Driessens; Mark H. M. Winands; Ann Nowé,Emerging,,iaai2018.txt
+30,2018,paper,Mars Target Encyclopedia: Rock and Soil Composition Extracted From the Literature,Kiri L. Wagstaff; Raymond Francis; Thamme Gowda; You Lu; Ellen Riloff; Karanjeet Singh; Nina L. Lanza,Emerging,,iaai2018.txt
+30,2018,paper,Optimal Pricing for Distance-Based Transit Fares,Richard Hoshino; Jeneva Beairsto,Emerging,,iaai2018.txt
+30,2018,paper,SPOT Poachers in Action: Augmenting Conservation Drones With Automatic Detection in Near Real Time,Elizabeth Bondi; Fei Fang; Mark Hamilton; Debarun Kar; Donnabell Dmello; Jongmoo Choi; Robert Hannaford; Arvind Iyer; Lucas Joppa; Milind Tambe; Ram Nevatia,Emerging,,iaai2018.txt
+30,2018,paper,Bandit-Based Solar Panel Control,David Abel; Edward C. Williams; Stephen Brawner; Emily Reif; Michael L. Littman,Emerging,,iaai2018.txt
+30,2018,paper,Multi-Task Deep Learning for Predicting Poverty From Satellite Images,Shailesh M. Pandey; Tushar Agarwal; Narayanan C. Krishnan,Emerging,,iaai2018.txt
+30,2018,paper,A Water Demand Prediction Model for Central Indiana,Setu Shah; Mahmood Hosseini; Zina Ben Miled; Rebecca Shafer; Steve Berube,Emerging,,iaai2018.txt
+30,2018,paper,CRM Sales Prediction Using Continuous Time-Evolving Classification,Mohamoud Ali; Yugyung Lee,Emerging,,iaai2018.txt
+30,2018,paper,Is a Picture Worth a Thousand Words? A Deep Multi-Modal Architecture for Product Classification in E-Commerce,Tom Zahavy; Abhinandan Krishnan; Alessandro Magnani; Shie Mannor,Emerging,,iaai2018.txt
+30,2018,paper,Computer-Assisted Authoring for Natural Language Story Scripts,Rushit Sanghrajka; Wojciech Witon; Sasha Schriber; Markus H. Gross; Mubbasir Kapadia,Emerging,,iaai2018.txt
+30,2018,paper,Gesture Annotation With a Visual Search Engine for Multimodal Communication Research,Sergiy Turchyn; Inés Olza Moreno; Cristóbal Pagán Cánovas; Francis F. Steen; Mark Turner; Javier Valenzuela; Soumya Ray,Emerging,,iaai2018.txt
+30,2018,paper,Mobile Network Failure Event Detection and Forecasting With Multiple User Activity Data Sets,Motoyuki Oki; Koh Takeuchi; Yukio Uematsu,Emerging,,iaai2018.txt
+30,2018,paper,TipMaster: A Knowledge Base of Authoritative Local News Sources on Social Media,Xin Shuai; Xiaomo Liu; Armineh Nourbakhsh; Sameena Shah; Tonya Custis,Emerging,,iaai2018.txt
+30,2018,paper,Assessing National Development Plans for Alignment With Sustainable Development Goals via Semantic Search,Jonathan Galsurkar; Moninder Singh; Lingfei Wu; Aditya Vempaty; Mikhail Sushkov; Devika Iyer; Serge Kapto; Kush R. Varshney,Emerging,,iaai2018.txt
+30,2018,paper,Aida: Intelligent Image Analysis to Automatically Detect Poems in Digital Archives of Historic Newspapers,Leen-Kiat Soh; Elizabeth Lorang; Yi Liu,Emerging,,iaai2018.txt
+30,2018,paper,Learning to Become an Expert: Deep Networks Applied to Super-Resolution Microscopy,Louis-Émile Robitaille; Audrey Durand; Marc-André Gardner; Christian Gagné; Paul De Koninck; Flavie Lavoie-Cardinal,Emerging,,iaai2018.txt
+30,2018,paper,Upping the Game of Taxi Driving in the Age of Uber,Shashi Shekhar Jha; Shih-Fen Cheng; Meghna Lowalekar; Nicholas Wong; Rishikeshan Rajendram; Trong Khiem Tran; Pradeep Varakantham; Trong Nghia Truong; Firmansyah Bin Abd Rahman,Emerging,,iaai2018.txt
+30,2018,paper,DarkEmbed: Exploit Prediction With Neural Language Models,Nazgol Tavabi; Palash Goyal; Mohammed Almukaynizi; Paulo Shakarian; Kristina Lerman,Emerging,,iaai2018.txt
+30,2018,paper,Death vs. Data Science: Predicting End of Life,Muhammad A. Ahmad; Carly Eckert; Greg McKelvey; Kiyana Zolfaghar; Anam Zahid; Ankur Teredesai,Emerging,,iaai2018.txt
+31,2019,session,Deployed Papers,,,,iaai2019.txt
+31,2019,paper,A Genetic Algorithm for Finding a Small and Diverse Set of Recent News Stories on a Given Subject: How We Generate AAAI's AI-Alert,Joshua Eckroth; Eric Schoen,Deployed Papers,,iaai2019.txt
+31,2019,paper,Large Scale Personalized Categorization of Financial Transactions,Christopher Lesner; Alexander Ran; Marko Rukonic; Wei Wang,Deployed Papers,,iaai2019.txt
+31,2019,paper,Transforming Underwriting in the Life Insurance Industry,Marc E. Maier; Hayley Carlotto; Freddie Sanchez; Sherriff Balogun; Sears A. Merritt,Deployed Papers,,iaai2019.txt
+31,2019,paper,Automated Dispatch of Helpdesk Email Tickets: Pushing the Limits with AI,Atri Mandal; Nikhil Malhotra; Shivali Agarwal; Anupama Ray; Giriprasad Sridhara,Deployed Papers,,iaai2019.txt
+31,2019,paper,Grading Uncompilable Programs,Rohit Takhar; Varun Aggarwal,Deployed Papers,,iaai2019.txt
+31,2019,session,Emerging Papers,,,,iaai2019.txt
+31,2019,paper,Remote Management of Boundary Protection Devices with Information Restrictions,Aaron Adler; Peter Samouelian; Michael Atighetchi; Yat Fu,Emerging Papers,,iaai2019.txt
+31,2019,paper,Linking Educational Resources on Data Science,José Luis Ambite; Jonathan Gordon; Lily Fierro; Gully Burns; Joel Mathew,Emerging Papers,,iaai2019.txt
+31,2019,paper,Early-Stopping of Scattering Pattern Observation with Bayesian Modeling,Akinori Asahara; Hidekazu Morita; Chiharu Mitsumata; Kanta Ono; Masao Yano; Tetsuya Shoji,Emerging Papers,,iaai2019.txt
+31,2019,paper,Querying NoSQL with Deep Learning to Answer Natural Language Questions,Sebastian Blank; Florian Wilhelm; Hans-Peter Zorn; Achim Rettinger,Emerging Papers,,iaai2019.txt
+31,2019,paper,Probabilistic-Logic Bots for Efficient Evaluation of Business Rules Using Conversational Interfaces,Joseph Bockhorst; Devin M. Conathan; Glenn Moo Fung,Emerging Papers,,iaai2019.txt
+31,2019,paper,Anomaly Detection Using Autoencoders in High Performance Computing Systems,Andrea Borghesi; Andrea Bartolini; Michele Lombardi; Michela Milano; Luca Benini,Emerging Papers,,iaai2019.txt
+31,2019,paper,A Fast Machine Learning Workflow for Rapid Phenotype Prediction from Whole Shotgun Metagenomes,Anna Paola Carrieri; Will P. M. Rowe; Martyn D. Winn; Edward O. Pyzer-Knapp,Emerging Papers,,iaai2019.txt
+31,2019,paper,Expert Guided Rule Based Prioritization of Scientifically Relevant Images for Downlinking over Limited Bandwidth from Planetary Orbiters,Srija Chakraborty; Subhasish Das; Ayan Banerjee; Sandeep K. S. Gupta; Philip R. Christensen,Emerging Papers,,iaai2019.txt
+31,2019,paper,DeBGUer: A Tool for Bug Prediction and Diagnosis,Amir Elmishali; Roni Stern; Meir Kalech,Emerging Papers,,iaai2019.txt
+31,2019,paper,Satellite Detection of Moving Vessels in Marine Environments,Natalie Fridman; Doron Amir; Yinon Douchan; Noa Agmon,Emerging Papers,,iaai2019.txt
+31,2019,paper,Automatic Generation of Chinese Short Product Titles for Mobile Display,Yu Gong; Xusheng Luo; Kenny Q. Zhu; Wenwu Ou; Zhao Li; Lu Duan,Emerging Papers,,iaai2019.txt
+31,2019,paper,Logistic Regression on Homomorphic Encrypted Data at Scale,Kyoohyung Han; Seungwan Hong; Jung Hee Cheon; Daejun Park,Emerging Papers,,iaai2019.txt
+31,2019,paper,A Machine Learning Suite for Machine Components' Health-Monitoring,Ramin M. Hasani; Guodong Wang; Radu Grosu,Emerging Papers,,iaai2019.txt
+31,2019,paper,Leveraging Textual Specifications for Grammar-Based Fuzzing of Network Protocols,Samuel Jero; Maria Leonor Pacheco; Dan Goldwasser; Cristina Nita-Rotaru,Emerging Papers,,iaai2019.txt
+31,2019,paper,Novelty Detection for Multispectral Images with Application to Planetary Exploration,Hannah Rae Kerner; Danika F. Wellington; Kiri L. Wagstaff; James F. Bell; Chiman Kwan; Heni Ben Amor,Emerging Papers,,iaai2019.txt
+31,2019,paper,Robust Multi-Object Detection Based on Data Augmentation with Realistic Image Synthesis for Point-of-Sale Automation,Saiprasad Koturwar; Soma Shiraishi; Kota Iwamoto,Emerging Papers,,iaai2019.txt
+31,2019,paper,VPDS: An AI-Based Automated Vehicle Occupancy and Violation Detection System,Abhinav Kumar; Aishwarya Gupta; Bishal Santra; K. S. Lalitha; Manasa Kolla; Mayank Gupta; Rishabh Singh,Emerging Papers,,iaai2019.txt
+31,2019,paper,"Profiles, Proxies, and Assumptions: Decentralized, Communications-Resilient Planning, Allocation, and Scheduling",Ugur Kuter; Brian Kettler; Katherine Guo; Martin O. Hofmann; Valerie Champagne; Kurt Lachevet; Jennifer Lautenschlager; Robert P. Goldman; Luis Asencios; Josh Hamell,Emerging Papers,,iaai2019.txt
+31,2019,paper,Feature Isolation for Hypothesis Testing in Retinal Imaging: An Ischemic Stroke Prediction Case Study,Gilbert Lim; Zhan Wei Lim; Dejiang Xu; Daniel Shu Wei Ting; Tien Yin Wong; Mong-Li Lee; Wynne Hsu,Emerging Papers,,iaai2019.txt
+31,2019,paper,Building Trust in Deep Learning System towards Automated Disease Detection,Zhan Wei Lim; Mong-Li Lee; Wynne Hsu; Tien Yin Wong,Emerging Papers,,iaai2019.txt
+31,2019,paper,Ensemble Machine Learning for Estimating Fetal Weight at Varying Gestational Age,Yu Lu; Xi Zhang; Xianghua Fu; Fangxiong Chen; Kelvin Kian Loong Wong,Emerging Papers,,iaai2019.txt
+31,2019,paper,Bootstrapping Conversational Agents with Weak Supervision,Neil Mallinar; Abhishek Shah; Rajendra Ugrani; Ayush Gupta; Manikandan Gurusankar; Tin Kam Ho; Q. Vera Liao; Yunfeng Zhang; Rachel K. E. Bellamy; Robert Yates; Chris Desmarais; Blake McGregor,Emerging Papers,,iaai2019.txt
+31,2019,paper,Context-Tree Recommendation vs Matrix-Factorization: Algorithm Selection and Live Users Evaluation,Stéphane Martin; Boi Faltings; Vincent Schickel,Emerging Papers,,iaai2019.txt
+31,2019,paper,Amsterdam to Dublin Eventually Delayed? LSTM and Transfer Learning for Predicting Delays of Low Cost Airlines,Nicholas McCarthy; Mohammad Karzand; Freddy Lécué,Emerging Papers,,iaai2019.txt
+31,2019,paper,Tagging Address Queries in Maps Search,Shekoofeh Mokhtari; Ahmad Mahmoody; Dragomir Yankov; Ning Xie,Emerging Papers,,iaai2019.txt
+31,2019,paper,Identifying Semantics in Clinical Reports Using Neural Machine Translation,Srikanth Mujjiga; Vamsi Krishna; Kalyan Chakravarthi; Vijayananda J,Emerging Papers,,iaai2019.txt
+31,2019,paper,Artificial Counselor System for Stock Investment,Hadi NekoeiQachkanloo; Benyamin Ghojogh; Ali Saheb Pasand; Mark Crowley,Emerging Papers,,iaai2019.txt
+31,2019,paper,Separating Wheat from Chaff: Joining Biomedical Knowledge and Patient Data for Repurposing Medications,Galia Nordon; Gideon Koren; Varda Shalev; Eric Horvitz; Kira Radinsky,Emerging Papers,,iaai2019.txt
+31,2019,paper,Discovering Temporal Patterns from Insurance Interaction Data,Maleeha Qazi; Srinivas Tunuguntla; Peng Lee; Teja Kanchinadam; Glenn Moo Fung; Neeraj Arora,Emerging Papers,,iaai2019.txt
+31,2019,paper,Enhancing Evolutionary Conversion Rate Optimization via Multi-Armed Bandit Algorithms,Xin Qiu; Risto Miikkulainen,Emerging Papers,,iaai2019.txt
+31,2019,paper,Inferring Concept Prerequisite Relations from Online Educational Resources,Sudeshna Roy; Meghana Madhyastha; Sheril Lawrence; Vaibhav Rajan,Emerging Papers,,iaai2019.txt
+31,2019,paper,Forecasting Intra-Hour Imbalances in Electric Power Systems,Tárik S. Salem; Karan Kathuria; Heri Ramampiaro; Helge Langseth,Emerging Papers,,iaai2019.txt
+31,2019,paper,Cleaning Noisy and Heterogeneous Metadata for Record Linking across Scholarly Big Datasets,Athar Sefid; Jian Wu; Allen C. Ge; Jing Zhao; Lu Liu; Cornelia Caragea; Prasenjit Mitra; C. Lee Giles,Emerging Papers,,iaai2019.txt
+31,2019,paper,DEFSI: Deep Learning Based Epidemic Forecasting with Synthetic Information,Lijing Wang; Jiangzhuo Chen; Madhav V. Marathe,Emerging Papers,,iaai2019.txt
+31,2019,paper,Early Detection of Vacant Parking Spaces Using Dashcam Videos,Ming-Che Wu; Mei-Chen Yeh,Emerging Papers,,iaai2019.txt
+31,2019,paper,eRevise: Using Natural Language Processing to Provide Formative Feedback on Text Evidence Usage in Student Writing,Haoran Zhang; Ahmed Magooda; Diane J. Litman; Richard Correnti; Elaine Wang; Lindsay Clare Matsumura; Emily Howe; Rafael Quintana,Emerging Papers,,iaai2019.txt
+32,2020,session,Deployed Papers,,,,iaai2020.txt
+32,2020,paper,Automated Conversation Review to Surface Virtual Assistant Misunderstandings: Reducing Cost and Increasing Privacy,Ian Beaver; Abdullah Mueen,Deployed Papers,,iaai2020.txt
+32,2020,paper,Day-Ahead Forecasting of Losses in the Distribution Network,Nisha Dalal; Martin Mølnå; Mette Herrem; Magne Røen; Odd Erik Gundersen,Deployed Papers,,iaai2020.txt
+32,2020,paper,Understanding Chat Messages for Sticker Recommendation in Messaging Apps,Abhishek Laddha; Mohamed Hanoosh; Debdoot Mukherjee; Parth Patwa; Ankur Narang,Deployed Papers,,iaai2020.txt
+32,2020,paper,Embedding Convolution Neural Network-Based Defect Finder for Deployed Vision Inspector in Manufacturing Company Frontec,Kyoung Jun Lee; Jun Woo Kwon; Soohong Min; Jungho Yoon,Deployed Papers,,iaai2020.txt
+32,2020,paper,FedVision: An Online Visual Object Detection Platform Powered by Federated Learning,Yang Liu; Anbu Huang; Yun Luo; He Huang; Youzhi Liu; Yuanyuan Chen; Lican Feng; Tianjian Chen; Han Yu; Qiang Yang,Deployed Papers,,iaai2020.txt
+32,2020,paper,Feedback-Based Self-Learning in Large-Scale Conversational AI Agents,Pragaash Ponnusamy; Alireza Roshan Ghias; Chenlei Guo; Ruhi Sarikaya,Deployed Papers,,iaai2020.txt
+32,2020,paper,How Machine Learning is Improving U.S. Navy Customer Support,Michael Powell; Jamison A. Rotz; Kevin D. O'Malley,Deployed Papers,,iaai2020.txt
+32,2020,paper,Question Quality Improvement: Deep Question Understanding for Incident Management in Technical Support Domain,Anupama Ray; Pooja Aggarwal; Csaba Hadhazi; Gargi Dasgupta; Amit M. Paradkar,Deployed Papers,,iaai2020.txt
+32,2020,paper,Clarity: Data-Driven Automatic Assessment of Product Competitiveness,Sheema Usmani; Mariana Bernagozzi; Yufeng Huang; Michelle Morales; Amir Sabet Sarvestani; Biplav Srivastava,Deployed Papers,,iaai2020.txt
+32,2020,paper,Accelerating Ranking in E-Commerce Search Engines through Contextual Factor Selection,Anxiang Zeng; Han Yu; Qing Da; Yusen Zhan; Chunyan Miao,Deployed Papers,,iaai2020.txt
+32,2020,paper,PIDS: An Intelligent Electric Power Management Platform,Yongqing Zheng; Han Yu; Yuliang Shi; Kun Zhang; Shuai Zhen; Lizhen Cui; Cyril Leung; Chunyan Miao,Deployed Papers,,iaai2020.txt
+32,2020,session,Emerging Papers,,,,iaai2020.txt
+32,2020,paper,Combining Real-Time Segmentation and Classification of Rehabilitation Exercises with LSTM Networks and Pointwise Boosting,Antonio Bevilacqua; Giovanni Ciampi; Rob Argent; Brian Caulfield; M. Tahar Kechadi,Emerging Papers,,iaai2020.txt
+32,2020,paper,Did That Lost Ballot Box Cost Me a Seat? Computing Manipulations of STV Elections,Michelle L. Blom; Andrew Conway; Peter J. Stuckey; Vanessa J. Teague,Emerging Papers,,iaai2020.txt
+32,2020,paper,Probabilistic Super Resolution for Mineral Spectroscopy,Alberto Candela; David R. Thompson; David Wettergreen; Kerry Cawse-Nicholson; Sven Geier; Michael L. Eastwood; Robert O. Green,Emerging Papers,,iaai2020.txt
+32,2020,paper,Detecting Suspicious Timber Trades,Debanjan Datta; Mohammad Raihanul Islam; Nathan Self; Amelia Meadows; John Simeone; Willow Outhwaite; Chen Hin Keong; Amy Smith; Linda Walker; Naren Ramakrishnan,Emerging Papers,,iaai2020.txt
+32,2020,paper,Automatic Building and Labeling of HD Maps with Deep Learning,Mahdi Elhousni; Yecheng Lyu; Ziming Zhang; Xinming Huang,Emerging Papers,,iaai2020.txt
+32,2020,paper,Analog Accelerator for Simulation and Diagnostics,Alexander Feldman; Ion Matei; Emil Totev; Johan de Kleer,Emerging Papers,,iaai2020.txt
+32,2020,paper,Multi-Task Learning for Diabetic Retinopathy Grading and Lesion Segmentation,Alex Foo; Wynne Hsu; Mong-Li Lee; Gilbert Lim; Tien Yin Wong,Emerging Papers,,iaai2020.txt
+32,2020,paper,Online Evaluation of Audiences for Targeted Advertising via Bandit Experiments,Tong Geng; Xiliang Lin; Harikesh S. Nair,Emerging Papers,,iaai2020.txt
+32,2020,paper,Improving ECG Classification Using Generative Adversarial Networks,Tomer Golany; Gal Lavee; Shai Tejman-Yarden; Kira Radinsky,Emerging Papers,,iaai2020.txt
+32,2020,paper,Implicit Skills Extraction Using Document Embedding and Its Use in Job Recommendation,Akshay Gugnani; Hemant Misra,Emerging Papers,,iaai2020.txt
+32,2020,paper,Improving Lives of Indebted Farmers Using Deep Learning: Predicting Agricultural Produce Prices Using Convolutional Neural Networks,Hangzhi Guo; Alexander Woodruff; Amulya Yadav,Emerging Papers,,iaai2020.txt
+32,2020,paper,A Machine Learning Approach to Identify Houses with High Lead Tap Water Concentrations,Seyedsaeed Hajiseyedjavadi; Michael Blackhurst; Hassan A. Karimi,Emerging Papers,,iaai2020.txt
+32,2020,paper,Calorie Estimation in a Real-World Recipe Service,Jun Harashima; Makoto Hiramatsu; Satoshi Sanjo,Emerging Papers,,iaai2020.txt
+32,2020,paper,A System for Medical Information Extraction and Verification from Unstructured Text,Damir Juric; Giorgos Stoilos; André Melo; Jonathan Moore; Mohammad Khodadadi,Emerging Papers,,iaai2020.txt
+32,2020,paper,Can Eruptions Be Predicted? Short-Term Prediction of Volcanic Eruptions via Attention-Based Long Short-Term Memory,Hiep V. Le; Tsuyoshi Murata; Masato Iguchi,Emerging Papers,,iaai2020.txt
+32,2020,paper,Machine-Learning-Based Functional Microcirculation Analysis,Ossama Mahmoud; Gemma H. Janssen; Mahmoud R. El-Sakka,Emerging Papers,,iaai2020.txt
+32,2020,paper,Iterative Data Programming for Expanding Text Classification Corpora,Neil Mallinar; Abhishek Shah; Tin Kam Ho; Rajendra Ugrani; Ayush Gupta,Emerging Papers,,iaai2020.txt
+32,2020,paper,Chemical and Textual Embeddings for Drug Repurposing,Galia Nordon; Levi Gottlieb; Kira Radinsky,Emerging Papers,,iaai2020.txt
+32,2020,paper,Automated Utterance Generation,Soham Parikh; Quaizar Vohra; Mitul Tiwari,Emerging Papers,,iaai2020.txt
+32,2020,paper,EMSContExt: EMS Protocol-Driven Concept Extraction for Cognitive Assistance in Emergency Response,Sarah Masud Preum; Sile Shu; Homa Alemzadeh; John A. Stankovic,Emerging Papers,,iaai2020.txt
+32,2020,paper,GRACE: Generating Summary Reports Automatically for Cognitive Assistance in Emergency Response,M. Arif Imtiazur Rahman; Sarah Masud Preum; Ronald D. Williams; Homa Alemzadeh; John A. Stankovic,Emerging Papers,,iaai2020.txt
+32,2020,paper,Draining the Water Hole: Mitigating Social Engineering Attacks with CyberTWEAK,Zheyuan Ryan Shi; Aaron Schlenker; Brian Hay; Daniel Bittleston; Siyu Gao; Emily Peterson; John Trezza; Fei Fang,Emerging Papers,,iaai2020.txt
+32,2020,paper,Improving Efficiency of Volunteer-Based Food Rescue Operations,Zheyuan Ryan Shi; Yiwen Yuan; Kimberly Lo; Leah Lizarondo; Fei Fang,Emerging Papers,,iaai2020.txt
+32,2020,paper,A Natural Language Processing System for Extracting Evidence of Drug Repurposing from Scientific Publications,Shivashankar Subramanian; Ioana Baldini; Sushma Ravichandran; Dmitriy A. Katz-Rogozhnikov; Karthikeyan Natesan Ramamurthy; Prasanna Sattigeri; Kush R. Varshney; Annmarie Wang; Pradeep Mangalath; Laura B. Kleiman,Emerging Papers,,iaai2020.txt
+32,2020,paper,Kanji Workbook: A Writing-Based Intelligent Tutoring System for Learning Proper Japanese Kanji Writing Technique with Instructor-Emulated Assessment,Paul Taele; Jung In Koh; Tracy Hammond,Emerging Papers,,iaai2020.txt
+32,2020,paper,Discovery News: A Generic Framework for Financial News Recommendation,Chong Wang; Lisa Kim; Grace Bang; Himani Singh; Russell Kociuba; Steven Pomerville; Xiaomo Liu,Emerging Papers,,iaai2020.txt
+32,2020,paper,Using Small Business Banking Data for Explainable Credit Risk Scoring,Wei Wang; Christopher Lesner; Alexander Ran; Marko Rukonic; Jason Xue; Eric Shiu,Emerging Papers,,iaai2020.txt
+32,2020,session,Challenge Papers,,,,iaai2020.txt
+32,2020,paper,AI Trust in Business Processes: The Need for Process-Aware Explanations,Steve T. K. Jan; Vatche Isahagian; Vinod Muthusamy,Challenge Papers,,iaai2020.txt
+33,2021,session,Highly Innovative Applications of AI,,,,iaai2021.txt
+33,2021,paper,Preclinical Stage Alzheimer's Disease Detection Using Magnetic Resonance Image Scans,Fatih Altay; Guillermo Ramón Sánchez; Yanli James; Stephen V. Faraone; Senem Velipasalar; Asif Salekin,Highly Innovative Applications of AI,,iaai2021.txt
+33,2021,paper,An End-to-End Solution for Named Entity Recognition in eCommerce Search,Xiang Cheng; Mitchell Bowden; Bhushan Ramesh Bhange; Priyanka Goyal; Thomas Packer; Faizan Javed,Highly Innovative Applications of AI,,iaai2021.txt
+33,2021,paper,Automated Reasoning and Learning for Automated Payroll Management,Sebastijan Dumancic; Wannes Meert; Stijn Goethals; Tim Stuyckens; Jelle Huygen; Koen Denies,Highly Innovative Applications of AI,,iaai2021.txt
+33,2021,paper,Comparison Lift: Bandit-based Experimentation System for Online Advertising,Tong Geng; Xiliang Lin; Harikesh S. Nair; Jun Hao; Bin Xiang; Shurui Fan,Highly Innovative Applications of AI,,iaai2021.txt
+33,2021,paper,Accurate and Interpretable Machine Learning for Transparent Pricing of Health Insurance Plans,Rohun Kshirsagar; Li-Yen Hsu; Charles H. Greenberg; Matthew McClelland; Anushadevi Mohan; Wideet Shende; Nicolas P. Tilmans; Min Guo; Ankit Chheda; Meredith Trotter; Shonket Ray; Miguel Alvarado,Highly Innovative Applications of AI,,iaai2021.txt
+33,2021,paper,Robust PDF Document Conversion using Recurrent Neural Networks,Nikolaos Livathinos; Cesar Berrospi; Maksym Lysak; Viktor Kuropiatnyk; Ahmed S. Nassar; André Carvalho; Michele Dolfi; Christoph Auer; Kasper Dinkla; Peter W. J. Staar,Highly Innovative Applications of AI,,iaai2021.txt
+33,2021,paper,Author Homepage Discovery in CiteSeerX,Krutarth Patel; Cornelia Caragea; Doina Caragea; C. Lee Giles,Highly Innovative Applications of AI,,iaai2021.txt
+33,2021,paper,EeLISA: Combating Global Warming Through the Rapid Analysis of Eelgrass Wasting Disease,Brendan H. Rappazzo; Morgan E. Eisenlord; Olivia J. Graham; Lillian R. Aoki; Phoebe D. Dawkins; Drew Harvell; Carla P. Gomes,Highly Innovative Applications of AI,,iaai2021.txt
+33,2021,paper,Deeplite NeutrinoTM: A BlackBox Framework for Constrained Deep Learning Model Optimization,Anush Sankaran; Olivier Mastropietro; Ehsan Saboori; Yasser Idris; Davis Sawyer; MohammadHossein AskariHemmat; Ghouthi Boukli Hacene,Highly Innovative Applications of AI,,iaai2021.txt
+33,2021,paper,Using Unsupervised Learning for Data-driven Procurement Demand Aggregation,Eran Shaham; Adam Westerski; Rajaraman Kanagasabai; Amudha Narayanan; Samuel Ong; Jiayu Wong; Manjeet Singh,Highly Innovative Applications of AI,,iaai2021.txt
+33,2021,paper,Tool for Automated Tax Coding of Invoices,Tarun Tater; Sampath Dechu; Neelamadhav Gantayat; Meena Guptha; Sivakumar Narayanan,Highly Innovative Applications of AI,,iaai2021.txt
+33,2021,paper,An Automated Engineering Assistant: Learning Parsers for Technical Drawings,Dries Van Daele; Nicholas Decleyre; Herman Dubois; Wannes Meert,Highly Innovative Applications of AI,,iaai2021.txt
+33,2021,paper,Mars Image Content Classification: Three Years of NASA Deployment and Recent Advances,Kiri L. Wagstaff; Steven Lu; Emily R. Dunkel; Kevin Grimes; Brandon Zhao; Jesse Cai; Shoshanna B. Cole; Gary Doran; Raymond Francis; Jake H. Lee; Lukas Mandrake,Highly Innovative Applications of AI,,iaai2021.txt
+33,2021,paper,Enhancing E-commerce Recommender System Adaptability with Online Deep Controllable Learning-To-Rank,Anxiang Zeng; Han Yu; Hua-Lin He; Yabo Ni; Yongliang Li; Jingren Zhou; Chunyan Miao,Highly Innovative Applications of AI,,iaai2021.txt
+33,2021,session,Emerging Applications of AI,,,,iaai2021.txt
+33,2021,paper,A Novel AI-based Methodology for Identifying Cyber Attacks in Honey Pots,Muhammed AbuOdeh; Christian Adkins; Omid Setayeshfar; Prashant Doshi; Kyu Hyung Lee,Emerging Applications of AI,,iaai2021.txt
+33,2021,paper,Finding Needles in Heterogeneous Haystacks,Bijaya Adhikari; Liangyue Li; Nikhil Rao; Karthik Subbian,Emerging Applications of AI,,iaai2021.txt
+33,2021,paper,Path to Automating Ocean Health Monitoring,Mak Ahmad; J. Scott Penberthy; Abigail Powell,Emerging Applications of AI,,iaai2021.txt
+33,2021,paper,Ontology-Enriched Query Answering on Relational Databases,Shqiponja Ahmetaj; Vasilis Efthymiou; Ronald Fagin; Phokion G. Kolaitis; Chuan Lei; Fatma Özcan; Lucian Popa,Emerging Applications of AI,,iaai2021.txt
+33,2021,paper,Attr2Style: A Transfer Learning Approach for Inferring Fashion Styles via Apparel Attributes,Rajdeep H. Banerjee; Abhinav Ravi; Ujjal Kr Dutta,Emerging Applications of AI,,iaai2021.txt
+33,2021,paper,Topological Machine Learning Methods for Power System Responses to Contingencies,Brian Bush; Yuzhou Chen; Dorcas Ofori-Boateng; Yulia R. Gel,Emerging Applications of AI,,iaai2021.txt
+33,2021,paper,Data-Driven Multimodal Patrol Planning for Anti-poaching,Weizhe Chen; Weinan Zhang; Duo Liu; Weiping Li; Xiaojun Shi; Fei Fang,Emerging Applications of AI,,iaai2021.txt
+33,2021,paper,Deepening the Sense of Touch in Planetary Exploration with Geometric and Topological Deep Learning,Yuzhou Chen; Yuliya Marchetti; Yulia R. Gel,Emerging Applications of AI,,iaai2021.txt
+33,2021,paper,Identification of Abnormal States in Videos of Ants Undergoing Social Phase Change,Taeyeong Choi; Benjamin Pyenson; Juergen Liebig; Theodore P. Pavlic,Emerging Applications of AI,,iaai2021.txt
+33,2021,paper,Shape-based Feature Engineering for Solar Flare Prediction,Varad Deshmukh; Thomas Berger; James D. Meiss; Elizabeth Bradley,Emerging Applications of AI,,iaai2021.txt
+33,2021,paper,JEL: Applying End-to-End Neural Entity Linking in JPMorgan Chase,Wanying Ding; Vinay K. Chaudhri; Naren Chittar; Krishna Konakanchi,Emerging Applications of AI,,iaai2021.txt
+33,2021,paper,"Where there's Smoke, there's Fire: Wildfire Risk Predictive Modeling via Historical Climate Data",Shahrzad Gholami; Narendran Kodandapani; Jane Wang; Juan M. Lavista Ferres,Emerging Applications of AI,,iaai2021.txt
+33,2021,paper,Over-MAP: Structural Attention Mechanism and Automated Semantic Segmentation Ensembled for Uncertainty Prediction,Charles A. Kantor; Léonard Boussioux; Brice Rauby; Hugues Talbot,Emerging Applications of AI,,iaai2021.txt
+33,2021,paper,Spatiotemporal Graph Neural Network for Performance Prediction of Photovoltaic Power Systems,Ahmad Maroof Karimi; Yinghui Wu; Mehmet Koyutürk; Roger H. French,Emerging Applications of AI,,iaai2021.txt
+33,2021,paper,VRU Pose-SSD: Multiperson Pose Estimation For Automated Driving,Chandan Kumar; Jayanth Ramesh; Bodhisattwa Chakraborty; Renjith Raman; Christoph Weinrich; Anurag Mundhada; Arjun Jain; Fabian B. Flohr,Emerging Applications of AI,,iaai2021.txt
+33,2021,paper,Personalizing Individual Comfort in the Group Setting,Emil Laftchiev; Diego Romeres; Daniel Nikovski,Emerging Applications of AI,,iaai2021.txt
+33,2021,paper,Twitter Event Summarization by Exploiting Semantic Terms and Graph Network,Quanzhi Li; Qiong Zhang,Emerging Applications of AI,,iaai2021.txt
+33,2021,paper,Reinforcement Learning-based Product Delivery Frequency Control,Yang Liu; Zhengxing Chen; Kittipat Virochsiri; Juan Wang; Jiahao Wu; Feng Liang,Emerging Applications of AI,,iaai2021.txt
+33,2021,paper,SKATE: A Natural Language Interface for Encoding Structured Knowledge,Clifton James McFate; Aditya Kalyanpur; David A. Ferrucci; Andrea Bradshaw; Ariel Diertani; David Melville; Lori Moon,Emerging Applications of AI,,iaai2021.txt
+33,2021,paper,Predicting Mining Industry Accidents with a Multitask Learning Approach,Rodolfo Palma; Luis Martí; Nayat Sánchez-Pi,Emerging Applications of AI,,iaai2021.txt
+33,2021,paper,Using Online Planning and Acting to Recover from Cyberattacks on Software-defined Networks,Sunandita Patra; Alexander Velazquez; Myong H. Kang; Dana S. Nau,Emerging Applications of AI,,iaai2021.txt
+33,2021,paper,A Reciprocal Embedding Framework For Modelling Mutual Preferences,R. Ramanathan; Nicolas K. Shinada; Michinobu Shimatani; Yuhei Yamaguchi; Junichi Tanaka; Yuta Iizuka; Sucheendra K. Palaniappan,Emerging Applications of AI,,iaai2021.txt
+33,2021,paper,DeepCOVID: An Operational Deep Learning-driven Framework for Explainable Real-time COVID-19 Forecasting,Alexander Rodríguez; Anika Tabassum; Jiaming Cui; Jiajia Xie; Javen Ho; Pulak Agarwal; Bijaya Adhikari; B. Aditya Prakash,Emerging Applications of AI,,iaai2021.txt
+33,2021,paper,Carbon to Diamond: An Incident Remediation Assistant System From Site Reliability Engineers' Conversations in Hybrid Cloud Operations,Suranjana Samanta; Ajay Gupta; Prateeti Mohapatra; Amar Prakash Azad,Emerging Applications of AI,,iaai2021.txt
+33,2021,paper,Predicting Parking Availability from Mobile Payment Transactions with Positive Unlabeled Learning,Jonas Sonntag; Michael Engel; Lars Schmidt-Thieme,Emerging Applications of AI,,iaai2021.txt
+33,2021,paper,Device Fabrication Knowledge Extraction from Materials Science Literature,Neelanshi Wadhwa; Sarath S; Sapan Shah; Sreedhar Reddy; Pritwish Mitra; Deepak Jain; Beena Rai,Emerging Applications of AI,,iaai2021.txt
+33,2021,paper,Deep Epidemiological Modeling by Black-box Knowledge Distillation: An Accurate Deep Learning Model for COVID-19,Dongdong Wang; Shunpu Zhang; Liqiang Wang,Emerging Applications of AI,,iaai2021.txt
+33,2021,session,Innovative Tools for Enabling AI Application,,,,iaai2021.txt
+33,2021,paper,HetSeq: Distributed GPU Training on Heterogeneous Infrastructure,Yifan Ding; Nicholas Botzer; Tim Weninger,Innovative Tools for Enabling AI Application,,iaai2021.txt
+33,2021,paper,Representing the Unification of Text Featurization using a Context-Free Grammar,Doruk Kilitçioglu; Serdar Kadioglu,Innovative Tools for Enabling AI Application,,iaai2021.txt
+33,2021,session,"AI Best Practices, Challenge Problems, Training AI Users",,,,iaai2021.txt
+33,2021,paper,Combining Machine Learning and Human Experts to Predict Match Outcomes in Football: A Baseline Model,Ryan Beal; Stuart E. Middleton; Timothy J. Norman; Sarvapali D. Ramchurn,"AI Best Practices, Challenge Problems, Training AI Users",,iaai2021.txt
+33,2021,paper,Empirical Best Practices On Using Product-Specific Schema.org,Mayank Kejriwal; Ravi Kiran Selvam; Chien-Chun Ni; Nicolas Torzec,"AI Best Practices, Challenge Problems, Training AI Users",,iaai2021.txt
+33,2021,paper,Preventing Repeated Real World AI Failures by Cataloging Incidents: The AI Incident Database,Sean McGregor,"AI Best Practices, Challenge Problems, Training AI Users",,iaai2021.txt
+34,2022,session,Highly Innovative Applications of AI,,,,iaai2022.txt
+34,2022,paper,Intelligent Online Selling Point Extraction for E-commerce Recommendation,Xiaojie Guo; Shugen Wang; Hanqing Zhao; Shiliang Diao; Jiajia Chen; Zhuoye Ding; Zhen He; Jianchao Lu; Yun Xiao; Bo Long; Han Yu; Lingfei Wu,Highly Innovative Applications of AI,,iaai2022.txt
+34,2022,paper,Siamese BERT-Based Model for Web Search Relevance Ranking Evaluated on a New Czech Dataset,Matej Kocián; Jakub Náplava; Daniel Stancl; Vladimír Kadlec,Highly Innovative Applications of AI,,iaai2022.txt
+34,2022,paper,Identifying Early Warning Signals from News Using Network Community Detection,Nataliya Le Vine; Eric Boxer; Mustafa Dinani; Paolo Tortora; Subhradeep Das,Highly Innovative Applications of AI,,iaai2022.txt
+34,2022,paper,Prior-Guided Transfer Learning for Enhancing Item Representation in E-commerce,Heng-Yi Li; Yabo Ni; Anxiang Zeng; Han Yu; Chunyan Miao,Highly Innovative Applications of AI,,iaai2022.txt
+34,2022,paper,Contribution-Aware Federated Learning for Smart Healthcare,Zelei Liu; Yuanyuan Chen; Yansong Zhao; Han Yu; Yang Liu; Renyi Bao; Jinpeng Jiang; Zaiqing Nie; Qian Xu; Qiang Yang,Highly Innovative Applications of AI,,iaai2022.txt
+34,2022,paper,AI Driven Accounts Payable Transformation,Tarun Tater; Neelamadhav Gantayat; Sampath Dechu; Hussain Jagirdar; Harshit Rawat; Meena Guptha; Surbhi Gupta; Lukasz Strak; Shashi Kiran; Sivakumar Narayanan,Highly Innovative Applications of AI,,iaai2022.txt
+34,2022,paper,Harvest - a System for Creating Structured Rate Filing Data from Filing PDFs,Ender Tekin; Qian You; Devin M. Conathan; Glenn Moo Fung; Thomas S. Kneubuehl,Highly Innovative Applications of AI,,iaai2022.txt
+34,2022,paper,Automatic Product Copywriting for E-commerce,Xueying Zhang; Yanyan Zou; Hainan Zhang; Jing Zhou; Shiliang Diao; Jiajia Chen; Zhuoye Ding; Zhen He; Xueqi He; Yun Xiao; Bo Long; Han Yu; Lingfei Wu,Highly Innovative Applications of AI,,iaai2022.txt
+34,2022,session,Emerging Applications of AI,,,,iaai2022.txt
+34,2022,paper,Wasserstein Adversarial Transformer for Cloud Workload Prediction,Shivani Arbat; Vinodh Kumaran Jayakumar; Jaewoo Lee; Wei Wang; In Kee Kim,Emerging Applications of AI,,iaai2022.txt
+34,2022,paper,Picking Pearl from Seabed: Extracting Artefacts from Noisy Issue Triaging Collaborative Conversations for Hybrid Cloud Services,Amar Prakash Azad; Supriyo Ghosh; Ajay Gupta; Harshit Kumar; Prateeti Mohapatra; Lena Eckstein; Leonard Posner; Robert Kern,Emerging Applications of AI,,iaai2022.txt
+34,2022,paper,Latent Space Simulation for Carbon Capture Design Optimization,Brian R. Bartoldson; Rui Wang; Yucheng Fu; David P. Widemann; Sam Nguyen; Jie Bao; Zhijie Xu; Brenda Ng,Emerging Applications of AI,,iaai2022.txt
+34,2022,paper,Micronutrient Deficiency Prediction via Publicly Available Satellite Data,Elizabeth Bondi; Haipeng Chen; Christopher D. Golden; Nikhil Behari; Milind Tambe,Emerging Applications of AI,,iaai2022.txt
+34,2022,paper,Using Public Data to Predict Demand for Mobile Health Clinics,Haipeng Chen; Susobhan Ghosh; Gregory Fan; Nikhil Behari; Arpita Biswas; Mollie Williams; Nancy E. Oriol; Milind Tambe,Emerging Applications of AI,,iaai2022.txt
+34,2022,paper,TCN: Pioneering Topological-Based Convolutional Networks for Planetary Terrain Learning,Yuzhou Chen; Yuliya Marchetti; Elena Sizikova; Yulia R. Gel,Emerging Applications of AI,,iaai2022.txt
+34,2022,paper,CB+NN Ensemble to Improve Tracking Accuracy in Air Surveillance,Anoop Karnik Dasika; Praveen Paruchuri,Emerging Applications of AI,,iaai2022.txt
+34,2022,paper,A Tale of Color Variants: Representation and Self-Supervised Learning in Fashion E-commerce,Ujjal Kr Dutta; Sandeep Repakula; Maulik Parmar; Abhinav Ravi,Emerging Applications of AI,,iaai2022.txt
+34,2022,paper,Deploying an Artificial Intelligence Application to Detect Flood from Sentinel 1 Data,Paolo Fraccaro; Nikola Stoyanov; Zaheed Gaffoor; Laura Elena Cue La Rosa; Jitendra Singh; Tatsuya Ishikawa; Blair Edwards; Anne Jones; Komminist Weldemariam,Emerging Applications of AI,,iaai2022.txt
+34,2022,paper,Facilitating Human-Wildlife Cohabitation through Conflict Prediction,Susobhan Ghosh; Pradeep Varakantham; Aniket Bhatkhande; Tamanna Ahmad; Anish Andheria; Wenjun Li; Aparna Taneja; Divy Thakkar; Milind Tambe,Emerging Applications of AI,,iaai2022.txt
+34,2022,paper,PaintTeR: Automatic Extraction of Text Spans for Generating Art-Centered Questions,Sujatha Das Gollapalli; See-Kiong Ng; Ying Kiat Tham; Shan Shan Chow; Jia Min Wong; Kevin Lim,Emerging Applications of AI,,iaai2022.txt
+34,2022,paper,Flexible-Window Predictions on Electronic Health Records,Mehak Gupta; Raphael Poulain; Thao-Ly T. Phan; H. Timothy Bunnell; Rahmatollah Beheshti,Emerging Applications of AI,,iaai2022.txt
+34,2022,paper,AI for Disaster Rapid Damage Assessment from Microblogs,Muhammad Imran; Umair Qazi; Ferda Ofli; Steve Peterson; Firoj Alam,Emerging Applications of AI,,iaai2022.txt
+34,2022,paper,Designing a Human-in-the-Loop System for Object Detection in Floor Plans,Johannes Jakubik; Patrick Hemmer; Michael Vössing; Benedikt Blumenstiel; Andrea Bartos; Kamilla Mohr,Emerging Applications of AI,,iaai2022.txt
+34,2022,paper,Bayesian Model-Based Offline Reinforcement Learning for Product Allocation,Porter Jenkins; Hua Wei; J. Stockton Jenkins; Zhenhui Li,Emerging Applications of AI,,iaai2022.txt
+34,2022,paper,Learning Space-Time Crop Yield Patterns with Zigzag Persistence-Based LSTM: Toward More Reliable Digital Agriculture Insurance,Tian Jiang; Meichen Huang; Ignacio Segovia-Dominguez; Nathaniel K. Newlands; Yulia R. Gel,Emerging Applications of AI,,iaai2022.txt
+34,2022,paper,A Machine Learning Method for EV Range Prediction with Updates on Route Information and Traffic Conditions,Dohee Kim; Hong Gi Shim; Jeong Soo Eo,Emerging Applications of AI,,iaai2022.txt
+34,2022,paper,Domain Reconstruction for UWB Car Key Localization Using Generative Adversarial Networks,Aleksei Kuvshinov; Daniel Knobloch; Daniel Külzer; Elen Vardanyan; Stephan Günnemann,Emerging Applications of AI,,iaai2022.txt
+34,2022,paper,ALPHAPROG: Reinforcement Generation of Valid Programs for Compiler Fuzzing,Xiaoting Li; Xiao Liu; Lingwei Chen; Rupesh Prajapati; Dinghao Wu,Emerging Applications of AI,,iaai2022.txt
+34,2022,paper,Combating Sampling Bias: A Self-Training Method in Credit Risk Models,Jingxian Liao; Wei Wang; Jason Xue; Anthony Lei; Xue Han; Kun Lu,Emerging Applications of AI,,iaai2022.txt
+34,2022,paper,Data-Driven Real-Time Strategic Placement of Mobile Vaccine Distribution Sites,Zakaria Mehrab; Mandy L. Wilson; Serina Chang; Galen Harrison; Bryan L. Lewis; Alex Telionis; Justin Crow; Dennis Kim; Scott Spillmann; Kate Peters; Jure Leskovec; Madhav V. Marathe,Emerging Applications of AI,,iaai2022.txt
+34,2022,paper,An Interactive Explanatory AI System for Industrial Quality Control,Dennis Müller; Michael März; Stephan Scheele; Ute Schmid,Emerging Applications of AI,,iaai2022.txt
+34,2022,paper,Inferring Multiple Tissue Properties from Magnetic Resonance Fingerprinting Images,Naren Nallapareddy; Soumya Ray,Emerging Applications of AI,,iaai2022.txt
+34,2022,paper,Learning to Rank Articles for Molecular Queries,Galia Nordon; Aviram Magen; Ido Guy; Kira Radinsky,Emerging Applications of AI,,iaai2022.txt
+34,2022,paper,Outlier Detection in Wind Turbine Frequency Converters Using Long-Term Sensor Data,Nils Schwenzfeier; Markus Heikamp; Ole Meyer; Andre Hönnscheidt; Michael Steffes; Volker Gruhn,Emerging Applications of AI,,iaai2022.txt
+34,2022,paper,Mitigating Low Agricultural Productivity of Smallholder Farms in Africa: Time-Series Forecasting for Environmental Stressors,Maryam Tabar; Dongwon Lee; David P. Hughes; Amulya Yadav,Emerging Applications of AI,,iaai2022.txt
+34,2022,paper,Reinforcement Learning for Datacenter Congestion Control,Chen Tessler; Yuval Shpigelman; Gal Dalal; Amit Mandelbaum; Doron Haritan Kazakov; Benjamin Fuhrer; Gal Chechik; Shie Mannor,Emerging Applications of AI,,iaai2022.txt
+34,2022,paper,Adaptive Global-Local Context Fusion for Multi-Turn Spoken Language Understanding,Thanh Tran; Kai Wei; Weitong Ruan; Ross McGowan; Nathan Susanj; Grant P. Strimel,Emerging Applications of AI,,iaai2022.txt
+34,2022,paper,AI-Assisted Controls Change Management for Cybersecurity in the Cloud,Harshal Tupsamudre; Arun Kumar; Vikas Agarwal; Nisha Gupta; Sneha Mondal,Emerging Applications of AI,,iaai2022.txt
+34,2022,paper,Predictive Maintenance for General Aviation Using Convolutional Transformers,Hong Yang; Aidan P. LaBella; Travis Desell,Emerging Applications of AI,,iaai2022.txt
+34,2022,paper,DocBed: A Multi-Stage OCR Solution for Documents with Complex Layouts,Wenzhen Zhu; Negin Sokhandan; Guang Yang; Sujitha Martin; Suchitra Sathyanarayana,Emerging Applications of AI,,iaai2022.txt
+34,2022,session,Innovative Tools for Enabling AI Application,,,,iaai2022.txt
+34,2022,paper,AI Explainability 360: Impact and Design,Vijay Arya; Rachel K. E. Bellamy; Pin-Yu Chen; Amit Dhurandhar; Michael Hind; Samuel C. Hoffman; Stephanie Houde; Q. Vera Liao; Ronny Luss; Aleksandra Mojsilovic; Sami Mourad; Pablo Pedemonte; Ramya Raghavendra; John T. Richards; Prasanna Sattigeri; Karthikeyan Shanmugam; Moninder Singh; Kush R. Varshney; Dennis Wei; Yunfeng Zhang,Innovative Tools for Enabling AI Application,,iaai2022.txt
+34,2022,paper,A Simulation-Based Evaluation Framework for Interactive AI Systems and Its Application,Maeda F. Hanafi; Yannis Katsis; Martín Santillán Cooper; Yunyao Li,Innovative Tools for Enabling AI Application,,iaai2022.txt
+34,2022,paper,Seq2Pat: Sequence-to-Pattern Generation for Constraint-Based Sequential Pattern Mining,Xin Wang; Amin Hosseininasab; Pablo Colunga; Serdar Kadioglu; Willem Jan van Hoeve,Innovative Tools for Enabling AI Application,,iaai2022.txt
+34,2022,session,AI Integration,,,,iaai2022.txt
+34,2022,paper,Accelerating COVID-19 Research with Graph Mining and Transformer-Based Learning,Ilya Tyagin; Ankit Kulshrestha; Justin Sybrandt; Krish Matta; Michael Shtutman; Ilya Safro,AI Integration,,iaai2022.txt
+35,2023,session,Deployed Highly Innovative Applications of AI,,,,iaai2023.txt
+35,2023,paper,Accurate Detection of Weld Seams for Laser Welding in Real-World Manufacturing,Rabia Ali; Muhammad Sarmad; Jawad Tayyub; Alexander Vogel,Deployed Highly Innovative Applications of AI,,iaai2023.txt
+35,2023,paper,Blending Advertising with Organic Content in E-commerce via Virtual Bids,Carlos Carrion; Zenan Wang; Harikesh S. Nair; Xianghong Luo; Yulin Lei; Peiqin Gu; Xiliang Lin; Wenlong Chen; Junsheng Jin; Fanan Zhu; Changping Peng; Yongjun Bao; Zhangang Lin; Weipeng Yan; Jingping Shao,Deployed Highly Innovative Applications of AI,,iaai2023.txt
+35,2023,paper,Efficient Training of Large-Scale Industrial Fault Diagnostic Models through Federated Opportunistic Block Dropout,Yuanyuan Chen; Zichen Chen; Sheng Guo; Yansong Zhao; Zelei Liu; Pengcheng Wu; Chengyi Yang; Zengxiang Li; Han Yu,Deployed Highly Innovative Applications of AI,,iaai2023.txt
+35,2023,paper,AmnioML: Amniotic Fluid Segmentation and Volume Prediction with Uncertainty Quantification,Daniel Csillag; Lucas Monteiro Paes; Thiago Ramos; João Vitor Romano; Rodrigo Schuller; Roberto de Beauclair Seixas; Roberto I. Oliveira; Paulo Orenstein,Deployed Highly Innovative Applications of AI,,iaai2023.txt
+35,2023,paper,A Robust and Scalable Stacked Ensemble for Day-Ahead Forecasting of Distribution Network Losses,Gunnar Grotmol; Eivind Hovdegård Furdal; Nisha Dalal; Are Løkken Ottesen; Ella-Lovise Hammervold Rørvik; Martin Mølnå; Gleb Sizov; Odd Erik Gundersen,Deployed Highly Innovative Applications of AI,,iaai2023.txt
+35,2023,paper,Developing the Wheel Image Similarity Application with Deep Metric Learning: Hyundai Motor Company Case,Kyung-Pyo Kang; Ga Hyeon Jeong; Jeong Hoon Eom; Soon Beom Kwon; Jae Hong Park,Deployed Highly Innovative Applications of AI,,iaai2023.txt
+35,2023,paper,NewsPanda: Media Monitoring for Timely Conservation Action,Sedrick Scott Keh; Zheyuan Ryan Shi; David J. Patterson; Nirmal Bhagabati; Karun Dewan; Areendran Gopala; Pablo Izquierdo; Debojyoti Mallick; Ambika Sharma; Pooja Shrestha; Fei Fang,Deployed Highly Innovative Applications of AI,,iaai2023.txt
+35,2023,paper,Trustworthy Residual Vehicle Value Prediction for Auto Finance,Mihye Kim; Jimyung Choi; Jaehyun Kim; Wooyoung Kim; Yeonung Baek; Gisuk Bang; Kwangwoon Son; Yeonman Ryou; Kee-Eung Kim,Deployed Highly Innovative Applications of AI,,iaai2023.txt
+35,2023,paper,A Dataset and Baseline Approach for Identifying Usage States from Non-intrusive Power Sensing with MiDAS IoT-Based Sensors,Bharath Muppasani; Cheyyur Jaya Anand; Chinmayi Appajigowda; Biplav Srivastava; Lokesh Johri,Deployed Highly Innovative Applications of AI,,iaai2023.txt
+35,2023,paper,Real-Time Detection of Robotic Traffic in Online Advertising,Anand Muralidhar; Sharad Chitlangia; Rajat Agarwal; Muneeb Ahmed,Deployed Highly Innovative Applications of AI,,iaai2023.txt
+35,2023,paper,Dynamic Pricing with Volume Discounts in Online Settings,Marco Mussi; Gianmarco Genalti; Alessandro Nuara; Francesco Trovò; Marcello Restelli; Nicola Gatti,Deployed Highly Innovative Applications of AI,,iaai2023.txt
+35,2023,paper,An Explainable Forecasting System for Humanitarian Needs Assessment,Rahul Nair; Bo Schwartz Madsen; Alexander Kjærum,Deployed Highly Innovative Applications of AI,,iaai2023.txt
+35,2023,paper,Industry-Scale Orchestrated Federated Learning for Drug Discovery,Martijn Oldenhof; Gergely Ács; Balázs Pejó; Ansgar Schuffenhauer; Nicholas Holway; Noé Sturm; Arne Dieckmann; Oliver Fortmeier; Eric Boniface; Clément Mayer; Arnaud Gohier; Peter Schmidtke; Ritsuya Niwayama; Dieter Kopecky; Lewis H. Mervin; Prakash Chandra Rathi; Lukas Friedrich; András Formanek; Peter Antal; Jordon Rahaman; Adam Zalewski; Wouter Heyndrickx; Ezron Oluoch; Manuel Stößel; Michal Vanco; David Endico; Fabien Gelus; Thaïs de Boisfossé; Adrien Darbier; Ashley Nicollet; Matthieu Blottière; Maria Telenczuk; Van Tien Nguyen; Thibaud Martinez; Camille Boillet; Kelvin Moutet; Alexandre Picosson; Aurélien Gasser; Inal Djafar; Antoine Simon; Adam Arany; Jaak Simm; Yves Moreau; Ola Engkvist; Hugo Ceulemans; Camille Marini; Mathieu Galtier,Deployed Highly Innovative Applications of AI,,iaai2023.txt
+35,2023,paper,THMA: Tencent HD Map AI System for Creating HD Map Annotations,Kun Tang; Xu Cao; Zhipeng Cao; Tong Zhou; Erlong Li; Ao Liu; Shengtao Zou; Chang Liu; Shuqi Mei; Elena Sizikova; Chao Zheng,Deployed Highly Innovative Applications of AI,,iaai2023.txt
+35,2023,paper,Increasing Impact of Mobile Health Programs: SAHELI for Maternal and Child Care,Shresth Verma; Gargi Singh; Aditya Mate; Paritosh Verma; Sruthi Gorantla; Neha Madhiwalla; Aparna Hegde; Divy Thakkar; Manish Jain; Milind Tambe; Aparna Taneja,Deployed Highly Innovative Applications of AI,,iaai2023.txt
+35,2023,paper,MuMIC - Multimodal Embedding for Multi-Label Image Classification with Tempered Sigmoid,Fengjun Wang; Sarai Mizrachi; Moran Beladev; Guy Nadav; Gil Amsalem; Karen Lastmann Assaraf; Hadas Harush Boker,Deployed Highly Innovative Applications of AI,,iaai2023.txt
+35,2023,paper,AHPA: Adaptive Horizontal Pod Autoscaling Systems on Alibaba Cloud Container Service for Kubernetes,Zhiqiang Zhou; Chaoli Zhang; Lingna Ma; Jing Gu; Huajie Qian; Qingsong Wen; Liang Sun; Peng Li; Zhimin Tang,Deployed Highly Innovative Applications of AI,,iaai2023.txt
+35,2023,paper,"eForecaster: Unifying Electricity Forecasting with Robust, Flexible, and Explainable Machine Learning Algorithms",Zhaoyang Zhu; Weiqi Chen; Rui Xia; Tian Zhou; Peisong Niu; Bingqing Peng; Wenwei Wang; Hengbo Liu; Ziqing Ma; Qingsong Wen; Liang Sun,Deployed Highly Innovative Applications of AI,,iaai2023.txt
+35,2023,session,Emerging Applications of AI,,,,iaai2023.txt
+35,2023,paper,Cosmic Microwave Background Recovery: A Graph-Based Bayesian Convolutional Network Approach,Jadie Adams; Steven Lu; Krzysztof M. Gorski; Graca Rocha; Kiri L. Wagstaff,Emerging Applications of AI,,iaai2023.txt
+35,2023,paper,Phase-Informed Bayesian Ensemble Models Improve Performance of COVID-19 Forecasts,Aniruddha Adiga; Gursharn Kaur; Lijing Wang; Benjamin Hurt; Przemyslaw J. Porebski; Srinivasan Venkatramanan; Bryan L. Lewis; Madhav V. Marathe,Emerging Applications of AI,,iaai2023.txt
+35,2023,paper,Towards Hybrid Automation by Bootstrapping Conversational Interfaces for IT Operation Tasks,Jayachandu Bandlamudi; Kushal Mukherjee; Prerna Agarwal; Sampath Dechu; Siyu Huo; Vatche Isahagian; Vinod Muthusamy; Naveen Purushothaman; Renuka Sindhgatta,Emerging Applications of AI,,iaai2023.txt
+35,2023,paper,Compressing Cross-Lingual Multi-Task Models at Qualtrics,Daniel Campos; Daniel J. Perry; Samir Joshi; Yashmeet Gambhir; Wei Du; Zhengzheng Xing; Aaron Colak,Emerging Applications of AI,,iaai2023.txt
+35,2023,paper,SolderNet: Towards Trustworthy Visual Inspection of Solder Joints in Electronics Manufacturing Using Explainable Artificial Intelligence,Hayden Gunraj; Paul Guerrier; Sheldon Fernandez; Alexander Wong,Emerging Applications of AI,,iaai2023.txt
+35,2023,paper,MobilePTX: Sparse Coding for Pneumothorax Detection Given Limited Training Examples,Darryl Hannan; Steven C. Nesbit; Ximing Wen; Glen Smith; Qiao Zhang; Alberto Goffi; Vincent Chan; Michael J. Morris; John C. Hunninghake; Nicholas E. Villalobos; Edward Kim; Rosina O. Weber; Christopher J. MacLellan,Emerging Applications of AI,,iaai2023.txt
+35,2023,paper,Vessel-to-Vessel Motion Compensation with Reinforcement Learning,Sverre Herland; Kerstin Bach,Emerging Applications of AI,,iaai2023.txt
+35,2023,paper,Detecting VoIP Data Streams: Approaches Using Hidden Representation Learning,Maya Kapoor; Michael Napolitano; Jonathan Quance; Thomas Moyer; Siddharth Krishnan,Emerging Applications of AI,,iaai2023.txt
+35,2023,paper,Intuitive Access to Smartphone Settings Using Relevance Model Trained by Contrastive Learning,Joonyoung Kim; Kangwook Lee; Haebin Shin; Hurnjoo Lee; Sechun Kang; Byunguk Choi; Dong Shin; Joohyung Lee,Emerging Applications of AI,,iaai2023.txt
+35,2023,paper,Towards Safe Mechanical Ventilation Treatment Using Deep Offline Reinforcement Learning,Flemming Kondrup; Thomas Jiralerspong; Elaine Lau; Nathan de Lara; Jacob Shkrob; My Duc Tran; Doina Precup; Sumana Basu,Emerging Applications of AI,,iaai2023.txt
+35,2023,paper,Data-Driven Machine Learning Models for a Multi-Objective Flapping Fin Unmanned Underwater Vehicle Control System,Julian Lee; Kamal Viswanath; Alisha Sharma; Jason Geder; Marius Pruessner; Brian Zhou,Emerging Applications of AI,,iaai2023.txt
+35,2023,paper,AnimateSVG: Autonomous Creation and Aesthetics Evaluation of Scalable Vector Graphics Animations for the Case of Brand Logos,Deborah Mateja; Rebecca Armbruster; Jonathan Baumert; Tim Bleil; Jakob Langenbahn; Jan Christian Schwedhelm; Sarah Sester; Armin Heinzl,Emerging Applications of AI,,iaai2023.txt
+35,2023,paper,Grape Cold Hardiness Prediction via Multi-Task Learning,Aseem Saxena; Paola Pesantez-Cabrera; Rohan Ballapragada; Kin-Ho Lam; Markus Keller; Alan Fern,Emerging Applications of AI,,iaai2023.txt
+35,2023,paper,Reward Design for an Online Reinforcement Learning Algorithm Supporting Oral Self-Care,Anna L. Trella; Kelly W. Zhang; Inbal Nahum-Shani; Vivek Shetty; Finale Doshi-Velez; Susan A. Murphy,Emerging Applications of AI,,iaai2023.txt
+35,2023,paper,Embedding a Long Short-Term Memory Network in a Constraint Programming Framework for Tomato Greenhouse Optimisation,Dirk van Bokkem; Max van den Hemel; Sebastijan Dumancic; Neil Yorke-Smith,Emerging Applications of AI,,iaai2023.txt
+35,2023,paper,Fault Injection Based Interventional Causal Learning for Distributed Applications,Qing Wang; Jesus Rios; Saurabh Jha; Karthikeyan Shanmugam; Frank Bagehorn; Xi Yang; Robert Filepp; Naoki Abe; Larisa Shwartz,Emerging Applications of AI,,iaai2023.txt
+35,2023,paper,"High-Throughput, High-Performance Deep Learning-Driven Light Guide Plate Surface Visual Quality Inspection Tailored for Real-World Manufacturing Environments",Carol Xu; Mahmoud Famouri; Gautam Bathla; Mohammad Javad Shafiee; Alexander Wong,Emerging Applications of AI,,iaai2023.txt
+35,2023,paper,End-to-End Pipeline for Trigger Detection on Hit and Track Graphs,Tingting Xuan; Yimin Zhu; Giorgian Borca-Tasciuc; Ming Xiong Liu; Yu Sun; Cameron Dean; Yasser Corrales Morales; Zhaozhong Shi; Dantong Yu,Emerging Applications of AI,,iaai2023.txt
+35,2023,paper,OPRADI: Applying Security Game to Fight Drive under the Influence in Real-World,Luzhan Yuan; Wei Wang; Gaowei Zhang; Yi Wang,Emerging Applications of AI,,iaai2023.txt
+35,2023,session,Innovative Tools for Enabling AI Application,,,,iaai2023.txt
+35,2023,paper,Xaitk-Saliency: An Open Source Explainable AI Toolkit for Saliency,Brian Hu; Paul Tunison; Brandon Richard Webster; Anthony Hoogs,Innovative Tools for Enabling AI Application,,iaai2023.txt
+35,2023,paper,DetAIL: A Tool to Automatically Detect and Analyze Drift in Language,Nishtha Madaan; Adithya Manjunatha; Hrithik Nambiar; Aviral Kumar Goel; Harivansh Kumar; Diptikalyan Saha; Srikanta Bedathur,Innovative Tools for Enabling AI Application,,iaai2023.txt
+35,2023,session,Innovative Inter-disciplinary AI Integration,,,,iaai2023.txt
+35,2023,paper,PARCS: A Deployment-Oriented AI System for Robust Parcel-Level Cropland Segmentation of Satellite Images,Chen Du; Yiwei Wang; Zhicheng Yang; Hang Zhou; Mei Han; Jui-Hsin Lai,Innovative Inter-disciplinary AI Integration,,iaai2023.txt
+35,2023,paper,Adaptive Temporal Planning for Multi-Robot Systems in Operations and Maintenance of Offshore Wind Farms,Ferdian Jovan; Sara Bernardini,Innovative Inter-disciplinary AI Integration,,iaai2023.txt
+36,2024,session,Deployed Highly Innovative Applications of AI,,,,iaai2024.txt
+36,2024,paper,"Flood Insights: Integrating Remote and Social Sensing Data for Flood Exposure, Damage, and Urgent Needs Mapping",Zainab Akhtar; Umair Qazi; Aya El-Sakka; Rizwan Sadiq; Ferda Ofli; Muhammad Imran,Deployed Highly Innovative Applications of AI,,iaai2024.txt
+36,2024,paper,Building Conversational Artifacts to Enable Digital Assistant for APIs and RPAs,Jayachandu Bandlamudi; Kushal Mukherjee; Prerna Agarwal; Ritwik Chaudhuri; Rakesh Pimplikar; Sampath Dechu; Alex Straley; Anbumunee Ponniah; Renuka Sindhgatta,Deployed Highly Innovative Applications of AI,,iaai2024.txt
+36,2024,paper,Some Like It Small: Czech Semantic Embedding Models for Industry Applications,Jirí Bednár; Jakub Náplava; Petra Barancíková; Ondrej Lisický,Deployed Highly Innovative Applications of AI,,iaai2024.txt
+36,2024,paper,Check-In Desk Scheduling Optimisation at CDG International Airport,Thibault Falque; Gilles Audemard; Christophe Lecoutre; Bertrand Mazure,Deployed Highly Innovative Applications of AI,,iaai2024.txt
+36,2024,paper,General Commerce Intelligence: Glocally Federated NLP-Based Engine for Privacy-Preserving and Sustainable Personalized Services of Multi-Merchants,Kyoung Jun Lee; Baek Jeong; Suhyeon Kim; Dam Kim; Dongju Park,Deployed Highly Innovative Applications of AI,,iaai2024.txt
+36,2024,paper,A Submodular Optimization Approach to Accountable Loan Approval,Kyungsik Lee; Hana Yoo; Sumin Shin; Wooyoung Kim; Yeonung Baek; Hyunjin Kang; Jaehyun Kim; Kee-Eung Kim,Deployed Highly Innovative Applications of AI,,iaai2024.txt
+36,2024,paper,Transformer-Empowered Multi-Modal Item Embedding for Enhanced Image Search in E-commerce,Chang Liu; Peng Hou; Anxiang Zeng; Han Yu,Deployed Highly Innovative Applications of AI,,iaai2024.txt
+36,2024,paper,DCV2I: A Practical Approach for Supporting Geographers' Visual Interpretation in Dune Segmentation with Deep Vision Models,Anqi Lu; Zifeng Wu; Zheng Jiang; Wei Wang; Eerdun Hasi; Yi Wang,Deployed Highly Innovative Applications of AI,,iaai2024.txt
+36,2024,paper,KAMEL: Knowledge Aware Medical Entity Linkage to Automate Health Insurance Claims Processing,Sheng Jie Lui; Cheng Xiang; Shonali Krishnaswamy,Deployed Highly Innovative Applications of AI,,iaai2024.txt
+36,2024,paper,The Virtual Driving Instructor: Multi-Agent System Collaborating via Knowledge Graph for Scalable Driver Education,Johannes Rehm; Irina Reshodko; Stian Zimmermann Børresen; Odd Erik Gundersen,Deployed Highly Innovative Applications of AI,,iaai2024.txt
+36,2024,paper,IBCA: An Intelligent Platform for Social Insurance Benefit Qualification Status Assessment,Yuliang Shi; Lin Cheng; Cheng Jiang; Hui Zhang; Guifeng Li; Xiaoli Tang; Han Yu; Zhiqi Shen; Cyril Leung,Deployed Highly Innovative Applications of AI,,iaai2024.txt
+36,2024,paper,HiFi-Gas: Hierarchical Federated Learning Incentive Mechanism Enhanced Gas Usage Estimation,Hao Sun; Xiaoli Tang; Chengyi Yang; Zhenpeng Yu; Xiuli Wang; Qijie Ding; Zengxiang Li; Han Yu,Deployed Highly Innovative Applications of AI,,iaai2024.txt
+36,2024,paper,Promoting Research Collaboration with Open Data Driven Team Recommendation in Response to Call for Proposals,Siva Likitha Valluru; Biplav Srivastava; Sai Teja Paladi; Siwen Yan; Sriraam Natarajan,Deployed Highly Innovative Applications of AI,,iaai2024.txt
+36,2024,session,Emerging Applications of AI,,,,iaai2024.txt
+36,2024,paper,Multi-Stage Prompting for Next Best Agent Recommendations in Adaptive Workflows,Prerna Agarwal; Harshit Dave; Jayachandu Bandlamudi; Renuka Sindhgatta; Kushal Mukherjee,Emerging Applications of AI,,iaai2024.txt
+36,2024,paper,A Virtual Driving Instructor That Generates Personalized Driving Lessons Based on Student Skill Level,J. Fredrik R. Bjørnland; Yrjar Gedde; Johannes Rehm; Irina Reshodko; Odd Erik Gundersen,Emerging Applications of AI,,iaai2024.txt
+36,2024,paper,Improving Autonomous Separation Assurance through Distributed Reinforcement Learning with Attention Networks,Marc W. Brittain; Luis E. Alvarez; Kara Breeden,Emerging Applications of AI,,iaai2024.txt
+36,2024,paper,Neural Bookmarks: Information Retrieval with Deep Learning and EEG Data,Glenn Bruns; Michael Haidar,Emerging Applications of AI,,iaai2024.txt
+36,2024,paper,CHRONOS: A Schema-Based Event Understanding and Prediction System,Maria de los Angeles Chang; Achille Fokoue; Rosario Uceda-Sosa; Parul Awasthy; Ken Barker; Sadhana Kumaravel; Oktie Hassanzadeh; Elton F. S. Soares; Tian Gao; Debarun Bhattacharjya; Radu Florian; Salim Roukos,Emerging Applications of AI,,iaai2024.txt
+36,2024,paper,ETDPC: A Multimodality Framework for Classifying Pages in Electronic Theses and Dissertations,Muntabir Hasan Choudhury; Lamia Salsabil; William A. Ingram; Edward A. Fox; Jian Wu,Emerging Applications of AI,,iaai2024.txt
+36,2024,paper,Data-Driven Structural Fire Risk Prediction for City Properties,Rupasree Dey; Alan Fern,Emerging Applications of AI,,iaai2024.txt
+36,2024,paper,Pharmacokinetics-Informed Neural Network for Predicting Opioid Administration Moments with Wearable Sensors,Bhanu Teja Gullapalli; Stephanie Carreiro; Brittany P. Chapman; Eric L. Garland; Tauhidur Rahman,Emerging Applications of AI,,iaai2024.txt
+36,2024,paper,VeriCompress: A Tool to Streamline the Synthesis of Verified Robust Compressed Neural Networks from Scratch,Sawinder Kaur; Yi Xiao; Asif Salekin,Emerging Applications of AI,,iaai2024.txt
+36,2024,paper,Using Adaptive Bandit Experiments to Increase and Investigate Engagement in Mental Health,Harsh Kumar; Tong Li; Jiakai Shi; Ilya Musabirov; Rachel Kornfield; Jonah Meyerhoff; Ananya Bhattacharjee; Chris J. Karr; Theresa Nguyen; David C. Mohr; Anna N. Rafferty; Sofia S. Villar; Nina Deliu; Joseph Jay Williams,Emerging Applications of AI,,iaai2024.txt
+36,2024,paper,Improving Health Information Access in the World's Largest Maternal Mobile Health Program via Bandit Algorithms,Arshika Lalan; Shresth Verma; Paula Rodriguez Diaz; Panayiotis Danassis; Amrita Mahale; Kumar Madhu Sudan; Aparna Hegde; Milind Tambe; Aparna Taneja,Emerging Applications of AI,,iaai2024.txt
+36,2024,paper,Combining Machine Learning and Queueing Theory for Data-Driven Incarceration-Diversion Program Management,Bingxuan Li; Antonio Castellanos; Pengyi Shi; Amy R. Ward,Emerging Applications of AI,,iaai2024.txt
+36,2024,paper,TelTrans: Applying Multi-Type Telecom Data to Transportation Evaluation and Prediction via Multifaceted Graph Modeling,ChungYi Lin; Shen-Lung Tung; Hung-Ting Su; Winston H. Hsu,Emerging Applications of AI,,iaai2024.txt
+36,2024,paper,Symbol Description Reading,Karol Lynch; Bradley Eck; Joern Ploennigs,Emerging Applications of AI,,iaai2024.txt
+36,2024,paper,A Framework for Mining Speech-to-Text Transcripts of the Customer for Automated Problem Remediation,Prateeti Mohapatra; Gargi Dasgupta,Emerging Applications of AI,,iaai2024.txt
+36,2024,paper,Redefining the Laparoscopic Spatial Sense: AI-Based Intra- and Postoperative Measurement from Stereoimages,Leopold Müller; Patrick Hemmer; Moritz Queisner; Igor M. Sauer; Simeon Allmendinger; Johannes Jakubik; Michael Vössing; Niklas Kühl,Emerging Applications of AI,,iaai2024.txt
+36,2024,paper,BERTground: A Transformer-Based Model of Background Spectra on the ISS-Based NICER Space Telescope,Anh N. Nhu; Abderahmen Zoghbi,Emerging Applications of AI,,iaai2024.txt
+36,2024,paper,AutoMixer for Improved Multivariate Time-Series Forecasting on Business and IT Observability Data,Santosh Palaskar; Vijay Ekambaram; Arindam Jati; Neelamadhav Gantayat; Avirup Saha; Seema Nagar; Nam H. Nguyen; Pankaj Dayama; Renuka Sindhgatta; Prateeti Mohapatra; Harshit Kumar; Jayant Kalagnanam; Nandyala Hemachandra; Narayan Rangaraj,Emerging Applications of AI,,iaai2024.txt
+36,2024,paper,Attention-Based Models for Snow-Water Equivalent Prediction,Krishu K. Thapa; Bhupinderjeet Singh; Supriya Savalkar; Alan Fern; Kirti Rajagopalan; Ananth Kalyanaraman,Emerging Applications of AI,,iaai2024.txt
+36,2024,paper,Interactive Mars Image Content-Based Search with Interpretable Machine Learning,Bhavan Vasu; Steven Lu; Emily R. Dunkel; Kiri L. Wagstaff; Kevin Grimes; Michael McAuley,Emerging Applications of AI,,iaai2024.txt
+36,2024,paper,Tell Me What Is Good about This Property: Leveraging Reviews for Segment-Personalized Image Collection Summarization,Monika Wysoczanska; Moran Beladev; Karen Lastmann Assaraf; Fengjun Wang; Ofri Kleinfeld; Gil Amsalem; Hadas Harush Boker,Emerging Applications of AI,,iaai2024.txt
+36,2024,paper,Optimizing IT FinOps and Sustainability through Unsupervised Workload Characterization,Xi Yang; Rohan R. Arora; Saurabh Jha; Chandra Narayanaswami; Cheuk Lam; Jerrold Leichter; Yu Deng; Daby M. Sow,Emerging Applications of AI,,iaai2024.txt
+36,2024,paper,High Significant Fault Detection in Azure Core Workload Insights,Pranay Lohia; Laurent Boué; Sharath Ranganath; Vijay Agneeswaran,Emerging Applications of AI,,iaai2024.txt
+36,2024,session,Deployed Innovative Tools for Enabling AI Applications,,,,iaai2024.txt
+36,2024,paper,Building Higher-Order Abstractions from the Components of Recommender Systems,Serdar Kadioglu; Bernard Kleynhans,Deployed Innovative Tools for Enabling AI Applications,,iaai2024.txt
+36,2024,paper,"End-to-End Phase Field Model Discovery Combining Experimentation, Crowdsourcing, Simulation and Learning",Md. Nasim; Xinghang Zhang; Anter El-Azab; Yexiang Xue,Deployed Innovative Tools for Enabling AI Applications,,iaai2024.txt
+36,2024,paper,A Model for Estimating the Economic Costs of Computer Vision Systems That Use Deep Learning,Neil Thompson; Martin Fleming; Benny J. Tang; Anna M. Pastwa; Nicholas Borge; Brian C. Goehring; Subhro Das,Deployed Innovative Tools for Enabling AI Applications,,iaai2024.txt
+36,2024,session,Innovative Inter-disciplinary AI Integration,,,,iaai2024.txt
+36,2024,paper,Automated State Estimation for Summarizing the Dynamics of Complex Urban Systems Using Representation Learning,Maira Alvi; Tim French; Philip Keymer; Rachel Cardell-Oliver,Innovative Inter-disciplinary AI Integration,,iaai2024.txt
+36,2024,paper,A Generalizable Theory-Driven Agent-Based Framework to Study Conflict-Induced Forced Migration,Zakaria Mehrab; Logan Stundal; Srinivasan Venkatramanan; Samarth Swarup; Bryan L. Lewis; Henning S. Mortveit; Christopher L. Barrett; Abhishek Pandey; Chad R. Wells; Alison P. Galvani; Burton H. Singer; Seyed M. Moghadas; David Leblang; Rita R. Colwell; Madhav V. Marathe,Innovative Inter-disciplinary AI Integration,,iaai2024.txt
+36,2024,session,AI Incidents and Best Practices,,,,iaai2024.txt
+36,2024,paper,AI Evaluation Authorities: A Case Study Mapping Model Audits to Persistent Standards,Arihant Chadda; Sean McGregor; Jesse Hostetler; Andrea Brennen,AI Incidents and Best Practices,,iaai2024.txt
+36,2024,paper,When Your AI Becomes a Target: AI Security Incidents and Best Practices,Kathrin Grosse; Lukas Bieringer; Tarek R. Besold; Battista Biggio; Alexandre Alahi,AI Incidents and Best Practices,,iaai2024.txt
+36,2024,paper,AI Risk Profiles: A Standards Proposal for Pre-deployment AI Risk Disclosures,Eli Sherman; Ian W. Eisenberg,AI Incidents and Best Practices,,iaai2024.txt
+36,2024,paper,Merging AI Incidents Research with Political Misinformation Research: Introducing the Political Deepfakes Incidents Database,Christina P. Walker; Daniel S. Schiff; Kaylyn Jackson Schiff,AI Incidents and Best Practices,,iaai2024.txt
+37,2025,session,Deployed Highly Innovative Applications of AI,,,,iaai2025.txt
+37,2025,paper,Semi-Markovian Planning to Coordinate Aerial and Maritime Medical Evacuation Platforms,Mahdi Al-Husseini; Kyle Hollins Wray; Mykel J. Kochenderfer,Deployed Highly Innovative Applications of AI,,iaai2025.txt
+37,2025,paper,CVE-LLM: Ontology-Assisted Automatic Vulnerability Evaluation Using Large Language Models,Rikhiya Ghosh; Hans-Martin von Stockhausen; Martin Schmitt; Vasile George Marica; Sanjeev Kumar Karn; Oladimeji Farri,Deployed Highly Innovative Applications of AI,,iaai2025.txt
+37,2025,paper,Developing Generative Recommender Systems for Government Subsidy Pro-Grams with a New RQ-VAE Model: Wello & the Korean Government Case,Ji Won Kim; Jae Hong Park; Yuri Anna Kim; Sang Jun Lee,Deployed Highly Innovative Applications of AI,,iaai2025.txt
+37,2025,paper,Knowledge Tagging with Large Language Model Based Multi-Agent System,Hang Li; Tianlong Xu; Ethan Chang; Qingsong Wen,Deployed Highly Innovative Applications of AI,,iaai2025.txt
+37,2025,paper,Adaptive Merchant-Centric Risk Control via Unbiased Decision-Making and Dynamic Optimization in E-Commerce,Xu Liu; Yiqiang Lu; Jian Liu; Tianyi Zhang; Weiqiang Wang; Qian Liu; Shuai Li,Deployed Highly Innovative Applications of AI,,iaai2025.txt
+37,2025,paper,A Deployed Online Reinforcement Learning Algorithm in an Oral Health Clinical Trial,Anna L. Trella; Kelly W. Zhang; Hinal Jajal; Inbal Nahum-Shani; Vivek Shetty; Finale Doshi-Velez; Susan A. Murphy,Deployed Highly Innovative Applications of AI,,iaai2025.txt
+37,2025,paper,AI-Driven Virtual Teacher for Enhanced Educational Efficiency: Leveraging Large Pretrain Models for Autonomous Error Analysis and Correction,Tianlong Xu; Yifan Zhang; Zhendong Chu; Shen Wang; Qingsong Wen,Deployed Highly Innovative Applications of AI,,iaai2025.txt
+37,2025,paper,IMQC: A Large Language Model Platform for Medical Quality Control,Qi Ye; Guangya Yu; Jingping Liu; Erzhen Chen; Chenjie Dong; Xiaosheng Lin; Zelei Liu; Han Yu; Tong Ruan,Deployed Highly Innovative Applications of AI,,iaai2025.txt
+37,2025,paper,XCotton: Advancing AI-Enabled Hardware/Software Integrated System for Foreign Fiber Cleaning,Gaowei Zhang; Wei Wang; Yusheng Peng; Yi Wang,Deployed Highly Innovative Applications of AI,,iaai2025.txt
+37,2025,session,Emerging Applications of AI,,,,iaai2025.txt
+37,2025,paper,"ScriptSmith: A Unified LLM Framework for Enhancing IT Operations via Automated Bash Script Generation, Assessment, and Refinement",Pooja Aggarwal; Oishik Chatterjee; Ting Dai; Suranjana Samanta; Prateeti Mohapatra; Debanjana Kar; Ruchi Mahindru; Steve Barbieri; Eugen Postea; Brad Blancett; Arthur De Magalhaes,Emerging Applications of AI,,iaai2025.txt
+37,2025,paper,GCF: Estimating Unobserved Demand Using Graph Causal Forecasting,Sayantan Basu; Mohit Kumar; Sivaramakrishnan Kaveri,Emerging Applications of AI,,iaai2025.txt
+37,2025,paper,Optimizing Vital Sign Monitoring in Resource-Constrained Maternal Care: An RL-Based Restless Bandit Approach,Niclas Boehmer; Yunfan Zhao; Guojun Xiong; Paula Rodriguez Diaz; Paola Del Cueto Cibrian; Joseph Ngonzi; Adeline Boatin; Milind Tambe,Emerging Applications of AI,,iaai2025.txt
+37,2025,paper,Structured Document Generation for Industrial Equipment,Karol Lynch; Fabio Lorenzi; John D. Sheehan; Duygu Kabakci-Zorlu; Bradley Eck,Emerging Applications of AI,,iaai2025.txt
+37,2025,paper,Hotspotter: A Generalizable Pipeline for Automated Detection of Subtle Volcanic Thermal Features in Satellite Images,Aditya Mohan; Andie Gomez-Patron; Matthew Pritchard; Hannah Rae Kerner,Emerging Applications of AI,,iaai2025.txt
+37,2025,paper,ECLAIR: Enhanced Clarification for Interactive Responses,John Murzaku; Zifan Liu; Md. Mehrab Tanjim; Vaishnavi Muppala; Xiang Chen; Yunyao Li,Emerging Applications of AI,,iaai2025.txt
+37,2025,paper,SNAP: Semantic Stories for Next Activity Prediction,Alon Oved; Segev Shlomov; Sergey Zeltyn; Nir Mashkif; Avi Yaeli,Emerging Applications of AI,,iaai2025.txt
+37,2025,paper,An Application-Agnostic Automatic Target Recognition System Using Vision Language Models,Anthony Palladino; Dana Gajewski; Abigail Aronica; Patryk Deptula; Alexander Hamme; Seiyoung C. Lee; Jeff Muri; Todd Nelling; Michael A. Riley; Brian Wong; Margaret Duff,Emerging Applications of AI,,iaai2025.txt
+37,2025,paper,Automating the Expansion of Instrument Typicals in Piping and Instrumentation Diagrams (P&IDs),Vasil Shteriyanov; Rimma Dzhusupova; Jan Bosch; Helena Holmström Olsson,Emerging Applications of AI,,iaai2025.txt
+37,2025,session,Deployed Innovative Tools for Enabling AI Applications,,,,iaai2025.txt
+37,2025,paper,OnAIR: Applications of the NASA On-Board Artificial Intelligence Research Platform,Evana Gizzi; Timothy Chase Jr.; Christian Cassamajor-Paul; Rachael Chertok; Lily Clough; Connor Firth; Alan Gibson; Ibrahim Haroon; James Marshall; Patrick Maynard; Michael Monaghan; Hayley Owens; Daniel Rogers; Mahmooda Sultana; Jivko Sinapov; Bethany Theiling,Deployed Innovative Tools for Enabling AI Applications,,iaai2025.txt
+37,2025,paper,BoolXAI: Explainable AI Using Expressive Boolean Formulas,Serdar Kadioglu; Elton Yechao Zhu; Gili Rosenberg; John Kyle Brubaker; Martin J. A. Schuetz; Grant Salton; Zhihuai Zhu; Helmut G. Katzgraber,Deployed Innovative Tools for Enabling AI Applications,,iaai2025.txt
+37,2025,paper,Exploring the Efficacy of Multi-Agent Reinforcement Learning for Autonomous Cyber Defence: A CAGE Challenge 4 Perspective,Mitchell Kiely; Metin Ahiskali; Etienne Borde; Benjamin Bowman; David Bowman; Dirk Van Bruggen; KC Cowan; Prithviraj Dasgupta; Erich Devendorf; Ben Edwards; Alex Fitts; Sunny Fugate; Ryan Gabrys; Wayne Gould; H. Howie Huang; Jules Jacobs; Ryan Kerr; Isaiah J. King; Li Li; Luis Martinez; Christopher Moir; Craig Murphy; Olivia Naish; Claire Owens; Miranda Purchase; Ahmad Ridley; Adrian Taylor; Sara Farmer; William John Valentine; Yiyi Zhang,Deployed Innovative Tools for Enabling AI Applications,,iaai2025.txt
+37,2025,session,Innovative Inter-disciplinary AI Integration,,,,iaai2025.txt
+37,2025,paper,The POWER of Ikigai: Optimizing Life Fulfillment with an Integrated User Simulator and Adaptive Hobby Recommender,Ping Chen; Jonathan Leung; Yinan Zhang; Zhiqi Shen,Innovative Inter-disciplinary AI Integration,,iaai2025.txt
+37,2025,paper,From Crayons to Code: AI-Driven Insights into a Child's Mental Health Through Drawings,Moomal Farhad; Mohammad Mehedy Masud; Aisha Alnaqbi; Rawan Mubarak; Aaisha Aladawi; Sara Alnaqbi,Innovative Inter-disciplinary AI Integration,,iaai2025.txt
+37,2025,session,AI Incidents and Best Practices,,,,iaai2025.txt
+37,2025,paper,Evaluation and Incident Prevention in an Enterprise AI Assistant,Akash V. Maharaj; David Arbour; Daniel Lee; Uttaran Bhattacharya; Anup B. Rao; Austin Zane; Avi Feller; Kun Qian; Yunyao Li,AI Incidents and Best Practices,,iaai2025.txt
+37,2025,paper,To Err Is AI: A Case Study Informing LLM Flaw Reporting Practices,Sean McGregor; Allyson Ettinger; Nick Judd; Paul Albee; Liwei Jiang; Kavel Rao; William H. Smith; Shayne Longpre; Avijit Ghosh; Christopher Fiorelli; Michelle Hoang; Sven Cattell; Nouha Dziri,AI Incidents and Best Practices,,iaai2025.txt
+37,2025,paper,Lessons for Editors of AI Incidents from the AI Incident Database,Kevin Paeth; Daniel Atherton; Nikiforos Pittaras; Heather Frase; Sean McGregor,AI Incidents and Best Practices,,iaai2025.txt
+38,2026,session,Deployed Highly Innovative Applications of AI,,,,iaai2026.txt
+38,2026,paper,SARA: Leveraging LLM Agents and Jurisprudential Ontologies for Automated Legal Reasoning,Francisco C. J. Bonfim; Sara Pessoa Silva; Alicia S. Neves; Henrique Santos; João A. Monteiro Neto; Jorge L. B. Araujo; Rilder S. Pires; Ricardo Alexandre Da Silva Costa; Vasco Furtado; Vládia Pinheiro,Deployed Highly Innovative Applications of AI,,iaai2026.txt
+38,2026,paper,Optimizing Preferential Rate in Retail Lending with Causal Inference and Domain Adaptation,Jimyung Choi; Yujin Lee; Hyeryeong Oh; Sumin Shin; Jaehyun Kim; Wooyoung Kim; Kee-Eung Kim,Deployed Highly Innovative Applications of AI,,iaai2026.txt
+38,2026,paper,PRECISE: Reducing the Bias of LLM Evaluations Using Prediction-Powered Ranking Estimation,Abhishek Divekar; Anirban Majumder,Deployed Highly Innovative Applications of AI,,iaai2026.txt
+38,2026,paper,Discovery of Feasible 3D Printing Configurations for Metal Alloys via AI-Driven Adaptive Experimental Design,Azza Fadhel; Nathaniel W. Zuckschwerdt; Aryan Deshwal; Susmita Bose; Amit Bandyopadhyay; Jana Doppa,Deployed Highly Innovative Applications of AI,,iaai2026.txt
+38,2026,paper,From Natural Language to Executable ETL Flows: The IBM DataStage Assistant,Nitin Gupta; Thomas Gschwind; Shramona Chakraborty; Sameep Mehta; Tristan Tyler; Shreya Sisodia; Ben Clermont,Deployed Highly Innovative Applications of AI,,iaai2026.txt
+38,2026,paper,Scalable and Efficient Large-Scale Log Analysis with LLMs: An IT Software Support Case Study,Pranjal Gupta; Karan Bhukar; Harshit Kumar; Seema Nagar; Prateeti Mohapatra; Debanjana Kar,Deployed Highly Innovative Applications of AI,,iaai2026.txt
+38,2026,paper,MAFA: A Multi-Agent Framework for Enterprise-Scale Annotation with Configurable Task Adaptation,Mahmood Hegazy; Aaron Rodrigues; Azzam Naeem,Deployed Highly Innovative Applications of AI,,iaai2026.txt
+38,2026,paper,Human-in-the-Loop Eider Duck Counting in Arctic Canada with an Open-Vocabulary Multi-Species Wildlife Detector,Jayden Hsiao; Aryan Kalia; Zhonghao Zhang; Hudson Sun; Muhammed Patel; David A. Clausi; Lincoln Linlin Xu; Becky Segal; Joel Heath,Deployed Highly Innovative Applications of AI,,iaai2026.txt
+38,2026,paper,DCRNet: Delayed Conversion Modeling Based Personalized Flight Itinerary Ranking Network,Maolei Huang; Zhuangzhuoran; Detao Lv; YuanTong Li; Shuhan Song; Yao Yu,Deployed Highly Innovative Applications of AI,,iaai2026.txt
+38,2026,paper,"Save, Revisit, Retain: A Scalable Framework for Enhancing User Retention in Large-Scale Recommender Systems",Weijie Jiang; Armando Ordorica; Jaewon Yang; Olafur Gudmundsson; Yucheng Tu; Huizhong Duan,Deployed Highly Innovative Applications of AI,,iaai2026.txt
+38,2026,paper,Reducing Alert Fatigue Through AI Ranking: A Deployed Public Health Data Monitoring System,Ananya Joshi; Nolan Gormley; Richa Gadgil; Catalina Vajiac; Tina Townes; Roni Rosenfeld; Bryan Wilder,Deployed Highly Innovative Applications of AI,,iaai2026.txt
+38,2026,paper,A Deployed Investigative AI Search Engine for Combating Human Trafficking at Web Scale,Mayank Kejriwal,Deployed Highly Innovative Applications of AI,,iaai2026.txt
+38,2026,paper,Human-in-the-Loop Bandwidth Estimation for Quality of Experience Optimization in Real-Time Video Communication,Sami Khairy; Gabriel Mittag; Vishak Gopal; Ross Cutler,Deployed Highly Innovative Applications of AI,,iaai2026.txt
+38,2026,paper,Layout-Aware Document Parsing with Visual-Linguistic Fusion: The DATA-LUX with Academic Content Service Provider,Min Chan Kim; Yeonkyung Kim; Jae Won Lee; Ki Hwan Kim; Ji Woo Kwak; Jae Hong Park,Deployed Highly Innovative Applications of AI,,iaai2026.txt
+38,2026,paper,LiBrain: LLM-Powered Li-ion Battery Diagnostics with Time-Series-Aware Retrieval-Augmented Framework for E-bikes,Zhao Li; Zixin Lin; Donghui Ding; Yichen Zhong; Biao Wang; Haitao Xu; Peng Cai,Deployed Highly Innovative Applications of AI,,iaai2026.txt
+38,2026,paper,Talking Trails: LLM-Enhanced Spatiotemporal Trajectory Modeling for E-Bike Delivery Route Planning,Zhao Li; Mingwu Liu; Xu-Hua Yang; Haipeng Dai; Ji Zhang; Yangbohan Jiao,Deployed Highly Innovative Applications of AI,,iaai2026.txt
+38,2026,paper,Physics-Informed Autonomous LLM Agents for Explainable Power Electronics Modulation Design,Junhua Liu; Fanfan Lin; Xinze Li; Shuai Zhao; Kwan Hui Lim,Deployed Highly Innovative Applications of AI,,iaai2026.txt
+38,2026,paper,Balancing Accuracy and Efficiency in Multi-Turn Intent Classification for LLM-Powered Dialog Systems in Production,Junhua Liu; Tan Yong Keat; Bin Fu; Kwan Hui Lim,Deployed Highly Innovative Applications of AI,,iaai2026.txt
+38,2026,paper,Efficient Chromosome Parallelization for Precision Medicine Genomic Workflows,Daniel Mas Montserrat; Ray Verma; Míriam Barrabés; Francisco M. de la Vega; Carlos D. Bustamante; Alexander G. Ioannidis,Deployed Highly Innovative Applications of AI,,iaai2026.txt
+38,2026,paper,RescueLens: LLM-Powered Triage and Action on Volunteer Feedback for Food Rescue,Naveen Janaki Raman; Jingwu Tang; Zhiyu Chen; Zheyuan Ryan Shi; Sean Hudson; Ameesh Kapoor; Fei Fang,Deployed Highly Innovative Applications of AI,,iaai2026.txt
+38,2026,paper,Large Scale Retrieval for the LinkedIn Feed Using Causal Language Models,Sudarshan Srinivasa Ramanujam; Antonio Alonso; Saurabh Kataria; Siddharth Dangi; Akhilesh Gupta; Birjodh Singh Tiwana; Manas Haribhai Somaiya; Luke Simon; David Byrne; Sojeong Ha; Sen Zhou; Andrei Akterskii; Zhanglong Liu; Samira Sriram; Zihan Xiong; Zhoutao Pei; Angela Shao; Alex Li; Annie Xiao; Caitlin Kolb; Thomas Kistler; Zach Moore; Hamed Firooz,Deployed Highly Innovative Applications of AI,,iaai2026.txt
+38,2026,paper,Schema on the Inside: A Two-Phase Fine-Tuning Method for High-Efficiency Text-to-SQL at Scale,Chinmay Soni; Shivam Chourasia; Gaurav Kumar; Hitesh Kapoor,Deployed Highly Innovative Applications of AI,,iaai2026.txt
+38,2026,paper,LLM-Based Agent for Competitive Landscape Mapping in Drug Asset Due Diligence,Vlad Vinogradov; Alisa Vinogradova; Dmitrii Radkevich; Ilya Yasny; Dmitry Kobyzev; Ivan Izmailov; Katsiaryna Yanchanka; Andrey Doronichev,Deployed Highly Innovative Applications of AI,,iaai2026.txt
+38,2026,paper,TTF: A Trapezoidal Temporal Fusion Framework for LTV Forecasting in Douyin,Yibing Wan; Zhengxiong Guan; Chaoli Zhang; Xiaoyang Li; Lai Xu; Beibei Jia; Zhenzhe Zheng; Fan Wu,Deployed Highly Innovative Applications of AI,,iaai2026.txt
+38,2026,paper,Who Is a Better Matchmaker? Human vs. Algorithmic Judge Assignment in a High-Stakes Startup Competition,Yang Xi; Orelia Pi; Miaomiao Zhang; Rebecca Xiong; Jacqueline Ng Lane; Nihar B. Shah,Deployed Highly Innovative Applications of AI,,iaai2026.txt
+38,2026,paper,TRUST: Transaction Risk via Unified Sequence and Topology,Rithvik Y.; Bhavuk Singhal; Shubham Jain; Akshat Garg; Karan Tanwar; Anshu Aditya; Debashis Mukherjee; Debdoot Mukherjee,Deployed Highly Innovative Applications of AI,,iaai2026.txt
+38,2026,paper,Optimizing Product Provenance Verification Using Data Valuation Methods,Raquib Bin Yousuf; Hoang Anh Just; Shengzhe Xu; Brian Mayer; Victor Deklerck; Jakub Truszkowski; John Simeone; Jade Saunders; Chang-Tien Lu; Ruoxi Jia; Naren Ramakrishnan,Deployed Highly Innovative Applications of AI,,iaai2026.txt
+38,2026,paper,ConstructAI: From Real-Time Safety Insight to Skill Growth in Deployed Construction AI Systems,Gaowei Zhang; Wei Wang; Lee Kong Tiong; Kai Xing; Huan Li; Yi Wang,Deployed Highly Innovative Applications of AI,,iaai2026.txt
+38,2026,paper,Deployed AI Agents for Industrial Asset Management: CodeReAct Framework for Event Analysis and Work Order Automation,Nianjun Zhou; Dhaval Patel; Anamitra Bhattacharyya,Deployed Highly Innovative Applications of AI,,iaai2026.txt
+38,2026,session,Emerging Applications of AI,,,,iaai2026.txt
+38,2026,paper,Automated Creation and Enrichment Framework for Improved Invocation of Enterprise APIs as Tools,Prerna Agarwal; Himanshu Gupta; Soujanya Soni; Rohith D. Vallam; Renuka Sindhgatta; Sameep Mehta,Emerging Applications of AI,,iaai2026.txt
+38,2026,paper,Spatial Graph Attention Network Modeling for Neighborhood-Scale Lead Contamination Risk Prediction Using Publicly Available Data,Raphael Anaadumba; Nazim A. Belabbaci; Connor Sullivan; Anton Kovalev; Yidong Zhu; Pradeep Kurup; Mohammad Arif Ul Alam,Emerging Applications of AI,,iaai2026.txt
+38,2026,paper,Experience with Single Domain Generalization in Real World Medical Imaging Deployments,Ayan Banerjee; Komandoor Srivathsan; Sandeep K. S. Gupta,Emerging Applications of AI,,iaai2026.txt
+38,2026,paper,Calibrating Reliance: Addressing Misuse and Disuse in AI-Based Second-Opinion Systems for Medical Diagnosis,Federico Cabitza; Andrea Campagner; Gian Eugenio Tontini,Emerging Applications of AI,,iaai2026.txt
+38,2026,paper,AgroAskAI: A Multi-Agentic AI Framework for Supporting Smallholder Farmers' Enquiries Globally,Nadine Angela Cantonjos; Arpita Biswas,Emerging Applications of AI,,iaai2026.txt
+38,2026,paper,Diversity Meets Relevancy: Multi-Agent Knowledge Probing for Industry 4.0 Applications,Christodoulos Constantinides; Dhaval Patel; Scott Kimbleton; Nishu Garg; Muhammad Paracha,Emerging Applications of AI,,iaai2026.txt
+38,2026,paper,Prediction of Hospital Associated Infections During Continuous Hospital Stays,Rituparna Datta; Methun Kamruzzaman; Eili Y. Klein; Gregory Madden; Xinwei Deng; Anil Vullikanti; Parantapa Bhattacharya,Emerging Applications of AI,,iaai2026.txt
+38,2026,paper,Integrating Fourier Neural Operators into High-Fidelity Helicopter Flight Simulation for Real-Time Urban Wind Prediction,Maximilian Dauner; Michael Kurz; Gudrun Socher; Alexander Knoll,Emerging Applications of AI,,iaai2026.txt
+38,2026,paper,Localized Near Surface Temperature Inversion Forecasting Using Long Short-Term Memory,Taylor Dinkins; Weng-Keen Wong; Basavaraj R. Amogi; Paola Pesantez-Cabrera; Jaitun Patel; Lav R. Khot; Alan Fern,Emerging Applications of AI,,iaai2026.txt
+38,2026,paper,RatioMorph: Controllable Diffusion Framework for Automotive Viewpoint and Proportion Manipulation in Vehicle Design,Haeji Go; Jae-Hun Lee; Shinyeong Noh; Kayoung Kim; Kyuseong Lim; Jee Eun Song; Mingyu Lee; Joowan Sung; Soonbeom Kwon; Myoungbok Shin; Junsang Park,Emerging Applications of AI,,iaai2026.txt
+38,2026,paper,AquaSentinel: Next-Generation AI System Integrating Sensor Networks for Urban Underground Water Pipeline Anomaly Detection via Collaborative MoE-LLM Agent Architecture,Qiming Guo; Bishal Khatri; Wenbo Sun; Jinwen Tang; Hua Zhang; Wenlu Wang,Emerging Applications of AI,,iaai2026.txt
+38,2026,paper,A Metacognitive Architecture for Correcting LLM Errors in AI Agents,Jisu Kim; Mahimul Islam; Ashok K. Goel,Emerging Applications of AI,,iaai2026.txt
+38,2026,paper,Generative AI Against Poaching: Latent Composite Flow Matching for Poaching Prediction,Lingkai Kong; Haichuan Wang; Charles A. Emogor; Vincent Börsch-Supan; Lily Xu; Milind Tambe,Emerging Applications of AI,,iaai2026.txt
+38,2026,paper,Building Domain-Specific Small Language Models via Guided Data Generation,Aman Kumar; Ekant Muljibhai Amin; Xian Yeow Lee; Lasitha Vidyaratne; Ahmed K. Farahat; Dipanjan Ghosh; Yuta Koreeda; Chetan Gupta,Emerging Applications of AI,,iaai2026.txt
+38,2026,paper,InfrastructureSentinel: Policy Enforced Guardrails for Secure MCP-driven Infrastructure Agents,Tarun Kumar; Aalap Tripathy; Gayathri Saranathan; Martin Foltin; Suparna Bhattacharya; Scott Hinchley; Donald M. Bahls; David Brookshire; Larry Kaplan; Robert W. Wisniewski,Emerging Applications of AI,,iaai2026.txt
+38,2026,paper,DEEP: A Discourse Evolution Engine for Predictions About Social Movements,Valerio La Gatta; Marco Postiglione; Jeremy Gilbert; Daniel W. Linna Jr.; Morgan Manella Greenfield; Aaron Shaw; V. S. Subrahmanian,Emerging Applications of AI,,iaai2026.txt
+38,2026,paper,REMEDIS: A Clinical AI Framework for Retinal Disease Diagnosis with Explainable Fundus Image Analysis,Youngkyu Lee; Jinho Lee; Youngdae Jo; Jeongwoo Park,Emerging Applications of AI,,iaai2026.txt
+38,2026,paper,LLM4Sweat: A Trustworthy Large Language Model for Hyperhidrosis Support,Wenjie Lin; Jin Wei-Kocsis,Emerging Applications of AI,,iaai2026.txt
+38,2026,paper,RUL-QMoE: Multiple Non-crossing Quantile Mixture-of-Experts for Probabilistic Remaining Useful Life Predictions of Varying Battery Materials,Sel Ly; Rufan Yang; Ninad Dixit; Hung Dinh Nguyen,Emerging Applications of AI,,iaai2026.txt
+38,2026,paper,Digital Scale: Open-Source On-Device BMI Estimation from Smartphone Camera Images Trained on a Large-Scale Real-World Dataset,Frederik Rajiv Manichand; Robin Deuber; Robert Jakob; Steve Swerling; Jamie Rosen; Elgar Fleisch; Patrick Langer,Emerging Applications of AI,,iaai2026.txt
+38,2026,paper,Deploying Rapid Damage Assessments from sUAS Imagery for Disaster Response,Thomas Manzini; Priyankari Perali; Robin R. Murphy,Emerging Applications of AI,,iaai2026.txt
+38,2026,paper,NOVAID: Natural-language Observability Visualization Assistant for ITOps Dashboard Widget Generation,Pratik Mishra; Caner Gözübüyük; Seema Nagar; Prateeti Mohapatra; Raya Wittich; Arthur De Magalhaes,Emerging Applications of AI,,iaai2026.txt
+38,2026,paper,PeerCoPilot: A Language Model-Powered Assistant for Behavioral Health Organizations,Gao Mo; Naveen Janaki Raman; Megan Chai; Cindy Peng; Shannon Pagdon; Nev Jones; Hong Shen; Margaret Swarbrick; Fei Fang,Emerging Applications of AI,,iaai2026.txt
+38,2026,paper,"Life, Machine Learning, and the Search for Habitability: Predicting Biosignature Fluxes for the Habitable Worlds Observatory",Mark Moussa; Amber V. Young; Brianna Isola; Vasuda Trehan; Michael D. Himes; Nicholas Wogan; Giada N. Arney,Emerging Applications of AI,,iaai2026.txt
+38,2026,paper,TreeBridge: Aligning LLM Embeddings in Industrial Recommender Systems,Yabo Ni; Yuanpeng Cao; Wenhang Zhou; Bangyang Hong; Zhongyi Zhang; Enlei Cai; Kangle Wu; Anxiang Zeng; Han Yu; Xiaoxiao Li,Emerging Applications of AI,,iaai2026.txt
+38,2026,paper,Driving Engagement in Daily Fantasy Sports with a Scalable and Urgency-Aware Ranking Engine,Unmesh Padalkar,Emerging Applications of AI,,iaai2026.txt
+38,2026,paper,Automatic Funny Scene Extraction from Long-form Cinematic Videos,Sibendu Paul; Haotian Jiang; Caren Chen,Emerging Applications of AI,,iaai2026.txt
+38,2026,paper,Lightweight Additive Blend Maps for Texture-Preserving Face Retouching: A Neural Approach to Traditional Photographic Techniques,Abinash Pegu,Emerging Applications of AI,,iaai2026.txt
+38,2026,paper,Automated Unified Reasoning with Vision-Language Models for Multi-modal Burn Assessment,Md. Masudur Rahman; Mohamed El Masry; Gayle Gordillo; Juan P. Wachs,Emerging Applications of AI,,iaai2026.txt
+38,2026,paper,LLM-Enabled Scientific Knowledge Diffusion Analysis,Uttam Rao; Madhav V. Marathe,Emerging Applications of AI,,iaai2026.txt
+38,2026,paper,Transferable RL for Real-World Navigation Using Semantic Segmentation and Bird's-Eye View Abstraction,Benedikt Schlereth-Groh; Sakir Furkan Yöndem; Ramin Tavakoli Kolagari,Emerging Applications of AI,,iaai2026.txt
+38,2026,paper,From Benchmarks to Business Impact: Deploying IBM Generalist Agent in Enterprise Production,Segev Shlomov; Alon Oved; Sami Marreed; Ido Levy; Offer Akrabi; Avi Yaeli; Lukasz Strak; Elizabeth Koumpan; Yinon Goldshtein; Eilam Shapira; Nir Mashkif; Asaf Adi,Emerging Applications of AI,,iaai2026.txt
+38,2026,paper,CausalTrace: A Neurosymbolic Causal Analysis Agent for Smart Manufacturing,Chathurangi Shyalika; Aryaman Sharma; Fadi El Kalach; Utkarshani Jaimini; Cory A. Henson; Ramy F. Harik; Amit P. Sheth,Emerging Applications of AI,,iaai2026.txt
+38,2026,paper,Interpretable Machine Learning for In-Home Mild Cognitive Impairment Detection,Budhitama Subagdja; D. Shanthoshigaa; Ah-Hwee Tan; Iris Rawtaer,Emerging Applications of AI,,iaai2026.txt
+38,2026,paper,A Unified Geospatial Clustering Framework to Identify Varying Density Clusters in E-Commerce Logistics,Arpit Tiwari; Bhavuk Singhal; Anshu Aditya; Aryan Tiwari; Shubham Jain; Debashis Mukherjee; Debdoot Mukherjee,Emerging Applications of AI,,iaai2026.txt
+38,2026,paper,LiRA: A Multi-Agent Framework for Reliable and Readable Literature Review Generation,Gregory Hok Tjoan Go; Khang Ly; Anders Søgaard; Seyed Amin Tabatabaei; Maarten de Rijke; Xinyi Chen,Emerging Applications of AI,,iaai2026.txt
+38,2026,paper,Clinician-in-the-Loop Smart Home System to Detect Urinary Tract Infection Flare-Ups via Uncertainty-Aware Decision Support,Chibuike E. Ugwu; Roschelle Fritz; Diane J. Cook; Jana Doppa,Emerging Applications of AI,,iaai2026.txt
+38,2026,paper,AdaptJobRec: Enhancing Conversational Career Recommendation Through an LLM-Powered Agentic System,Qixin Wang; Dawei Wang; Kun Chen; Yaowei Hu; Puneet Girdhar; Ruoteng Wang; Aadesh Gupta; Chaitanya Devella; Wenlai Guo; Shangwen Huang; Bachir Aoun; Greg Hayworth; Han Li; Xintao Wu,Emerging Applications of AI,,iaai2026.txt
+38,2026,paper,Octopus: Entropy-Controlled Science Fiction Literature Generation with Persistent Memory-Context Binding,Xu Wang; Jiaju Kang; Puyu Han; Zeyu Ai; Luqi Gong,Emerging Applications of AI,,iaai2026.txt
+38,2026,paper,An Interactive Simulation Framework by Ensemble Imitation Learning Agents for Training Robust Trading Policies,Julian Zhong-Nan Zhang; Yang Yu,Emerging Applications of AI,,iaai2026.txt
+38,2026,paper,Trauma THOMPSON: A Dataset and Realistic Generative Framework for AI Copilots in Emergency Care,Yupeng Zhuo; Eddie Zhang; Xiangchen Yu; Aditya Pachpande; Andrew W. Kirkpatrick; Jessica L. McKee; Juan P. Wachs,Emerging Applications of AI,,iaai2026.txt
+38,2026,session,Tools and Methodologies for Moving Faster and Safer,,,,iaai2026.txt
+38,2026,paper,Stratos: An End-to-End Distillation Pipeline for Customized LLMs Under Distributed Cloud Environments,Ziming Dai; Tuo Zhang; Fei Gao; Xingyi Cai; Xiaofei Wang; Cheng Zhang; Wenyu Wang; Chengjie Zang,Tools and Methodologies for Moving Faster and Safer,,iaai2026.txt
+38,2026,paper,GAICo: A Deployed and Extensible Framework for Evaluating Diverse and Multimodal Generative AI Outputs,Nitin Gupta; Pallav Koppisetti; Kausik Lakkaraju; Biplav Srivastava,Tools and Methodologies for Moving Faster and Safer,,iaai2026.txt
+38,2026,paper,"Deploying Atmospheric and Oceanic AI Models on Chinese Hardware and Framework: Migration Strategies, Performance Optimization and Analysis",Yuze Sun; Wentao Luo; Yanfei Xiang; Jiancheng Pan; Jiahao Li; Quan Zhang; Xiaomeng Huang,Tools and Methodologies for Moving Faster and Safer,,iaai2026.txt
+38,2026,paper,A Guardrail Framework for Sensitive Financial Information Protection: A Taxonomy-Driven Approach,Mehdi Yekrangi; Houssem Chatbri; Claudia Beatrice Chianella; Owen O'Neill,Tools and Methodologies for Moving Faster and Safer,,iaai2026.txt

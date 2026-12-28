@@ -1,0 +1,23 @@
+# IAAI 1992
+# source: https://dblp.org/db/conf/iaai/ (dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+# GAP: no sessions (the proceedings list the papers only).
+# GAP: no session chairs.
+Smart: Support: Management Automated Reasoning Technology for Compaq Customer Service | Timothy L. Acorn {Timothy L. Acorn Dblpghxcajd}; Sherry H. Walden {Sherry H. Walden Dblphfxcegg}
+A Knowledge-Based System within a Cooperative Processing Environment | Dale B. Danilewitz {Dale B. Danilewitz Dblpdaxegca}; Frederick E. Freiheit IV {Frederick E. Freiheit IV Dblpiaxhaaa}
+Help Desk: Using AI to Improve Customer Service | Debra Logan {Debra Logan Dblpdixdgid}; Jeffrey Kenyon {Jeffrey Kenyon Dblpjfxffh}
+Making Sense of Gigabytes: A System for Knowledge-Based Market Analysis | Tej Anand {Tej Anand Dblpdaxgfdh}; Gary S. Kahn {Gary S. Kahn Dblpfexbhei}
+TPF Dump Analyzer | R. Greg Arbon {R. Greg Arbon Dblpgfxcdhf}; Laurie Atkinson {Laurie Atkinson Dblphexgeb}; James Chen {James Chen Dblpeaxgahi}; Chris A. Guida {Chris A. Guida Dblpfexcdfd}
+Marvel: A Distributed Real-Time Monitoring and Analysis Application | Ursula M. Schwuttke {Ursula M. Schwuttke Dblpjjxfcfe}; Alan G. Quan {Alan G. Quan Dblpiixbgjc}; Robert Angelino {Robert Angelino Dblpfdxegdb}; Cynthia L. Childs {Cynthia L. Childs Dblpecxficb}; John R. Veregge {John R. Veregge Dblpibxgjgb}; Raymond Y. Yeung {Raymond Y. Yeung Dblpcgxecdh}; Monica B. Rivera {Monica B. Rivera Dblpddxgdbh}
+Pharos - The Single European Market Adviser | Ebby Adhami {Ebby Adhami Dblpgdxbjjd}; Michael Thornley {Michael Thornley Dblpeaxba}; Malcolm McKenzie {Malcolm McKenzie Dblpicxcigg}
+The Credit Assistant: The Second Leg in the Knowledge Highway for American Express | James Dzierzanowski {James Dzierzanowski Dblpdjxeca}; Susan Lawson {Susan Lawson Dblpcfxcfcj}
+MOCCA: A Set of Instruments to Support Mortgage Credit Granting | Steve Hottiger {Steve Hottiger Dblpcjxfdjj}; Dieter Wenger {Dieter Wenger Dblpehxddeg}
+Cresus: An Integrated Expert System for Cash Management | Peter Shell {Peter Shell Dblpfcxfaaa}; Gonzalo Quiroga Barro {Gonzalo Quiroga Barro Dblpbdxgigf}; Juan Antonio Hernandez Rubio {Juan Antonio Hernandez Rubio Dblpfaxdiha}; Eduardo Encinas {Eduardo Encinas Dblpgaxfdjb}; José García {José García Dblphgxbhab}; Javier Berbiela {Javier Berbiela Dblpjdxdeeb}
+Dmcm: A Knowledge-Based Cost-Estimation Tool | Norman Crowfoot {Norman Crowfoot Dblpjfxcdba}; Scott Hatfield {Scott Hatfield Dblpdhxbbjj}; Mike Swank {Mike Swank Dblpgexcjhi}
+SlurryMinder: A Rational Oil Well Completion Design Module | E. Brent Kelly {E. Brent Kelly Dblpacxhaed}; Philippe Caillot {Philippe Caillot Dblpgexcggb}; Robert Roemer {Robert Roemer Dblpabxebjh}; Thierry Simien {Thierry Simien Dblphfxhce}
+An Application of Model-Based Reasoning in Experiment Design | Andrew B. Parker {Andrew B. Parker Dblpjdxgghg}; W. Scott Spangler {W. Scott Spangler Dblpcexdigf}
+A Truly Magic Solution | Rita C. Kidd {Rita C. Kidd Dblpigxghad}; Robert J. Carlson {Robert J. Carlson Dblpdgxgcbb}
+Adjudipro | J. P. Little {J. P. Little Dblpffxjje}; Mark Gingrich {Mark Gingrich Dblpdgxdhge}
+HUB SLaashing: A Knowledge-Based System for Severe, Temporary Airline Schedule Reduction | Trish Dutton {Trish Dutton Dblpcaxfgaf}
+Arachne: Weaving the Telephone Network at NYNEX | Elissa Gilbert {Elissa Gilbert Dblpiaxgddj}; Rangnath Salgame {Rangnath Salgame Dblpifxddad}; Afshin Goodarzi {Afshin Goodarzi Dblpchxeddg}; Yuling Lin {Yuling Lin Dblpffxfcff}; Sanjeev Sardana {Sanjeev Sardana Dblpdfxcgai}; Jim Euchner {Jim Euchner Dblpfbxdecb}
+Knowledge-Based Code Inspection with ICICLE | Laurence Brothers {Laurence Brothers Dblpacxbegd}; V. Sembugamoorthy {V. Sembugamoorthy Dblpidxcjgf}; Adam E. Irgon {Adam E. Irgon Dblpigxfcaj}
+Automatic Programming for Sequence Control | Hiroyuki Mizutani {Hiroyuki Mizutani Dblpehxgjaa}; Yasuko Nakayama {Yasuko Nakayama Dblpijxcggi}; Satoshi Ito {Satoshi Ito Dblpjhxbdbf}; Yasuo Namioka {Yasuo Namioka Dblpjcxgiga}; Takayuki Matsudaira {Takayuki Matsudaira Dblpbbxdeaj}

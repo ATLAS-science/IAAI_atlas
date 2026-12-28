@@ -1,0 +1,20 @@
+# IAAI 1993
+# source: https://dblp.org/db/conf/iaai/ (dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+# GAP: no sessions (the proceedings list the papers only).
+# GAP: no session chairs.
+Quality and Knowledge in Software Engineering | Stu Burton {Stu Burton Dblpafxcdhe}; Kent Swanson {Kent Swanson Dblpiexbgji}; Lisa Leonard {Lisa Leonard Dblpdbxeahf}
+Computer-Aided Parts Estimation | Adam Cunningham {Adam Cunningham Dblpacxeedi}; Robert Smart {Robert Smart Dblpbhxcfdb}
+ESDS: Materials Technology Knowledge Bases Supporting Design of Boeing Jetliners | Mark A. Dahl {Mark A. Dahl Dblpafxcdfi}
+I-in-a-Box: A Knowledge-Based System for Space Science Experimentation | Richard Frainier {Richard Frainier Dblpdgxecjd}; Nicolas Groleau {Nicolas Groleau Dblphgxbgcg}; Lyman Hazelton {Lyman Hazelton Dblpjcxcfaf}; Peter Szolovits {Peter Szolovits Dblpbbxgaed}; Laurence Young {Laurence Young Dblphaxiii}; Silvano Colombano {Silvano Colombano Dblpjbxciaf}; Irving C. Statler {Irving C. Statler Dblpiixiag}; Michael Compton II {Michael Compton II Dblpbixfaab}
+Digitized Expert PICTures (DEPICT): An Intelligent Information Repository | George Gallant {George Gallant Dblpdcxggfi}; Janet Thygesen {Janet Thygesen Dblpaixdbhc}
+CESS: A Symptom Driven Diagnostic Shell and Related Applications | Peter Holtzman {Peter Holtzman Dblpgfxiih}; Ray Fischer {Ray Fischer Dblpdfxcfih}
+Pitch Expert: A Problem--Solving System for Kraft Mills | Allan Kowalski {Allan Kowalski Dblpeexehch}; Diana Bouchard {Diana Bouchard Dblphhxbdba}; Lawrence H. Allen {Lawrence H. Allen Dblpjixeidd}; Yves Larin {Yves Larin Dblpcexcdba}; Oliver Vadas {Oliver Vadas Dblpefxdgcb}
+OPERA: A Highly Interactive Expert System for Outside Plant Engineering | Gary Lazarus {Gary Lazarus Dblpjixdeje}; Lien Tran {Lien Tran Dblpdfxbd}; Marty Baade {Marty Baade Dblpcjxbfbh}
+Dodger, a Diagnostic Expert System for the Evaluation of Nondestructive Test Data | Arthur J. Levy {Arthur J. Levy Dblpghxggeb}; Jane E. Oppenlander {Jane E. Oppenlander Dblpjcxdcfe}; David M. Brudnoy {David M. Brudnoy Dblpehxbfbb}; James M. Englund {James M. Englund Dblpjaxbgjh}; Kent C. Loomis {Kent C. Loomis Dblpggxgdfe}; Arnold M. Barsky {Arnold M. Barsky Dblpdcxebbe}
+Expanding the Utility of Legacy Systems | Joseph McManus {Joseph McManus Dblpdbxehde}; Teresa Garland {Teresa Garland Dblphgxdghb}
+Managing Product Quality By Integrating Operations Research and Artificial Intelligence Technologies | Charles S. Moon {Charles S. Moon Dblpbaxfagd}; Thomas M. Moore {Thomas M. Moore Dblpeixggdd}; Suheil M. Nasser {Suheil M. Nasser Dblpjbxfjie}
+COMPAQ QuickSource: Providing the Consumer with the Power of Artificial Intelligence | Trung Nguyen {Trung Nguyen Dblpjixcgde}; Mary Czerwinski {Mary Czerwinski Dblpcxmaryczerwinski}; Dan Lee {Dan Lee Dblpdixcfic}
+Diagnostic Yield Characterization Expert (DYCE) - A Diagnostic Knowledge Based System Shell for Automated Data Analysis | Donald D. Pierson {Donald D. Pierson Dblphhxbhdd}; George J. Gallant {George J. Gallant Dblpcaxddic}
+Tennessee Offender Management Information System | David Reynolds {David Reynolds Dblpjgxeigh}; Tim Beck {Tim Beck Dblpgixcdge}
+The DRAIR Advisor: A Knowledge-Based System for Materiel Deficiency Analysis | Brian L. Robey {Brian L. Robey Dblpabxdjed}; Pamela K. Fink {Pamela K. Fink Dblpajxbihc}; Sanjeev Venkatesan {Sanjeev Venkatesan Dblpagxehcd}; Carol L. Redfield {Carol L. Redfield Dblpdjxfhh}; Jerry W. Ferguson {Jerry W. Ferguson Dblpaaxfbag}
+A Knowledge-Based Configurator that Supports Sales, Engineering, and Manufacturing at AT&T Network Systems | Jon R. Wright {Jon R. Wright Dblpaaxfbhf}; Elia Weixelbaum {Elia Weixelbaum Dblphhxeada}; Karen E. Brown {Karen E. Brown Dblpgaxgfdi}; Gregg T. Vesonder {Gregg T. Vesonder Dblpgfxfcba}; Stephen R. Palmer {Stephen R. Palmer Dblpbhxfiah}; Jay I. Berman {Jay I. Berman Dblpcjxgggf}; Harry H. Moore {Harry H. Moore Dblpjcxgcgc}
