@@ -16,7 +16,7 @@ Type a name or a word of a title in the search box.
 ## What is inside
 
 All 38 conferences, from the first one in 1989 to IAAI-26: the papers, since 2010 with the sections of the proceedings (deployed
-applications, emerging applications, challenge papers). IAAI met alone in 1989 and 1990, with IJCAI in 1995, 2001, 2003 and 2009, and
+applications, emerging applications, challenge papers). IAAI met alone in 1989 and 1990, with [IJCAI](https://github.com/ATLAS-science/IJCAI_atlas) in 1995, 2001, 2003 and 2009, and
 with [AAAI](https://github.com/ATLAS-science/AAAI_atlas) in all other years.
 
 The exact numbers of the current build are in [`data/stats.json`](data/stats.json).
